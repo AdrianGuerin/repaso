@@ -652,14 +652,11 @@ function applySettings() {
 
 function renderSyncStatus() {
   const st = sync.status;
-  const dot = $('#syncBtn');
-  dot.className = 'sync-dot ' + st.state;
   let text;
   if (st.state === 'off') text = 'Sync is off. Progress is saved in this browser only.';
   else if (st.state === 'syncing') text = 'Syncing…';
   else if (st.state === 'error') text = `Sync failed: ${st.error}`;
   else text = st.lastSync ? `Synced ${fmtAgo(st.lastSync)}.` : 'Connected.';
-  dot.title = text;
   $('#syncStatusText').textContent = text;
   $('#syncNowBtn').disabled = !sync.getConfig();
   $('#syncOffBtn').disabled = !sync.getConfig();
@@ -776,7 +773,6 @@ function wire() {
   $('#themeBtn').onclick = () => setTheme(isDark() ? 'light' : 'dark');
   for (const r of document.querySelectorAll('input[name=theme]')) r.onchange = () => setTheme(r.value);
   darkQuery.addEventListener('change', renderTheme);
-  $('#syncBtn').onclick = openSettings;
   $('#importOpenBtn').onclick = openImport;
   $('#emptyImportBtn').onclick = openImport;
   $('#moreNewBtn').onclick = () => {
