@@ -1,0 +1,687 @@
+import * as store from './store.js';
+import * as S from './scheduler.js';
+import { attachSwipe, flyOut } from './swipe.js';
+import { parseRows, rowsToCards } from './importer.js';
+import * as sync from './sync.js';
+
+const $ = (sel) => document.querySelector(sel);
+
+const LEARN_AHEAD_MS = 20 * 60 * 1000; // show learning cards up to 20 min early if nothing else is due
+const DAY_START_HOUR = 4; // a "day" for new-card limits starts at 4am
+const SEED_DECKS = ['decks/spanish-top-500.json'];
+
+// ---- settings ----------------------------------------------------------------
+
+const settings = Object.assign(
+  { gradeMode: 2, newPerDay: 20, deckId: null },
+  JSON.parse(localStorage.getItem('settings') || '{}'),
+);
+function saveSettings() {
+  localStorage.setItem('settings', JSON.stringify(settings));
+}
+
+// ---- scheduling state ---------------------------------------------------------
+
+const cardState = new Map(); // cardId -> FSRS card (absent = never reviewed)
+
+function recomputeAll() {
+  cardState.clear();
+  for (const [id, revs] of store.reviewIndex) cardState.set(id, S.replay(revs));
+}
+
+function recompute(cardId) {
+  const revs = store.reviewIndex.get(cardId);
+  if (revs) cardState.set(cardId, S.replay(revs));
+  else cardState.delete(cardId);
+}
+
+function dayStart(now = Date.now()) {
+  const d = new Date(now);
+  if (d.getHours() < DAY_START_HOUR) d.setDate(d.getDate() - 1);
+  d.setHours(DAY_START_HOUR, 0, 0, 0);
+  return d.getTime();
+}
+
+let extraNew = { day: 0, n: 0 };
+
+function studyCards(deckId) {
+  if (settings.deckId && !store.liveDecks().some((d) => d.id === settings.deckId)) settings.deckId = null;
+  return store.deckCards(deckId === undefined ? settings.deckId : deckId);
+}
+
+function summarize(now = Date.now(), deckId) {
+  const start = dayStart(now);
+  const deckOrder = new Map(store.liveDecks().map((d, i) => [d.id, i]));
+  let introducedToday = 0;
+  const unseen = [];
+  const learning = [];
+  const review = [];
+  const ahead = [];
+  let nextDue = Infinity;
+  let seen = 0;
+
+  for (const c of studyCards(deckId)) {
+    const st = cardState.get(c.id);
+    if (!st) {
+      unseen.push(c);
+      continue;
+    }
+    seen++;
+    if (store.reviewIndex.get(c.id)[0].ts >= start) introducedToday++;
+    const due = S.dueTime(st);
+    const isReview = st.state === S.State.Review;
+    if (due <= now) (isReview ? review : learning).push({ c, due });
+    else {
+      nextDue = Math.min(nextDue, due);
+      if (!isReview && due <= now + LEARN_AHEAD_MS) ahead.push({ c, due });
+    }
+  }
+  unseen.sort((a, b) => deckOrder.get(a.deckId) - deckOrder.get(b.deckId) || a.order - b.order);
+  const bonus = extraNew.day === start ? extraNew.n : 0;
+  const newLeft = Math.max(0, settings.newPerDay + bonus - introducedToday);
+  return {
+    newCards: unseen.slice(0, newLeft),
+    unseenTotal: unseen.length,
+    learning,
+    review,
+    ahead,
+    nextDue,
+    total: unseen.length + seen,
+  };
+}
+
+// ---- study session ----------------------------------------------------------
+
+let current = null; // card record on screen
+let cardEl = null;
+let flipped = false;
+let busy = false;
+let lastId = null;
+let shownCount = 0;
+const undoStack = []; // { reviewId, cardId }
+
+function pickNext() {
+  const s = summarize();
+  const byDue = (a, b) => a.due - b.due;
+  const due = [...s.learning, ...s.review].sort(byDue);
+  const notLast = (x) => (x.c || x).id !== lastId;
+  const pool = due.filter(notLast);
+  const newCard = s.newCards.find(notLast);
+
+  // Mix new cards in: roughly every third card, or whenever nothing else is due.
+  if (newCard && (shownCount % 3 === 2 || !pool.length)) return newCard;
+  if (pool.length) return pool[0].c;
+  const ahead = s.ahead.sort(byDue).filter(notLast);
+  if (ahead.length) return ahead[0].c;
+  // Only the card just answered is left: show it again rather than stopping.
+  if (due.length) return due[0].c;
+  if (s.newCards.length) return s.newCards[0];
+  if (s.ahead.length) return s.ahead[0].c;
+  return null;
+}
+
+function showNext() {
+  const card = pickNext();
+  if (card) renderCard(card);
+  else renderDone();
+  renderCounts();
+}
+
+function renderCard(card, { animate = true } = {}) {
+  current = card;
+  flipped = false;
+  busy = false;
+  shownCount++;
+  $('#doneBox').classList.add('hidden');
+  $('#stack').classList.remove('hidden', 'empty');
+  if (cardEl) cardEl.remove();
+
+  const deck = store.data.decks.get(card.deckId);
+  const deckName = deck ? deck.name : '';
+  cardEl = document.createElement('div');
+  cardEl.className = 'flashcard' + (animate ? ' enter' : '');
+  cardEl.innerHTML = `
+    <div class="inner">
+      <div class="face front">
+        <p class="eyebrow"></p>
+        <div class="term"></div>
+        <div class="tap-hint">Tap to reveal</div>
+      </div>
+      <div class="face back">
+        <p class="eyebrow"></p>
+        <div class="question"></div>
+        <div class="term"></div>
+      </div>
+    </div>
+    <div class="stamp left">Forgot</div>
+    <div class="stamp up">Struggled</div>
+    <div class="stamp right">Got it</div>`;
+  // textContent, never innerHTML, for card text: imported cards are untrusted.
+  cardEl.querySelectorAll('.eyebrow').forEach((e) => (e.textContent = deckName));
+  const frontTerm = cardEl.querySelector('.front .term');
+  frontTerm.textContent = card.front;
+  sizeClass(frontTerm, card.front);
+  cardEl.querySelector('.back .question').textContent = card.front;
+  const backTerm = cardEl.querySelector('.back .term');
+  backTerm.textContent = card.back;
+  sizeClass(backTerm, card.back);
+
+  attachSwipe(cardEl, {
+    canSwipe: () => flipped && !busy,
+    allowUp: () => settings.gradeMode === 3,
+    onTap: () => (flipped ? null : flip()),
+    onProgress: setTint,
+    onSwipe: (dir) => grade(dir, true),
+  });
+  $('#stack').appendChild(cardEl);
+  renderControls();
+}
+
+function sizeClass(el, text) {
+  if (text.length > 120) el.classList.add('very-long');
+  else if (text.length > 28) el.classList.add('long');
+}
+
+const TINTS = { left: 'var(--bad)', right: 'var(--good)', up: 'var(--warn)' };
+
+function setTint(dir, strength) {
+  if (!cardEl) return;
+  cardEl.style.setProperty('--tint', dir ? TINTS[dir] : 'transparent');
+  cardEl.style.setProperty('--tint-a', dir ? (strength * 0.18).toFixed(3) : 0);
+  for (const d of ['left', 'right', 'up']) {
+    cardEl.querySelector(`.stamp.${d}`).style.opacity = d === dir ? Math.min(1, strength * 1.2) : 0;
+  }
+}
+
+function flip() {
+  if (!current || flipped || busy) return;
+  flipped = true;
+  cardEl.classList.add('flipped');
+  renderControls();
+}
+
+const DIR_RATING = { left: S.GRADES.forgot, up: S.GRADES.struggled, right: S.GRADES.gotIt };
+
+async function grade(dir, alreadyFlown = false) {
+  if (!current || !flipped || busy) return;
+  if (dir === 'up' && settings.gradeMode !== 3) return;
+  busy = true;
+  if (!alreadyFlown) {
+    setTint(dir, 1);
+    await flyOut(cardEl, dir);
+  }
+  const card = current;
+  const review = await store.addReview(card.id, DIR_RATING[dir]);
+  recompute(card.id);
+  undoStack.push({ reviewId: review.id, cardId: card.id });
+  if (undoStack.length > 50) undoStack.shift();
+  lastId = card.id;
+  sync.schedule();
+  showNext();
+}
+
+async function undo() {
+  const last = undoStack.pop();
+  if (!last || busy) return;
+  await store.voidReview(last.reviewId);
+  recompute(last.cardId);
+  sync.schedule();
+  const card = store.data.cards.get(last.cardId);
+  lastId = null;
+  if (card && !card.deleted) renderCard(card);
+  else showNext();
+  renderCounts();
+}
+
+function renderControls() {
+  const studying = !!current && $('#doneBox').classList.contains('hidden');
+  $('#revealBtn').classList.toggle('hidden', !studying || flipped);
+  $('#grades').classList.toggle('hidden', !studying || !flipped);
+  $('.grade.struggled').classList.toggle('hidden', settings.gradeMode !== 3);
+  $('#undoBtn').disabled = !undoStack.length;
+  const touch = matchMedia('(pointer: coarse)').matches;
+  $('#swipeHint').textContent = studying && flipped
+    ? touch
+      ? settings.gradeMode === 3 ? 'Swipe ← forgot · ↑ struggled · got it →' : 'Swipe ← forgot · got it →'
+      : settings.gradeMode === 3 ? 'Keys: ← forgot · ↑ struggled · → got it' : 'Keys: ← forgot · → got it'
+    : studying && !touch ? 'Space to reveal' : '';
+
+  if (studying && flipped) {
+    const preview = S.previewDue(cardState.get(current.id));
+    const now = Date.now();
+    $('.grade.forgot small').textContent = fmtGap(preview[S.GRADES.forgot] - now);
+    $('.grade.struggled small').textContent = fmtGap(preview[S.GRADES.struggled] - now);
+    $('.grade.gotit small').textContent = fmtGap(preview[S.GRADES.gotIt] - now);
+  }
+}
+
+function fmtGap(ms) {
+  const m = Math.max(1, Math.round(ms / 60000));
+  if (m < 60) return `${m} min`;
+  const h = Math.round(m / 60);
+  if (h < 24) return `${h} h`;
+  const d = Math.round(h / 24);
+  if (d < 31) return d === 1 ? '1 day' : `${d} days`;
+  const mo = Math.round(d / 30.4);
+  if (mo < 12) return `${mo} mo`;
+  return `${(d / 365).toFixed(1).replace(/\.0$/, '')} yr`;
+}
+
+let doneTimer = null;
+
+function renderDone() {
+  current = null;
+  if (cardEl) cardEl.remove();
+  cardEl = null;
+  $('#stack').classList.add('hidden');
+  const box = $('#doneBox');
+  box.classList.remove('hidden');
+  const s = summarize();
+
+  $('#moreNewBtn').classList.add('hidden');
+  $('#emptyImportBtn').classList.add('hidden');
+  if (!s.total) {
+    $('#doneEyebrow').textContent = store.liveDecks().length ? 'Empty deck' : 'No decks yet';
+    $('#doneTitle').textContent = 'Add some cards';
+    $('#doneText').textContent = 'Paste a list or import a CSV / Quizlet export.';
+    $('#emptyImportBtn').classList.remove('hidden');
+  } else {
+    $('#doneEyebrow').textContent = 'All caught up';
+    $('#doneTitle').textContent = 'Nice work.';
+    const parts = [];
+    if (s.nextDue < Infinity) parts.push(`Next card due ${fmtWhen(s.nextDue)}.`);
+    if (s.unseenTotal) parts.push(`${s.unseenTotal} new card${s.unseenTotal === 1 ? '' : 's'} left in ${settings.deckId ? 'this deck' : 'your decks'}.`);
+    $('#doneText').textContent = parts.join(' ');
+    if (s.unseenTotal) $('#moreNewBtn').classList.remove('hidden');
+  }
+  renderControls();
+
+  // Learning cards come due within minutes; pick them up without a reload.
+  clearInterval(doneTimer);
+  doneTimer = setInterval(() => {
+    if (current || view !== 'study') return;
+    if (pickNext()) showNext();
+    else renderCounts();
+  }, 30000);
+}
+
+function fmtWhen(ts) {
+  const ms = ts - Date.now();
+  if (ms < 24 * 3600 * 1000) return `in ${fmtGap(ms)}`;
+  const d = new Date(ts);
+  const days = Math.round((dayStart(ts) - dayStart()) / 86400000);
+  if (days === 1) return 'tomorrow';
+  return d.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
+}
+
+function renderCounts() {
+  const s = summarize();
+  const item = (n, cls, label) => `<span class="${n ? cls : 'zero'}">${n} ${label}</span>`;
+  $('#counts').innerHTML =
+    item(s.newCards.length, 'new', 'new') +
+    // "Learning" includes cards coming back within the next few minutes.
+    item(s.learning.length + s.ahead.length, 'learn', 'learning') +
+    item(s.review.length, 'due', 'due');
+}
+
+// ---- views -------------------------------------------------------------------
+
+let view = 'study';
+
+function showView(name) {
+  view = name;
+  $('#studyView').classList.toggle('hidden', name !== 'study');
+  $('#decksView').classList.toggle('hidden', name !== 'decks');
+  $('#decksBtn').textContent = name === 'decks' ? 'Study' : 'Decks';
+  if (name === 'decks') renderDeckList();
+  else if (!current) showNext();
+}
+
+function renderDeckSelect() {
+  const sel = $('#deckSelect');
+  sel.innerHTML = '';
+  sel.append(new Option('All decks', ''));
+  for (const d of store.liveDecks()) sel.append(new Option(d.name, d.id));
+  sel.value = settings.deckId || '';
+}
+
+function renderDeckList() {
+  const list = $('#deckList');
+  list.innerHTML = '';
+  const decks = store.liveDecks();
+  if (!decks.length) {
+    list.innerHTML = '<li class="muted">No decks yet. Import some cards to get started.</li>';
+    return;
+  }
+  for (const d of decks) {
+    const s = summarize(Date.now(), d.id);
+    const li = document.createElement('li');
+    li.innerHTML = `
+      <div class="info">
+        <div class="name"></div>
+        <div class="muted small"></div>
+      </div>
+      <div class="actions">
+        <button class="pill" data-act="study">Study</button>
+        <button class="pill" data-act="rename">Rename</button>
+        <button class="pill" data-act="delete">Delete</button>
+      </div>`;
+    li.querySelector('.name').textContent = d.name;
+    li.querySelector('.small').textContent =
+      `${s.total} cards · ${s.review.length + s.learning.length} due · ${s.unseenTotal} not started`;
+    li.querySelector('[data-act=study]').onclick = () => selectDeck(d.id);
+    li.querySelector('[data-act=rename]').onclick = async () => {
+      const name = prompt('Deck name', d.name);
+      if (name && name.trim() && name.trim() !== d.name) {
+        await store.renameDeck(d.id, name.trim());
+        sync.schedule(2000);
+        renderDeckSelect();
+        renderDeckList();
+      }
+    };
+    li.querySelector('[data-act=delete]').onclick = async () => {
+      if (!confirm(`Delete "${d.name}" and its ${s.total} cards? This also removes it from your other devices when they sync.`)) return;
+      await store.deleteDeck(d.id);
+      sync.schedule(2000);
+      if (current && current.deckId === d.id) current = null;
+      renderDeckSelect();
+      renderDeckList();
+    };
+    list.append(li);
+  }
+}
+
+function selectDeck(id) {
+  settings.deckId = id || null;
+  saveSettings();
+  renderDeckSelect();
+  current = null;
+  lastId = null;
+  showView('study');
+  showNext();
+}
+
+// ---- import --------------------------------------------------------------------
+
+function openImport() {
+  const target = $('#importTarget');
+  target.innerHTML = '';
+  target.append(new Option('New deck…', '__new'));
+  for (const d of store.liveDecks()) target.append(new Option(d.name, d.id));
+  $('#importText').value = '';
+  $('#importFile').value = '';
+  $('#importName').value = '';
+  updateImportPreview();
+  $('#importNameField').classList.remove('hidden');
+  $('#importDialog').showModal();
+}
+
+function importCards() {
+  return rowsToCards(parseRows($('#importText').value), {
+    header: $('#importHeader').checked,
+    swap: $('#importSwap').checked,
+  });
+}
+
+function updateImportPreview() {
+  const cards = importCards();
+  $('#importPreview').textContent = cards.length
+    ? `${cards.length} card${cards.length === 1 ? '' : 's'} found. First: “${cards[0].front}” → “${cards[0].back.split('\n')[0]}”`
+    : $('#importText').value.trim()
+      ? 'No cards found. Each line needs a front and a back separated by a tab or comma.'
+      : '';
+}
+
+async function doImport(e) {
+  e.preventDefault();
+  const cards = importCards();
+  if (!cards.length) {
+    updateImportPreview();
+    return;
+  }
+  const target = $('#importTarget').value;
+  let deckId = target;
+  if (target === '__new') {
+    const name = $('#importName').value.trim() || `Imported ${new Date().toLocaleDateString()}`;
+    deckId = (await store.createDeck(name, cards)).id;
+  } else {
+    await store.addCards(target, cards);
+  }
+  $('#importDialog').close();
+  sync.schedule(2000);
+  renderDeckSelect();
+  selectDeck(deckId);
+}
+
+// ---- settings dialog ----------------------------------------------------------
+
+function openSettings() {
+  for (const r of document.querySelectorAll('input[name=gradeMode]')) r.checked = Number(r.value) === settings.gradeMode;
+  $('#newPerDay').value = settings.newPerDay;
+  const c = sync.getConfig();
+  $('#syncOwner').value = c ? c.owner : '';
+  $('#syncRepo').value = c ? c.repo : '';
+  $('#syncToken').value = c ? c.token : '';
+  renderSyncStatus();
+  $('#settingsDialog').showModal();
+}
+
+function applySettings() {
+  const mode = document.querySelector('input[name=gradeMode]:checked');
+  if (mode) settings.gradeMode = Number(mode.value);
+  const n = parseInt($('#newPerDay').value, 10);
+  if (Number.isFinite(n) && n >= 0) settings.newPerDay = n;
+  saveSettings();
+  renderControls();
+  renderCounts();
+  if (!current && view === 'study') showNext();
+}
+
+function renderSyncStatus() {
+  const st = sync.status;
+  const dot = $('#syncBtn');
+  dot.className = 'sync-dot ' + st.state;
+  let text;
+  if (st.state === 'off') text = 'Sync is off. Progress is saved in this browser only.';
+  else if (st.state === 'syncing') text = 'Syncing…';
+  else if (st.state === 'error') text = `Sync failed: ${st.error}`;
+  else text = st.lastSync ? `Synced ${fmtAgo(st.lastSync)}.` : 'Connected.';
+  dot.title = text;
+  $('#syncStatusText').textContent = text;
+  $('#syncNowBtn').disabled = !sync.getConfig();
+  $('#syncOffBtn').disabled = !sync.getConfig();
+  $('#footerText').textContent = st.state === 'off'
+    ? 'Progress saved in this browser'
+    : 'Progress saved in this browser and synced to GitHub';
+}
+
+function fmtAgo(ts) {
+  const s = Math.round((Date.now() - ts) / 1000);
+  if (s < 60) return 'just now';
+  if (s < 3600) return `${Math.round(s / 60)} min ago`;
+  if (s < 86400) return `${Math.round(s / 3600)} h ago`;
+  return new Date(ts).toLocaleDateString();
+}
+
+async function connectSync() {
+  const cfg = {
+    owner: $('#syncOwner').value.trim(),
+    repo: $('#syncRepo').value.trim(),
+    token: $('#syncToken').value.trim(),
+  };
+  if (!cfg.owner || !cfg.repo || !cfg.token) {
+    $('#syncStatusText').textContent = 'Fill in owner, repo and token.';
+    return;
+  }
+  $('#syncStatusText').textContent = 'Checking…';
+  try {
+    const info = await sync.testConnection(cfg);
+    if (!info.private && !confirm(`${info.fullName} is a PUBLIC repo, so anyone could see your decks and progress. Use it anyway?`)) {
+      $('#syncStatusText').textContent = 'Not connected.';
+      return;
+    }
+    sync.setConfig(cfg);
+    await sync.syncNow();
+  } catch (e) {
+    $('#syncStatusText').textContent = e.message;
+  }
+}
+
+function downloadBackup() {
+  const blob = new Blob([JSON.stringify(store.exportAll())], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `flip-backup-${new Date().toISOString().slice(0, 10)}.json`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+async function restoreBackup(file) {
+  try {
+    await store.importBackup(JSON.parse(await file.text()));
+    store.rebuildIndex();
+    await refreshAfterDataChange();
+    sync.schedule(2000);
+    alert('Backup restored (merged with what was already here).');
+  } catch (e) {
+    alert(`Could not restore: ${e.message}`);
+  }
+}
+
+// ---- data refresh --------------------------------------------------------------
+
+async function refreshAfterDataChange() {
+  recomputeAll();
+  renderDeckSelect();
+  if (view === 'decks') renderDeckList();
+  // Keep the card on screen unless it was deleted elsewhere.
+  if (current) {
+    const c = store.data.cards.get(current.id);
+    const deck = c && store.data.decks.get(c.deckId);
+    if (!c || c.deleted || !deck || deck.deleted) showNext();
+    else renderCounts();
+  } else if (view === 'study') {
+    showNext();
+  }
+}
+
+// ---- seed deck -------------------------------------------------------------------
+
+async function seedIfNeeded() {
+  if (await store.getMeta('seeded')) return;
+  for (const url of SEED_DECKS) {
+    try {
+      const payload = await (await fetch(url)).json();
+      const deck = payload.deck;
+      // Seed decks keep their fixed updatedAt, so a deck you deleted on
+      // another device stays deleted when this device seeds and syncs.
+      const cards = payload.cards.map((c, i) => ({
+        id: c.id,
+        deckId: deck.id,
+        front: c.front,
+        back: c.back,
+        order: i,
+        updatedAt: deck.updatedAt,
+      }));
+      await store.mergeDeckPayload({ deck, cards });
+    } catch (e) {
+      console.error('Could not load starter deck', url, e);
+    }
+  }
+  await store.setMeta('seeded', true);
+}
+
+// ---- wiring ------------------------------------------------------------------------
+
+function wire() {
+  $('#revealBtn').onclick = flip;
+  for (const b of document.querySelectorAll('.grade')) b.onclick = () => grade(b.dataset.dir);
+  $('#undoBtn').onclick = undo;
+  $('#deckSelect').onchange = (e) => selectDeck(e.target.value);
+  $('#decksBtn').onclick = () => showView(view === 'decks' ? 'study' : 'decks');
+  $('#settingsBtn').onclick = openSettings;
+  $('#syncBtn').onclick = openSettings;
+  $('#importOpenBtn').onclick = openImport;
+  $('#emptyImportBtn').onclick = openImport;
+  $('#moreNewBtn').onclick = () => {
+    const start = dayStart();
+    extraNew = { day: start, n: (extraNew.day === start ? extraNew.n : 0) + 10 };
+    showNext();
+  };
+
+  $('#importText').oninput = updateImportPreview;
+  $('#importHeader').onchange = updateImportPreview;
+  $('#importSwap').onchange = updateImportPreview;
+  $('#importTarget').onchange = (e) => $('#importNameField').classList.toggle('hidden', e.target.value !== '__new');
+  $('#importFile').onchange = async (e) => {
+    const f = e.target.files[0];
+    if (!f) return;
+    $('#importText').value = await f.text();
+    if (!$('#importName').value) $('#importName').value = f.name.replace(/\.[^.]+$/, '');
+    updateImportPreview();
+  };
+  $('#importForm').onsubmit = doImport;
+
+  $('#settingsDialog').addEventListener('close', applySettings);
+  for (const r of document.querySelectorAll('input[name=gradeMode]')) r.onchange = applySettings;
+  $('#syncSaveBtn').onclick = connectSync;
+  $('#syncNowBtn').onclick = () => sync.syncNow();
+  $('#syncOffBtn').onclick = () => {
+    if (confirm('Stop syncing on this device? Your data stays here and in the GitHub repo.')) sync.setConfig(null);
+  };
+  $('#exportBtn').onclick = downloadBackup;
+  $('#restoreFile').onchange = (e) => e.target.files[0] && restoreBackup(e.target.files[0]);
+
+  for (const btn of document.querySelectorAll('[data-close]')) btn.onclick = () => btn.closest('dialog').close();
+
+  document.addEventListener('keydown', (e) => {
+    if (document.querySelector('dialog[open]') || e.target.matches('input, textarea, select')) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) {
+      if ((e.ctrlKey || e.metaKey) && e.key === 'z') {
+        e.preventDefault();
+        undo();
+      }
+      return;
+    }
+    if (view !== 'study') return;
+    if (e.key === ' ' || e.key === 'Enter') {
+      e.preventDefault();
+      flip();
+    } else if (e.key === 'ArrowLeft' || e.key === '1') grade('left');
+    else if (e.key === 'ArrowRight' || e.key === (settings.gradeMode === 3 ? '3' : '2')) grade('right');
+    else if ((e.key === 'ArrowUp' || e.key === '2') && settings.gradeMode === 3) {
+      e.preventDefault();
+      grade('up');
+    } else if (e.key === 'u' || e.key === 'Backspace') undo();
+  });
+
+  sync.onChange(async (ev) => {
+    if (ev.type === 'status') renderSyncStatus();
+    if (ev.type === 'data') await refreshAfterDataChange();
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (!sync.getConfig()) return;
+    if (document.visibilityState === 'hidden') sync.syncNow();
+    else if (Date.now() - (sync.status.lastSync || 0) > 60000) sync.syncNow();
+  });
+}
+
+async function main() {
+  wire();
+  await S.initScheduler();
+  await store.loadAll();
+  await seedIfNeeded();
+  recomputeAll();
+  renderDeckSelect();
+  renderSyncStatus();
+  showView('study');
+  if (sync.getConfig()) sync.syncNow();
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    navigator.serviceWorker.register('sw.js').catch((e) => console.warn('Service worker not registered', e));
+  }
+}
+
+main().catch((e) => {
+  console.error(e);
+  document.querySelector('#counts').textContent = `Something went wrong starting up: ${e.message}`;
+});

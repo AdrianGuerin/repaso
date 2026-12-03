@@ -1,0 +1,55 @@
+# Flip — swipe-to-grade flashcards
+
+Tap a card to flip it, then swipe:
+
+- **← Forgot**: comes back in a minute
+- **→ Got it**: normal spacing
+- **↑ Struggled**: optional, turn on "3 options" in Settings
+
+Spaced repetition is handled by [FSRS](https://github.com/open-spaced-repetition/ts-fsrs). Buttons and keyboard work too: Space flips, arrow keys grade, `U` or Ctrl+Z undoes.
+
+## Running it
+
+It's plain HTML/CSS/JS with no build step, but it has to be served over HTTP (ES modules don't load from `file://`):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\serve.ps1
+```
+
+Then open http://localhost:8080/. On GitHub Pages it works as-is, and on Android you can install it from Chrome's menu (**Add to Home screen**). It works offline once loaded.
+
+## Importing cards
+
+**Decks → Import cards**: paste or upload lines of `front<TAB>back` or `front,back` (CSV with quotes is fine). Quizlet's *Export* text pastes straight in. Anki `.apkg` import is planned.
+
+## Sync between devices (optional)
+
+Progress is stored as a log of reviews, and each card's schedule is recomputed from it, so two devices' logs merge without conflicts. To sync:
+
+1. Create a **private** repo, e.g. `flip-data`.
+2. Create a [fine-grained token](https://github.com/settings/personal-access-tokens/new) with access to **only that repo** and **Contents: Read and write**.
+3. In **Settings → Sync**, enter owner, repo and token on each device.
+
+The repo gets `decks/<id>.json` (one per deck) and `reviews/<device>.json` (one per device). The token stays in that browser's local storage.
+
+**Settings → Backup file** downloads everything as JSON, and can restore (merge) it.
+
+## Layout
+
+| Path | What |
+|---|---|
+| `index.html`, `style.css` | Page and styles (palette shared with Conjuga) |
+| `js/app.js` | UI: study session, decks, import, settings |
+| `js/swipe.js` | Drag/swipe gestures |
+| `js/scheduler.js` | FSRS wrapper; grade mapping |
+| `js/store.js`, `js/db.js` | Data model, IndexedDB, merge rules |
+| `js/sync.js` | GitHub sync |
+| `js/importer.js` | CSV/TSV/paste parsing |
+| `vendor/ts-fsrs.umd.js` | ts-fsrs 6.0.1 (MIT) |
+| `decks/` | Starter decks |
+| `scripts/` | Local server, icon and deck build scripts |
+
+## Credits
+
+- **Scheduler**: [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs), MIT (`vendor/ts-fsrs.LICENSE.txt`).
+- **Spanish starter deck** (`decks/spanish-top-500.json`): built with `scripts/build-spanish-deck.sh` from [doozan/spanish_data](https://github.com/doozan/spanish_data). The word frequencies come from [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 3.0) and the definitions from [English Wiktionary](https://en.wiktionary.org) (CC BY-SA), trimmed and with a few hand fixes (`scripts/spanish-overrides.tsv`). The deck is shared under CC BY-SA 4.0.

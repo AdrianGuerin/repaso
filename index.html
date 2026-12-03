@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Flip — Flashcards</title>
+<meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1815" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Flip</h1>
+    <div class="topbar-controls">
+      <select id="deckSelect" class="pill" aria-label="Deck"></select>
+      <button type="button" id="decksBtn" class="pill">Decks</button>
+      <button type="button" id="settingsBtn" class="pill" aria-label="Settings">⚙</button>
+      <button type="button" id="syncBtn" class="sync-dot" title="Sync is off" aria-label="Sync status"></button>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- Study -->
+    <section id="studyView" class="stage">
+      <div id="counts" class="counts"></div>
+
+      <div id="stack" class="stack">
+        <div class="ghost-card" aria-hidden="true"></div>
+      </div>
+
+      <div id="doneBox" class="card done hidden">
+        <p class="eyebrow" id="doneEyebrow">All caught up</p>
+        <h2 id="doneTitle">Nice work.</h2>
+        <p id="doneText" class="muted"></p>
+        <button id="moreNewBtn" class="primary hidden">Learn 10 more new cards</button>
+        <button id="emptyImportBtn" class="primary hidden">Import cards</button>
+      </div>
+
+      <div class="controls">
+        <button id="revealBtn" class="primary wide">Show answer</button>
+        <div id="grades" class="grades hidden">
+          <button class="grade forgot" data-dir="left"><span>← Forgot</span><small></small></button>
+          <button class="grade struggled" data-dir="up"><span>↑ Struggled</span><small></small></button>
+          <button class="grade gotit" data-dir="right"><span>Got it →</span><small></small></button>
+        </div>
+        <div class="under">
+          <span id="swipeHint" class="muted small"></span>
+          <button id="undoBtn" class="link small" disabled>↶ Undo</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Decks -->
+    <section id="decksView" class="panel hidden">
+      <div class="panel-head">
+        <h2>Decks</h2>
+        <button id="importOpenBtn" class="primary small-btn">+ Import cards</button>
+      </div>
+      <ul id="deckList" class="deck-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p class="muted small" id="footerText">Progress saved in this browser</p>
+  </footer>
+
+  <!-- Import dialog -->
+  <dialog id="importDialog">
+    <form id="importForm" method="dialog">
+      <h2>Import cards</h2>
+      <p class="muted small">One card per line: front, then a tab or comma, then back. From Quizlet: open the set, <em>⋯ → Export</em>, copy the text and paste it here.</p>
+      <label class="field">Into deck
+        <select id="importTarget"></select>
+      </label>
+      <label class="field" id="importNameField">New deck name
+        <input id="importName" type="text" placeholder="e.g. Biology ch. 3">
+      </label>
+      <label class="field">Cards
+        <textarea id="importText" rows="8" placeholder="hola	hello&#10;gracias	thank you"></textarea>
+      </label>
+      <label class="field">…or a file (.csv, .tsv, .txt)
+        <input id="importFile" type="file" accept=".csv,.tsv,.txt,text/csv,text/plain">
+      </label>
+      <label class="check"><input type="checkbox" id="importHeader"> First row is a header</label>
+      <label class="check"><input type="checkbox" id="importSwap"> Swap front and back</label>
+      <p id="importPreview" class="preview muted small"></p>
+      <div class="dialog-actions">
+        <button type="button" class="link" data-close>Cancel</button>
+        <button type="submit" id="importGo" class="primary">Import</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Settings dialog -->
+  <dialog id="settingsDialog">
+    <form id="settingsForm" method="dialog">
+      <h2>Settings</h2>
+
+      <fieldset>
+        <legend>Grading</legend>
+        <label class="check"><input type="radio" name="gradeMode" value="2"> 2 options — ← Forgot · Got it →</label>
+        <label class="check"><input type="radio" name="gradeMode" value="3"> 3 options — adds ↑ Struggled</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Daily limit</legend>
+        <label class="field inline">New cards per day
+          <input id="newPerDay" type="number" min="0" max="999" step="1">
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Sync between devices</legend>
+        <p class="muted small">Stores your decks and progress in a <strong>private</strong> GitHub repo. Create a fine-grained token that can only access that repo, with <em>Contents: Read and write</em>, then enter it here on each device. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create a token ↗</a></p>
+        <div class="row">
+          <label class="field">Owner <input id="syncOwner" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="GitHub username"></label>
+          <label class="field">Repo <input id="syncRepo" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="flip-data"></label>
+        </div>
+        <label class="field">Token <input id="syncToken" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+        <p id="syncStatusText" class="muted small"></p>
+        <div class="row">
+          <button type="button" id="syncSaveBtn" class="pill">Connect</button>
+          <button type="button" id="syncNowBtn" class="pill">Sync now</button>
+          <button type="button" id="syncOffBtn" class="pill">Disconnect</button>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Backup file</legend>
+        <div class="row">
+          <button type="button" id="exportBtn" class="pill">Download backup</button>
+          <label class="pill file-pill">Restore from file <input id="restoreFile" type="file" accept=".json,application/json" hidden></label>
+        </div>
+      </fieldset>
+
+      <div class="dialog-actions">
+        <button type="submit" class="primary">Done</button>
+      </div>
+    </form>
+  </dialog>
+
+<script src="vendor/ts-fsrs.umd.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
