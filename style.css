@@ -50,6 +50,10 @@
 
 * { box-sizing: border-box; }
 
+/* Never scroll sideways: a card flying off-screen must not widen the page.
+   (Set on html too; mobile browsers ignore body-only overflow.) */
+html, body { overflow-x: hidden; overflow-x: clip; }
+
 body {
   margin: 0;
   font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -463,6 +467,24 @@ a { color: var(--accent); }
 
 footer { text-align: center; padding: 0.75rem 1rem 1rem; }
 footer p { margin: 0; }
+
+/* Phones: the top bar becomes two rows so it never runs wider than the screen.
+   Row 1: title, Decks, theme, settings, sync.  Row 2: deck picker, full width. */
+@media (max-width: 520px) {
+  .topbar {
+    display: grid;
+    grid-template-columns: 1fr auto auto auto auto;
+    gap: 0.6rem 0.5rem;
+    align-items: center;
+  }
+  .topbar-controls { display: contents; }
+  .topbar h1 { grid-column: 1; grid-row: 1; }
+  #decksBtn { grid-column: 2; grid-row: 1; }
+  #themeBtn { grid-column: 3; grid-row: 1; }
+  #settingsBtn { grid-column: 4; grid-row: 1; }
+  #syncBtn { grid-column: 5; grid-row: 1; }
+  #deckSelect { grid-column: 1 / -1; grid-row: 2; width: 100%; max-width: none; min-width: 0; }
+}
 
 @media (max-width: 480px) {
   .topbar { padding: 0.75rem 1rem; }
