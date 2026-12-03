@@ -433,34 +433,59 @@ function renderImportColumns(reset) {
   if (n < 2) return;
   const labels = columnLabels(importRows, $('#importHeader').checked);
   const front = $('#importFrontCol');
-  const back = $('#importBackCol');
   const prevFront = reset ? '0' : front.value;
-  const prevBack = reset ? '1' : back.value;
+  const prevBack = reset ? [1] : selectedBackCols();
   front.innerHTML = '';
-  back.innerHTML = '';
-  labels.forEach((label, i) => {
-    front.append(new Option(label, String(i)));
-    back.append(new Option(label, String(i)));
-  });
-  if (n > 2) back.append(new Option('All other columns', 'rest'));
+  labels.forEach((label, i) => front.append(new Option(label, String(i))));
   front.value = prevFront;
-  back.value = prevBack;
+
+  const box = $('#importBackCols');
+  box.innerHTML = '';
+  labels.forEach((label, i) => {
+    const row = document.createElement('label');
+    row.className = 'check';
+    const cb = document.createElement('input');
+    cb.type = 'checkbox';
+    cb.value = String(i);
+    cb.checked = prevBack.includes(i);
+    cb.onchange = updateImportPreview;
+    row.append(cb, ' ', label);
+    box.append(row);
+  });
+  syncBackWithFront();
+}
+
+// The front column can't also be on the back.
+function syncBackWithFront() {
+  const f = $('#importFrontCol').value;
+  for (const cb of document.querySelectorAll('#importBackCols input')) {
+    const isFront = cb.value === f;
+    cb.disabled = isFront;
+    if (isFront) cb.checked = false;
+    cb.parentElement.classList.toggle('disabled', isFront);
+  }
+}
+
+function selectedBackCols() {
+  return [...document.querySelectorAll('#importBackCols input:checked')].map((cb) => Number(cb.value));
 }
 
 function importCards() {
-  const backVal = $('#importBackCol').value;
   return rowsToCards(importRows, {
     header: $('#importHeader').checked,
     frontCol: Number($('#importFrontCol').value || 0),
-    backCol: backVal === 'rest' ? 'rest' : Number(backVal || 1),
+    backCols: selectedBackCols(),
   });
 }
 
 function updateImportPreview() {
   const cards = importCards();
+  const noBack = columnCount(importRows) >= 2 && !selectedBackCols().length;
   $('#importPreview').textContent = cards.length
-    ? `${cards.length} card${cards.length === 1 ? '' : 's'} found. First: “${cards[0].front}” → “${cards[0].back.split('\n')[0]}”`
-    : $('#importText').value.trim()
+    ? `${cards.length} card${cards.length === 1 ? '' : 's'} found. First: “${cards[0].front}” → “${cards[0].back.replace(/\n/g, ' / ')}”`
+    : noBack
+      ? 'Pick at least one column for the back of the card.'
+      : $('#importText').value.trim()
       ? 'No cards found. Each line needs a front and a back separated by a tab or comma.'
       : '';
 }
@@ -687,8 +712,10 @@ function wire() {
     renderImportColumns(false);
     updateImportPreview();
   };
-  $('#importFrontCol').onchange = updateImportPreview;
-  $('#importBackCol').onchange = updateImportPreview;
+  $('#importFrontCol').onchange = () => {
+    syncBackWithFront();
+    updateImportPreview();
+  };
   $('#importTarget').onchange = (e) => $('#importNameField').classList.toggle('hidden', e.target.value !== '__new');
   $('#importFile').onchange = async (e) => {
     const f = e.target.files[0];

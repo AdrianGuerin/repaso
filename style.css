@@ -439,6 +439,11 @@ fieldset p { margin: 0; }
 .field textarea { resize: vertical; font-family: ui-monospace, Consolas, monospace; font-size: 0.9rem; }
 .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 
+.col-checks { display: flex; flex-direction: column; gap: 0.35rem; padding-top: 0.15rem; }
+.col-checks .check { color: var(--ink); }
+.col-checks .check.disabled { opacity: 0.4; cursor: default; }
+#importCols { align-items: flex-start; }
+
 .check { display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; cursor: pointer; }
 .row { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 .preview { min-height: 1.2em; margin: 0; }

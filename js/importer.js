@@ -103,15 +103,15 @@ export function columnLabels(rows, header) {
   return labels;
 }
 
-// frontCol / backCol are column indexes; backCol 'rest' = every other column.
-export function rowsToCards(rows, { header = false, frontCol = 0, backCol = 1 } = {}) {
+// frontCol is a column index; backCols is a list of column indexes, shown on
+// the back one per line in column order.
+export function rowsToCards(rows, { header = false, frontCol = 0, backCols = [1] } = {}) {
+  const order = [...backCols].filter((i) => i !== frontCol).sort((a, b) => a - b);
   const cards = [];
   for (const r of header ? rows.slice(1) : rows) {
     const cols = r.map((c) => htmlToText(c));
     const front = cols[frontCol] || '';
-    const back = backCol === 'rest'
-      ? cols.filter((c, i) => i !== frontCol && c).join('\n')
-      : cols[backCol] || '';
+    const back = order.map((i) => cols[i]).filter(Boolean).join('\n');
     if (front && back) cards.push({ front, back });
   }
   return cards;
