@@ -9,6 +9,7 @@
 //   onSwipe(dir)      called after the fly-out animation finishes
 
 const TAP_SLOP = 8; // px of movement still counted as a tap
+const LIFT = 1.04; // scale while the card is held
 
 export function attachSwipe(el, opts) {
   let start = null;
@@ -21,11 +22,19 @@ export function attachSwipe(el, opts) {
     samples = [];
   };
 
+  let free = false; // true when this drag can grade (card is flipped)
+
   el.addEventListener('pointerdown', (e) => {
     if (e.button !== 0 || el.dataset.flying) return;
     start = { x: e.clientX, y: e.clientY };
     samples = [{ x: e.clientX, y: e.clientY, t: e.timeStamp }];
-    el.setPointerCapture(e.pointerId);
+    free = opts.canSwipe();
+    // "Pick up" the card: it lifts slightly and its shadow grows.
+    el.classList.add('lifted');
+    el.style.transform = `scale(${LIFT})`;
+    try {
+      el.setPointerCapture(e.pointerId);
+    } catch {}
   });
 
   el.addEventListener('pointermove', (e) => {
@@ -35,13 +44,19 @@ export function attachSwipe(el, opts) {
     samples.push({ x: e.clientX, y: e.clientY, t: e.timeStamp });
     if (samples.length > 6) samples.shift();
     if (!dragging) {
-      if (Math.hypot(dx, dy) < TAP_SLOP || !opts.canSwipe()) return;
+      if (Math.hypot(dx, dy) < TAP_SLOP) return;
       dragging = true;
       el.classList.add('dragging');
     }
-    el.style.transform = `translate(${dx}px, ${dy}px) rotate(${dx * 0.06}deg)`;
-    const { dir, strength } = classify(dx, dy, 0, 0);
-    opts.onProgress(dir, strength);
+    if (free) {
+      el.style.transform = `translate(${dx}px, ${dy}px) rotate(${dx * 0.06}deg) scale(${LIFT})`;
+      const { dir, strength } = classify(dx, dy, 0, 0);
+      opts.onProgress(dir, strength);
+    } else {
+      // Not revealed yet: the card moves, but stiffly, and springs back.
+      const damp = (d) => Math.sign(d) * Math.min(Math.abs(d) * 0.3, 60);
+      el.style.transform = `translate(${damp(dx)}px, ${damp(dy)}px) rotate(${damp(dx) * 0.05}deg) scale(${LIFT})`;
+    }
   });
 
   const finish = (e, cancelled) => {
@@ -54,14 +69,15 @@ export function attachSwipe(el, opts) {
     const vx = (e.clientX - first.x) / dt;
     const vy = (e.clientY - first.y) / dt;
     reset();
-    el.classList.remove('dragging');
+    el.classList.remove('dragging', 'lifted');
 
     if (!wasDragging) {
+      el.style.transform = '';
       if (!cancelled && Math.hypot(dx, dy) < TAP_SLOP) opts.onTap();
       return;
     }
     const { dir, commit } = classify(dx, dy, vx, vy);
-    if (!cancelled && commit) {
+    if (!cancelled && free && commit) {
       flyOut(el, dir, dx, dy).then(() => opts.onSwipe(dir));
     } else {
       el.style.transform = '';

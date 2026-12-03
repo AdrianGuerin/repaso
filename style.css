@@ -179,9 +179,20 @@ main#app {
   z-index: 1;
 }
 .flashcard.flipped { cursor: grab; }
+.flashcard.lifted { transition: transform 0.12s ease-out; cursor: grabbing; z-index: 2; }
 .flashcard.dragging { transition: none; cursor: grabbing; }
+.flashcard .face { transition: box-shadow 0.15s ease; }
+.flashcard.lifted .face {
+  box-shadow: 0 2px 4px rgba(40,30,20,0.08), 0 22px 48px rgba(40,30,20,0.22);
+}
+:root[data-theme="dark"] .flashcard.lifted .face { box-shadow: 0 2px 4px rgba(0,0,0,0.4), 0 22px 48px rgba(0,0,0,0.6); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .flashcard.lifted .face { box-shadow: 0 2px 4px rgba(0,0,0,0.4), 0 22px 48px rgba(0,0,0,0.6); }
+}
 
-.flashcard.enter { animation: card-enter 0.28s ease both; }
+/* "backwards", not "both": a finished animation that keeps its end state
+   would override the inline transform used for dragging. */
+.flashcard.enter { animation: card-enter 0.28s ease backwards; }
 @keyframes card-enter {
   from { opacity: 0; transform: translateY(14px) scale(0.96); }
   to { opacity: 1; transform: none; }

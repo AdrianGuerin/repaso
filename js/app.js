@@ -140,6 +140,8 @@ function renderCard(card, { animate = true } = {}) {
   const deckName = deck ? deck.name : '';
   cardEl = document.createElement('div');
   cardEl.className = 'flashcard' + (animate ? ' enter' : '');
+  // Drop the entry animation once done so it can never fight the drag transform.
+  cardEl.addEventListener('animationend', (e) => e.target.classList.remove('enter'), { once: true });
   cardEl.innerHTML = `
     <div class="inner">
       <div class="face front">
