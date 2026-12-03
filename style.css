@@ -104,6 +104,19 @@ button, input, select, textarea { font-family: inherit; }
 .pill:hover:not(:disabled) { color: var(--accent); border-color: var(--accent); }
 .pill:disabled { opacity: 0.5; cursor: default; }
 select.pill { max-width: 46vw; text-overflow: ellipsis; }
+
+/* Icon buttons get a fixed box, so swapping ☀ / ☾ (different glyph widths)
+   never shifts the buttons next to them. */
+#themeBtn, #settingsBtn {
+  width: 2.1rem;
+  height: 1.9rem;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  flex: none;
+}
 .file-pill { display: inline-flex; align-items: center; }
 
 .sync-dot {
