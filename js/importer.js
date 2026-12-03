@@ -60,17 +60,58 @@ export function parseRows(text) {
   return rows.filter((r) => r.some((c) => c.trim()));
 }
 
-export function rowsToCards(rows, { header = false, swap = false } = {}) {
+// Anki and Quizlet exports often carry HTML ("Hartford<br>", "&amp;").
+// Cards are shown as plain text, so turn breaks into newlines, drop all other
+// tags and decode entities. Nothing here ever becomes live HTML.
+let decoder = null;
+export function htmlToText(s) {
+  if (!/[<&]/.test(s)) return s.trim();
+  let t = s
+    .replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1\s*>/gi, '')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<\/(p|div|li|tr|h[1-6])\s*>/gi, '\n')
+    .replace(/<li\b[^>]*>/gi, '• ')
+    .replace(/<[a-z\/!][^>]*>/gi, '');
+  // A textarea's content is parsed as text only (entities decoded, no elements).
+  decoder = decoder || document.createElement('textarea');
+  decoder.innerHTML = t;
+  t = decoder.value;
+  return t.replace(/ /g, ' ').replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+
+const HEADER_WORDS = /^(front|back|term|terms|definition|definitions|question|answer|word|meaning|translation|name|description|prompt|response|english|spanish|french|italian|german|card|side ?[ab12])$/i;
+
+// Guess whether the first row is column titles rather than a card.
+export function looksLikeHeader(row) {
+  return !!row && row.slice(0, 2).some((c) => HEADER_WORDS.test(c.trim()));
+}
+
+export function columnCount(rows) {
+  return rows.reduce((n, r) => Math.max(n, r.length), 0);
+}
+
+// Labels for the column pickers: the header's titles, or a sample value.
+export function columnLabels(rows, header) {
+  const n = columnCount(rows);
+  const first = header ? rows[0] : rows[0] || [];
+  const labels = [];
+  for (let i = 0; i < n; i++) {
+    const raw = htmlToText(first[i] || '');
+    const sample = raw.length > 24 ? raw.slice(0, 23) + '…' : raw;
+    labels.push(header ? sample || `Column ${i + 1}` : `Column ${i + 1}${sample ? ` (${sample})` : ''}`);
+  }
+  return labels;
+}
+
+// frontCol / backCol are column indexes; backCol 'rest' = every other column.
+export function rowsToCards(rows, { header = false, frontCol = 0, backCol = 1 } = {}) {
   const cards = [];
   for (const r of header ? rows.slice(1) : rows) {
-    const cols = r.map((c) => c.trim());
-    let front = cols[0] || '';
-    // Extra columns (notes, examples) go on the back under the answer.
-    let back = cols.slice(1).filter(Boolean).join('\n');
-    if (swap) {
-      back = cols[0] || '';
-      front = cols.slice(1).filter(Boolean).join('\n');
-    }
+    const cols = r.map((c) => htmlToText(c));
+    const front = cols[frontCol] || '';
+    const back = backCol === 'rest'
+      ? cols.filter((c, i) => i !== frontCol && c).join('\n')
+      : cols[backCol] || '';
     if (front && back) cards.push({ front, back });
   }
   return cards;

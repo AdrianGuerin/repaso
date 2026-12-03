@@ -1,7 +1,7 @@
 import * as store from './store.js';
 import * as S from './scheduler.js';
 import { attachSwipe, flyOut } from './swipe.js';
-import { parseRows, rowsToCards } from './importer.js';
+import { parseRows, rowsToCards, looksLikeHeader, columnCount, columnLabels } from './importer.js';
 import * as sync from './sync.js';
 
 const $ = (sel) => document.querySelector(sel);
@@ -411,15 +411,48 @@ function openImport() {
   $('#importText').value = '';
   $('#importFile').value = '';
   $('#importName').value = '';
-  updateImportPreview();
+  onImportTextChanged();
   $('#importNameField').classList.remove('hidden');
   $('#importDialog').showModal();
 }
 
+let importRows = [];
+
+// Call when the pasted/loaded text changes: re-parse, guess the header row,
+// and reset the column pickers.
+function onImportTextChanged() {
+  importRows = parseRows($('#importText').value);
+  $('#importHeader').checked = looksLikeHeader(importRows[0]);
+  renderImportColumns(true);
+  updateImportPreview();
+}
+
+function renderImportColumns(reset) {
+  const n = columnCount(importRows);
+  $('#importCols').classList.toggle('hidden', n < 2);
+  if (n < 2) return;
+  const labels = columnLabels(importRows, $('#importHeader').checked);
+  const front = $('#importFrontCol');
+  const back = $('#importBackCol');
+  const prevFront = reset ? '0' : front.value;
+  const prevBack = reset ? '1' : back.value;
+  front.innerHTML = '';
+  back.innerHTML = '';
+  labels.forEach((label, i) => {
+    front.append(new Option(label, String(i)));
+    back.append(new Option(label, String(i)));
+  });
+  if (n > 2) back.append(new Option('All other columns', 'rest'));
+  front.value = prevFront;
+  back.value = prevBack;
+}
+
 function importCards() {
-  return rowsToCards(parseRows($('#importText').value), {
+  const backVal = $('#importBackCol').value;
+  return rowsToCards(importRows, {
     header: $('#importHeader').checked,
-    swap: $('#importSwap').checked,
+    frontCol: Number($('#importFrontCol').value || 0),
+    backCol: backVal === 'rest' ? 'rest' : Number(backVal || 1),
   });
 }
 
@@ -649,16 +682,20 @@ function wire() {
     showNext();
   };
 
-  $('#importText').oninput = updateImportPreview;
-  $('#importHeader').onchange = updateImportPreview;
-  $('#importSwap').onchange = updateImportPreview;
+  $('#importText').oninput = onImportTextChanged;
+  $('#importHeader').onchange = () => {
+    renderImportColumns(false);
+    updateImportPreview();
+  };
+  $('#importFrontCol').onchange = updateImportPreview;
+  $('#importBackCol').onchange = updateImportPreview;
   $('#importTarget').onchange = (e) => $('#importNameField').classList.toggle('hidden', e.target.value !== '__new');
   $('#importFile').onchange = async (e) => {
     const f = e.target.files[0];
     if (!f) return;
     $('#importText').value = await f.text();
     if (!$('#importName').value) $('#importName').value = f.name.replace(/\.[^.]+$/, '');
-    updateImportPreview();
+    onImportTextChanged();
   };
   $('#importForm').onsubmit = doImport;
 

@@ -92,7 +92,10 @@
         <input id="importFile" type="file" accept=".csv,.tsv,.txt,text/csv,text/plain">
       </label>
       <label class="check"><input type="checkbox" id="importHeader"> First row is a header</label>
-      <label class="check"><input type="checkbox" id="importSwap"> Swap front and back</label>
+      <div id="importCols" class="row hidden">
+        <label class="field">Front of card <select id="importFrontCol"></select></label>
+        <label class="field">Back of card <select id="importBackCol"></select></label>
+      </div>
       <p id="importPreview" class="preview muted small"></p>
       <div class="dialog-actions">
         <button type="button" class="link" data-close>Cancel</button>
