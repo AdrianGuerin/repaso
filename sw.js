@@ -2,11 +2,12 @@
 // on the next load; the cache is only used when offline. GitHub API calls
 // (sync) are never cached.
 
-const CACHE = 'repaso-v6';
+const CACHE = 'repaso-v7';
 const SHELL = [
   './',
   'index.html',
   'style.css',
+  'tour.css',
   'manifest.webmanifest',
   'vendor/ts-fsrs.umd.js',
   'js/app.js',
@@ -16,6 +17,8 @@ const SHELL = [
   'js/swipe.js',
   'js/importer.js',
   'js/sync.js',
+  'js/tour.js',
+  'js/tour-steps.js',
   'decks/spanish-top-500.json',
   'decks/index.json',
   'icons/icon.svg',

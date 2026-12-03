@@ -3,6 +3,7 @@ import * as S from './scheduler.js';
 import { attachSwipe, flyOut } from './swipe.js';
 import { parseRows, rowsToCards, looksLikeHeader, columnCount, columnLabels } from './importer.js';
 import * as sync from './sync.js';
+import { startTour, autoStartTour, tourOpen } from './tour-steps.js';
 
 const $ = (sel) => document.querySelector(sel);
 
@@ -809,11 +810,16 @@ function wire() {
   };
   $('#exportBtn').onclick = downloadBackup;
   $('#restoreFile').onchange = (e) => e.target.files[0] && restoreBackup(e.target.files[0]);
+  $('#tourBtn').onclick = () => {
+    $('#settingsDialog').close();
+    showView('study');
+    startTour({ gradeMode: settings.gradeMode });
+  };
 
   for (const btn of document.querySelectorAll('[data-close]')) btn.onclick = () => btn.closest('dialog').close();
 
   document.addEventListener('keydown', (e) => {
-    if (document.querySelector('dialog[open]') || e.target.matches('input, textarea, select')) return;
+    if (tourOpen() || document.querySelector('dialog[open]') || e.target.matches('input, textarea, select')) return;
     if (e.ctrlKey || e.metaKey || e.altKey) {
       if ((e.ctrlKey || e.metaKey) && e.key === 'z') {
         e.preventDefault();
@@ -855,6 +861,7 @@ async function main() {
   renderSyncStatus();
   showView('study');
   if (sync.getConfig()) sync.syncNow();
+  autoStartTour({ gradeMode: settings.gradeMode });
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
     navigator.serviceWorker.register('sw.js').catch((e) => console.warn('Service worker not registered', e));
   }

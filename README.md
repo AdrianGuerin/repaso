@@ -8,6 +8,8 @@ Tap a card to flip it, then swipe:
 
 Spaced repetition is handled by [FSRS](https://github.com/open-spaced-repetition/ts-fsrs). Buttons and keyboard work too: Space flips, arrow keys grade, `U` or Ctrl+Z undoes.
 
+A short tutorial runs on the first visit and can be replayed from **Settings → Help**. The engine (`js/tour.js`, `tour.css`) is shared with Conjuga; the steps are in `js/tour-steps.js`.
+
 ## Running it
 
 It's plain HTML/CSS/JS with no build step, but it has to be served over HTTP (ES modules don't load from `file://`):
@@ -55,6 +57,7 @@ The repo gets `decks/<id>.json` (one per deck) and `reviews/<device>.json` (one 
 | `js/store.js`, `js/db.js` | Data model, IndexedDB, merge rules |
 | `js/sync.js` | GitHub sync |
 | `js/importer.js` | CSV/TSV/paste parsing |
+| `js/tour.js`, `js/tour-steps.js`, `tour.css` | First-run tutorial |
 | `vendor/ts-fsrs.umd.js` | ts-fsrs 6.0.1 (MIT) |
 | `decks/` | Library decks and `index.json` |
 | `scripts/` | Local server, icon and deck build scripts |

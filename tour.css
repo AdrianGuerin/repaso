@@ -1,0 +1,132 @@
+/* Styles for tour.js. Uses the host app's CSS variables with neutral fallbacks. */
+.tour-root {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+}
+
+.tour-block {
+  position: absolute;
+  inset: 0;
+}
+
+/* Centered steps have no spotlight, so the root itself dims the page. */
+.tour-root.tour-dim {
+  background: rgba(20, 14, 10, 0.62);
+}
+
+/* The spotlight is a box over the target whose huge shadow dims everything else. */
+.tour-spot {
+  position: absolute;
+  border-radius: 12px;
+  box-shadow: 0 0 0 100vmax rgba(20, 14, 10, 0.62);
+  outline: 2px solid var(--accent, #c1502e);
+  transition: left 0.22s ease, top 0.22s ease, width 0.22s ease, height 0.22s ease;
+  pointer-events: none;
+}
+
+.tour-tip {
+  position: absolute;
+  box-sizing: border-box;
+  padding: 1rem 1.1rem 0.9rem;
+  background: var(--card, #fff);
+  color: var(--ink, #2a2420);
+  border: 1px solid var(--border, #eae3d8);
+  border-radius: 14px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+  font-size: 0.95rem;
+  line-height: 1.45;
+  text-align: left;
+}
+
+.tour-arrow {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: var(--card, #fff);
+  border: 1px solid var(--border, #eae3d8);
+  transform: rotate(45deg);
+}
+
+.tour-arrow-top {
+  top: -7px;
+  border-right: none;
+  border-bottom: none;
+}
+
+.tour-arrow-bottom {
+  bottom: -7px;
+  border-left: none;
+  border-top: none;
+}
+
+.tour-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.tour-text {
+  color: var(--ink, #2a2420);
+}
+
+.tour-foot {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.9rem;
+}
+
+.tour-count {
+  font-size: 0.8rem;
+  color: var(--muted, #837a70);
+  min-width: 2.2rem;
+}
+
+.tour-btns {
+  margin-left: auto;
+  display: inline-flex;
+  gap: 0.4rem;
+}
+
+.tour-skip,
+.tour-btn {
+  font-family: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.tour-skip {
+  background: none;
+  border: none;
+  padding: 0.3rem 0.2rem;
+  color: var(--muted, #837a70);
+  text-decoration: underline;
+}
+
+.tour-btn {
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid var(--border, #eae3d8);
+  background: transparent;
+  color: var(--ink, #2a2420);
+}
+
+.tour-btn.tour-primary {
+  background: var(--accent, #c1502e);
+  border-color: var(--accent, #c1502e);
+  color: var(--accent-ink, #fff);
+  font-weight: 600;
+}
+
+.tour-btn:focus-visible,
+.tour-skip:focus-visible {
+  outline: 2px solid var(--accent, #c1502e);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tour-spot {
+    transition: none;
+  }
+}
