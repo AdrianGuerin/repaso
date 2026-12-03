@@ -2,7 +2,7 @@
 
 Tap a card to flip it, then swipe:
 
-- **← Forgot**: comes back in a minute
+- **← Again**: comes back in a minute
 - **→ Got it**: normal spacing
 - **↑ Struggled**: optional, turn on "3 options" in Settings
 

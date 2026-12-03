@@ -155,7 +155,7 @@ function renderCard(card, { animate = true } = {}) {
         <div class="term"></div>
       </div>
     </div>
-    <div class="stamp left">Forgot</div>
+    <div class="stamp left">Again</div>
     <div class="stamp up">Struggled</div>
     <div class="stamp right">Got it</div>`;
   // textContent, never innerHTML, for card text: imported cards are untrusted.
@@ -169,7 +169,8 @@ function renderCard(card, { animate = true } = {}) {
   sizeClass(backTerm, card.back);
 
   attachSwipe(cardEl, {
-    canSwipe: () => flipped && !busy,
+    // Grading works before flipping too: skip the flip for cards you know cold.
+    canSwipe: () => !busy,
     allowUp: () => settings.gradeMode === 3,
     onTap: () => (flipped ? null : flip()),
     onProgress: setTint,
@@ -205,7 +206,7 @@ function flip() {
 const DIR_RATING = { left: S.GRADES.forgot, up: S.GRADES.struggled, right: S.GRADES.gotIt };
 
 async function grade(dir, alreadyFlown = false) {
-  if (!current || !flipped || busy) return;
+  if (!current || busy) return;
   if (dir === 'up' && settings.gradeMode !== 3) return;
   busy = true;
   if (!alreadyFlown) {
@@ -237,18 +238,16 @@ async function undo() {
 
 function renderControls() {
   const studying = !!current && $('#doneBox').classList.contains('hidden');
-  $('#revealBtn').classList.toggle('hidden', !studying || flipped);
-  $('#grades').classList.toggle('hidden', !studying || !flipped);
+  $('#grades').classList.toggle('hidden', !studying);
   $('.grade.struggled').classList.toggle('hidden', settings.gradeMode !== 3);
   $('#undoBtn').disabled = !undoStack.length;
   const touch = matchMedia('(pointer: coarse)').matches;
-  $('#swipeHint').textContent = studying && flipped
-    ? touch
-      ? settings.gradeMode === 3 ? 'Swipe ← forgot · ↑ struggled · got it →' : 'Swipe ← forgot · got it →'
-      : settings.gradeMode === 3 ? 'Keys: ← forgot · ↑ struggled · → got it' : 'Keys: ← forgot · → got it'
-    : studying && !touch ? 'Space to reveal' : '';
+  // Same text on every card, so the controls never shift between cards.
+  $('#swipeHint').textContent = !studying ? ''
+    : touch ? 'Tap to flip · swipe to grade, flipped or not'
+    : 'Space flips · arrow keys grade';
 
-  if (studying && flipped) {
+  if (studying) {
     const preview = S.previewDue(cardState.get(current.id));
     const now = Date.now();
     $('.grade.forgot small').textContent = fmtGap(preview[S.GRADES.forgot] - now);
@@ -749,7 +748,6 @@ async function seedIfNeeded() {
 // ---- wiring ------------------------------------------------------------------------
 
 function wire() {
-  $('#revealBtn').onclick = flip;
   for (const b of document.querySelectorAll('.grade')) b.onclick = () => grade(b.dataset.dir);
   $('#undoBtn').onclick = undo;
   $('#deckSelect').onchange = (e) => selectDeck(e.target.value);

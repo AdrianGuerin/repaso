@@ -2,7 +2,7 @@
 // touch, mouse and pen alike).
 //
 // opts:
-//   canSwipe()        -> boolean   (false until the card is flipped)
+//   canSwipe()        -> boolean   (false while a grade is in progress)
 //   allowUp()         -> boolean   (3-option mode)
 //   onTap()
 //   onProgress(dir, strength 0..1)  dir: 'left' | 'right' | 'up' | null
@@ -22,7 +22,7 @@ export function attachSwipe(el, opts) {
     samples = [];
   };
 
-  let free = false; // true when this drag can grade (card is flipped)
+  let free = false; // true when this drag can grade
 
   el.addEventListener('pointerdown', (e) => {
     if (e.button !== 0 || el.dataset.flying) return;
@@ -53,7 +53,7 @@ export function attachSwipe(el, opts) {
       const { dir, strength } = classify(dx, dy, 0, 0);
       opts.onProgress(dir, strength);
     } else {
-      // Not revealed yet: the card moves, but stiffly, and springs back.
+      // Busy: the card moves, but stiffly, and springs back.
       const damp = (d) => Math.sign(d) * Math.min(Math.abs(d) * 0.3, 60);
       el.style.transform = `translate(${damp(dx)}px, ${damp(dy)}px) rotate(${damp(dx) * 0.05}deg) scale(${LIFT})`;
     }
