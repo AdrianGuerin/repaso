@@ -190,7 +190,7 @@ export async function renameDeck(deckId, name) {
 export function deckPayload(deckId) {
   const { dirty, ...deck } = data.decks.get(deckId);
   const cards = [...data.cards.values()].filter((c) => c.deckId === deckId);
-  return { format: 'flip-deck', version: 1, deck, cards };
+  return { format: 'repaso-deck', version: 1, deck, cards };
 }
 
 // Last-writer-wins per deck and per card. Returns true if local data changed.
@@ -258,7 +258,7 @@ export async function mergeReviews(list) {
 
 export function exportAll() {
   return {
-    format: 'flip-backup',
+    format: 'repaso-backup',
     version: 1,
     exportedAt: new Date().toISOString(),
     decks: [...data.decks.values()].map(({ dirty, ...d }) => d),
@@ -268,7 +268,7 @@ export function exportAll() {
 }
 
 export async function importBackup(backup) {
-  if (!backup || backup.format !== 'flip-backup') throw new Error('Not a Flip backup file');
+  if (!backup || backup.format !== 'repaso-backup') throw new Error('Not a Repaso backup file');
   for (const deck of backup.decks || []) {
     await mergeDeckPayload({ deck, cards: (backup.cards || []).filter((c) => c.deckId === deck.id) });
   }

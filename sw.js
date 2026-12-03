@@ -2,7 +2,7 @@
 // on the next load; the cache is only used when offline. GitHub API calls
 // (sync) are never cached.
 
-const CACHE = 'flip-v1';
+const CACHE = 'repaso-v1';
 const SHELL = [
   './',
   'index.html',

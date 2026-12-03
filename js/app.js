@@ -453,9 +453,45 @@ async function doImport(e) {
   selectDeck(deckId);
 }
 
+// ---- theme -------------------------------------------------------------------------
+// 'system' follows the device's light/dark setting; 'light'/'dark' override it.
+// Stored on its own (not in settings) so index.html can apply it before paint.
+
+const darkQuery = matchMedia('(prefers-color-scheme: dark)');
+
+function getTheme() {
+  const t = localStorage.getItem('theme');
+  return t === 'light' || t === 'dark' ? t : 'system';
+}
+
+function isDark() {
+  const t = getTheme();
+  return t === 'dark' || (t === 'system' && darkQuery.matches);
+}
+
+function setTheme(t) {
+  if (t === 'system') {
+    localStorage.removeItem('theme');
+    delete document.documentElement.dataset.theme;
+  } else {
+    localStorage.setItem('theme', t);
+    document.documentElement.dataset.theme = t;
+  }
+  renderTheme();
+}
+
+function renderTheme() {
+  const dark = isDark();
+  $('#themeBtn').textContent = dark ? '☀' : '☾';
+  $('#themeBtn').title = dark ? 'Switch to light mode' : 'Switch to dark mode';
+  document.querySelector('meta[name=theme-color]').content = dark ? '#1c1815' : '#faf7f2';
+  for (const r of document.querySelectorAll('input[name=theme]')) r.checked = r.value === getTheme();
+}
+
 // ---- settings dialog ----------------------------------------------------------
 
 function openSettings() {
+  renderTheme();
   for (const r of document.querySelectorAll('input[name=gradeMode]')) r.checked = Number(r.value) === settings.gradeMode;
   $('#newPerDay').value = settings.newPerDay;
   const c = sync.getConfig();
@@ -531,7 +567,7 @@ function downloadBackup() {
   const blob = new Blob([JSON.stringify(store.exportAll())], { type: 'application/json' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = `flip-backup-${new Date().toISOString().slice(0, 10)}.json`;
+  a.download = `repaso-backup-${new Date().toISOString().slice(0, 10)}.json`;
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
@@ -600,6 +636,10 @@ function wire() {
   $('#deckSelect').onchange = (e) => selectDeck(e.target.value);
   $('#decksBtn').onclick = () => showView(view === 'decks' ? 'study' : 'decks');
   $('#settingsBtn').onclick = openSettings;
+  // The quick toggle sets an explicit light/dark; "Match device" is in Settings.
+  $('#themeBtn').onclick = () => setTheme(isDark() ? 'light' : 'dark');
+  for (const r of document.querySelectorAll('input[name=theme]')) r.onchange = () => setTheme(r.value);
+  darkQuery.addEventListener('change', renderTheme);
   $('#syncBtn').onclick = openSettings;
   $('#importOpenBtn').onclick = openImport;
   $('#emptyImportBtn').onclick = openImport;
@@ -668,6 +708,7 @@ function wire() {
 
 async function main() {
   wire();
+  renderTheme();
   await S.initScheduler();
   await store.loadAll();
   await seedIfNeeded();

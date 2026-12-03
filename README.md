@@ -1,4 +1,4 @@
-# Flip — swipe-to-grade flashcards
+# Repaso — swipe-to-grade flashcards
 
 Tap a card to flip it, then swipe:
 
@@ -26,7 +26,7 @@ Then open http://localhost:8080/. On GitHub Pages it works as-is, and on Android
 
 Progress is stored as a log of reviews, and each card's schedule is recomputed from it, so two devices' logs merge without conflicts. To sync:
 
-1. Create a **private** repo, e.g. `flip-data`.
+1. Create a **private** repo, e.g. `repaso-data`.
 2. Create a [fine-grained token](https://github.com/settings/personal-access-tokens/new) with access to **only that repo** and **Contents: Read and write**.
 3. In **Settings → Sync**, enter owner, repo and token on each device.
 

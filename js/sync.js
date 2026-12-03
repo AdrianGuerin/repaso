@@ -220,7 +220,7 @@ async function runSync() {
   if (seq !== syncedSeq || (!haveRemote && store.ownReviews().length)) {
     shas[myPath] = await writeMerged(
       myPath,
-      () => ({ format: 'flip-reviews', version: 1, device: store.deviceId(), deviceLabel: deviceLabel(), reviews: store.ownReviews() }),
+      () => ({ format: 'repaso-reviews', version: 1, device: store.deviceId(), deviceLabel: deviceLabel(), reviews: store.ownReviews() }),
       async (remote) => {
         if (await store.mergeReviews(remote.reviews || [])) changed = true;
       },

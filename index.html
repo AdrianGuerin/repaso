@@ -3,9 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Flip — Flashcards</title>
-<meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1c1815" media="(prefers-color-scheme: dark)">
+<title>Repaso — Flashcards</title>
+<meta name="theme-color" content="#faf7f2">
+<script>
+  // Apply the saved theme before the page paints, so dark mode never flashes light.
+  (function () {
+    var t = localStorage.getItem('theme');
+    if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+  })();
+</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -13,10 +19,11 @@
 </head>
 <body>
   <header class="topbar">
-    <h1>Flip</h1>
+    <h1>Repaso</h1>
     <div class="topbar-controls">
       <select id="deckSelect" class="pill" aria-label="Deck"></select>
       <button type="button" id="decksBtn" class="pill">Decks</button>
+      <button type="button" id="themeBtn" class="pill" aria-label="Switch light/dark mode"></button>
       <button type="button" id="settingsBtn" class="pill" aria-label="Settings">⚙</button>
       <button type="button" id="syncBtn" class="sync-dot" title="Sync is off" aria-label="Sync status"></button>
     </div>
@@ -106,6 +113,13 @@
       </fieldset>
 
       <fieldset>
+        <legend>Appearance</legend>
+        <label class="check"><input type="radio" name="theme" value="system"> Match device</label>
+        <label class="check"><input type="radio" name="theme" value="light"> Light</label>
+        <label class="check"><input type="radio" name="theme" value="dark"> Dark</label>
+      </fieldset>
+
+      <fieldset>
         <legend>Daily limit</legend>
         <label class="field inline">New cards per day
           <input id="newPerDay" type="number" min="0" max="999" step="1">
@@ -117,7 +131,7 @@
         <p class="muted small">Stores your decks and progress in a <strong>private</strong> GitHub repo. Create a fine-grained token that can only access that repo, with <em>Contents: Read and write</em>, then enter it here on each device. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create a token ↗</a></p>
         <div class="row">
           <label class="field">Owner <input id="syncOwner" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="GitHub username"></label>
-          <label class="field">Repo <input id="syncRepo" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="flip-data"></label>
+          <label class="field">Repo <input id="syncRepo" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="repaso-data"></label>
         </div>
         <label class="field">Token <input id="syncToken" type="password" autocomplete="off" placeholder="github_pat_…"></label>
         <p id="syncStatusText" class="muted small"></p>

@@ -1,6 +1,6 @@
 {
-  "name": "Flip — Flashcards",
-  "short_name": "Flip",
+  "name": "Repaso — Flashcards",
+  "short_name": "Repaso",
   "description": "Swipe-to-grade flashcards with spaced repetition.",
   "start_url": "./",
   "scope": "./",

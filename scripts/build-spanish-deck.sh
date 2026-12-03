@@ -80,7 +80,7 @@ END { printf "\n" }
 {
   cat <<'HEAD'
 {
-  "format": "flip-deck",
+  "format": "repaso-deck",
   "version": 1,
   "deck": {
     "id": "spanish-top-500",

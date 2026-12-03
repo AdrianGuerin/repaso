@@ -1,7 +1,7 @@
 // Thin promise wrapper over IndexedDB. localStorage would be simpler, but it
 // caps out around 5 MB, which large imported decks (and later, media) exceed.
 
-const DB_NAME = 'flip';
+const DB_NAME = 'repaso';
 const DB_VERSION = 1;
 let dbPromise = null;
 
