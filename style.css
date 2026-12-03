@@ -423,8 +423,37 @@ button.link:disabled { opacity: 0.4; cursor: default; }
   padding: 0.85rem 1rem;
 }
 .deck-list .info { flex: 1; min-width: 0; }
-.deck-list .name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.deck-list .actions { display: flex; gap: 0.4rem; flex: none; }
+.deck-list .name { font-weight: 600; overflow-wrap: anywhere; }
+.deck-list .actions { display: flex; gap: 0.4rem; flex: none; position: relative; }
+.more-btn { width: 2.1rem; padding-left: 0; padding-right: 0; font-weight: 700; line-height: 1; }
+.deck-menu {
+  position: absolute;
+  top: calc(100% + 0.3rem);
+  right: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  min-width: 8rem;
+  padding: 0.3rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+.deck-menu.hidden { display: none; }
+.deck-menu button {
+  text-align: left;
+  background: none;
+  border: 0;
+  border-radius: 6px;
+  padding: 0.45rem 0.7rem;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--ink);
+  cursor: pointer;
+}
+.deck-menu button:hover { background: var(--bg); }
+.deck-menu button.danger { color: var(--bad); }
 .library-head { margin-top: 2rem; margin-bottom: 0.25rem; }
 #libraryList .lang { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); background: none; border: 0; padding: 0.6rem 0 0; }
 #libraryList .name { white-space: normal; }

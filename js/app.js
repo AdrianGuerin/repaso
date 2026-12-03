@@ -363,9 +363,21 @@ function renderDeckList() {
       </div>
       <div class="actions">
         <button class="pill" data-act="study">Study</button>
-        <button class="pill" data-act="rename">Rename</button>
-        <button class="pill" data-act="delete">Delete</button>
+        <button class="pill more-btn" data-act="more" aria-label="More actions" aria-haspopup="menu" aria-expanded="false">⋯</button>
+        <div class="deck-menu hidden" role="menu">
+          <button role="menuitem" data-act="rename">Rename</button>
+          <button role="menuitem" data-act="delete" class="danger">Delete</button>
+        </div>
       </div>`;
+    const more = li.querySelector('[data-act=more]');
+    const menu = li.querySelector('.deck-menu');
+    more.onclick = (e) => {
+      e.stopPropagation();
+      const open = menu.classList.contains('hidden');
+      closeDeckMenus();
+      menu.classList.toggle('hidden', !open);
+      more.setAttribute('aria-expanded', open);
+    };
     li.querySelector('.name').textContent = d.name;
     li.querySelector('.small').textContent =
       `${s.total} cards · ${s.review.length + s.learning.length} due · ${s.unseenTotal} not started`;
@@ -391,6 +403,13 @@ function renderDeckList() {
   }
   renderLibrary();
 }
+
+function closeDeckMenus() {
+  for (const m of document.querySelectorAll('.deck-menu')) m.classList.add('hidden');
+  for (const b of document.querySelectorAll('.more-btn')) b.setAttribute('aria-expanded', 'false');
+}
+document.addEventListener('click', closeDeckMenus);
+document.addEventListener('keydown', (e) => e.key === 'Escape' && closeDeckMenus());
 
 // ---- deck library (decks/index.json) ----------------------------------------------
 
