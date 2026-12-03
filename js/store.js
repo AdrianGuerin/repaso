@@ -180,6 +180,28 @@ export async function deleteDeck(deckId) {
   await putDeck({ ...d, deleted: true, updatedAt: now, dirty: true });
 }
 
+// Adds a deck from the library (decks/index.json). Its cards keep their fixed
+// ids, so progress on them comes back if the deck is removed and added again.
+// A first add uses the deck file's fixed updatedAt (two devices adding it
+// agree); re-adding a deleted deck needs a newer time to beat the deletion.
+export async function addLibraryDeck(payload) {
+  const src = payload.deck;
+  const local = data.decks.get(src.id);
+  if (local && !local.deleted) return false;
+  const updatedAt = local ? Math.max(Date.now(), local.updatedAt + 1) : src.updatedAt;
+  const cards = payload.cards.map((c, i) => ({
+    id: c.id,
+    deckId: src.id,
+    front: c.front,
+    back: c.back,
+    order: i,
+    updatedAt,
+  }));
+  await putCards(cards);
+  await putDeck({ ...src, updatedAt, dirty: true });
+  return true;
+}
+
 export async function renameDeck(deckId, name) {
   const d = data.decks.get(deckId);
   await putDeck({ ...d, name, updatedAt: Date.now(), dirty: true });

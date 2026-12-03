@@ -352,8 +352,7 @@ function renderDeckList() {
   list.innerHTML = '';
   const decks = store.liveDecks();
   if (!decks.length) {
-    list.innerHTML = '<li class="muted">No decks yet. Import some cards to get started.</li>';
-    return;
+    list.innerHTML = '<li class="muted">No decks yet. Add one from the library below, or import your own cards.</li>';
   }
   for (const d of decks) {
     const s = summarize(Date.now(), d.id);
@@ -388,6 +387,66 @@ function renderDeckList() {
       if (current && current.deckId === d.id) current = null;
       renderDeckSelect();
       renderDeckList();
+    };
+    list.append(li);
+  }
+  renderLibrary();
+}
+
+// ---- deck library (decks/index.json) ----------------------------------------------
+
+let library = null;
+
+async function renderLibrary() {
+  const list = $('#libraryList');
+  if (!library) {
+    list.innerHTML = '<li class="muted">Loading…</li>';
+    try {
+      library = (await (await fetch('decks/index.json')).json()).decks;
+    } catch (e) {
+      list.innerHTML = '<li class="muted">Couldn\'t load the library. Are you offline?</li>';
+      return;
+    }
+  }
+  list.innerHTML = '';
+  let lang = '';
+  for (const entry of library) {
+    if (entry.language !== lang) {
+      lang = entry.language;
+      const h = document.createElement('li');
+      h.className = 'lang';
+      h.textContent = lang;
+      list.append(h);
+    }
+    const added = store.liveDecks().some((d) => d.id === entry.id);
+    const li = document.createElement('li');
+    li.innerHTML = `
+      <div class="info">
+        <div class="name"></div>
+        <div class="muted small"></div>
+      </div>
+      <div class="actions"><button class="pill"></button></div>`;
+    li.querySelector('.name').textContent = entry.name;
+    li.querySelector('.small').textContent = `${entry.level} · ${entry.cards} cards`;
+    li.title = entry.description;
+    const btn = li.querySelector('button');
+    btn.textContent = added ? 'Added ✓' : 'Add';
+    btn.disabled = added;
+    btn.onclick = async () => {
+      btn.disabled = true;
+      btn.textContent = 'Adding…';
+      try {
+        const payload = await (await fetch(entry.file)).json();
+        await store.addLibraryDeck(payload);
+        sync.schedule(2000);
+        renderDeckSelect();
+        renderDeckList();
+      } catch (e) {
+        console.error('Could not add deck', entry.file, e);
+        btn.disabled = false;
+        btn.textContent = 'Add';
+        alert('Couldn\'t download that deck. Check your connection and try again.');
+      }
     };
     list.append(li);
   }

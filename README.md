@@ -18,6 +18,16 @@ powershell -ExecutionPolicy Bypass -File scripts\serve.ps1
 
 Then open http://localhost:8080/. On GitHub Pages it works as-is, and on Android you can install it from Chrome's menu (**Add to Home screen**). It works offline once loaded.
 
+## Deck library
+
+**Decks → Library** lists ready-made decks (`decks/index.json`): Spanish, French and Italian, each as *Beginner* (the 500 most common words) and *Intermediate* (ranks 501–1,500). Nouns include their article. Removing a library deck and adding it back restores your progress on it.
+
+To rebuild them (data downloads are large, so they're not in the repo):
+
+- **Spanish**: `scripts/build-spanish-deck.sh frequency.csv es-en.data [FROM TO ID "Name" "Description"]` with files from [doozan/spanish_data](https://github.com/doozan/spanish_data).
+- **French / Italian**: `scripts/build-wiktionary-wordlist.sh French fr fr_50k.txt fr.jsonl 1600 scripts/overrides/fr.tsv > scripts/wordlists/fr.tsv`, using [FrequencyWords](https://github.com/hermitdave/FrequencyWords/tree/master/content/2018) and the [kaikki.org](https://kaikki.org/dictionary/French/) Wiktionary extract, then `scripts/build-wordlist-deck.sh` to cut decks from the list. Hand fixes go in `scripts/overrides/<lang>.tsv`.
+- `scripts/build-deck-index.sh` regenerates `decks/index.json`.
+
 ## Importing cards
 
 **Decks → Import cards**: paste or upload lines of `front<TAB>back` or `front,back` (CSV with quotes is fine). Quizlet's *Export* text pastes straight in. Anki `.apkg` import is planned.
@@ -46,7 +56,7 @@ The repo gets `decks/<id>.json` (one per deck) and `reviews/<device>.json` (one 
 | `js/sync.js` | GitHub sync |
 | `js/importer.js` | CSV/TSV/paste parsing |
 | `vendor/ts-fsrs.umd.js` | ts-fsrs 6.0.1 (MIT) |
-| `decks/` | Starter decks |
+| `decks/` | Library decks and `index.json` |
 | `scripts/` | Local server, icon and deck build scripts |
 
 ## Support
@@ -57,3 +67,4 @@ Repaso is free. If it helps you, you can [buy me a coffee ☕](https://buy.strip
 
 - **Scheduler**: [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs), MIT (`vendor/ts-fsrs.LICENSE.txt`).
 - **Spanish starter deck** (`decks/spanish-top-500.json`): built with `scripts/build-spanish-deck.sh` from [doozan/spanish_data](https://github.com/doozan/spanish_data). The word frequencies come from [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 3.0) and the definitions from [English Wiktionary](https://en.wiktionary.org) (CC BY-SA), trimmed and with a few hand fixes (`scripts/spanish-overrides.tsv`). The deck is shared under CC BY-SA 4.0.
+- **French and Italian decks**: word frequencies from [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 3.0) and definitions from [English Wiktionary](https://en.wiktionary.org) via [kaikki.org](https://kaikki.org) (CC BY-SA), trimmed and with hand fixes (`scripts/overrides/`). Shared under CC BY-SA 4.0.

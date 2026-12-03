@@ -1,0 +1,1600 @@
+1	essere	verb		to be
+2	e	conj		and
+3	non	adv		not; don't
+4	che	conj		that; what; which, who
+5	di	prep		of; ’s; from
+6	la	article		the; her, it
+7	il	article		the
+8	per	prep		for; to, in order to; through
+9	io	pron		I
+10	uno	num		one; a, an
+11	si	pron		oneself; each other; one, people
+12	in	prep		to; into; by
+13	questo	pron		this, this one, these; this, that; this, these
+14	cosa	n	f	thing; what?
+15	ma	conj		but, however; but, on the contrary
+16	mio	det		my; mine
+17	potere	verb		can, could; to be able to; may, might
+18	fare	verb		to do; to make; to provoke
+19	sapere	verb		to know; to be able to, can, could; to taste or smell
+20	lo	article		the; him, it
+21	volere	verb		to want; will, wish, desire, want
+22	con	prep		with, together
+23	no	adv		no; not
+24	le	article		the; them; to her
+25	dovere	verb		to owe; to have to do something; duty
+26	se	conj		if; whether; if only
+27	da	prep		from; at/to + -'s; since
+28	avere	verb		to have; property, substance; belongings
+29	stare	verb		to stay, remain; to keep, stick; to be doing something
+30	come	conj		as soon as; how; as, like
+31	tu	pron		you; thou
+32	andare	verb		to go; to be agreeable, to be pleasing; to attend
+33	dire	verb		to say, to tell
+34	ci	pron		us; ourselves; each other
+35	bene	adv		well, nicely, OK, right; properly, correctly, rightly
+36	quello	pron		that one, those ones, those; that, those
+37	tutto	pron		everything, all; anything; all
+38	tuo	det		your; yours
+39	qui	adv		here
+40	del	contraction		some, of the, from the
+41	solo	adv		only, just; alone
+42	suo	det		his, her, its; your (formal)
+43	al	contraction		to the, at the
+44	te	pron		you, thee
+45	della	contraction		of the, from the
+46	ora	adv		now; hour
+47	quando	conj		when; since, since when, ever since
+48	sì	adv		yes
+49	lei	pron		she; her; it
+50	gli	pron		him, to him; it; to it
+51	ne	pron		from this; from that; from these
+52	vedere	verb		to see; to look at; to meet
+53	molto	adv		very; much, a lot
+54	altro	pron		something else, some other thing
+55	mi	pron		me; to me; myself
+56	stato	n	m	state; been
+57	mai	adv		never; ever, always
+58	pensare	verb		to think; to think about someone; to realize
+59	alla	prep		-style, à la; to the, at the
+60	o	conj		or
+61	anche	adv		also, too, as well, besides; even
+62	sei	num		six; you are
+63	dio	n	m	god
+64	tutti	pron		all; everybody, everyone
+65	chi	pron		who, whom; whoever
+66	più	adv		more; most; plus
+67	perché	conj		because, why; so, so that, in order that; why
+68	beh	intj		well
+69	sia	conj		both ... and; either ... or
+70	nel	contraction		in the
+71	lui	pron		he; him; it
+72	allora	conj		then, in that case; then; at the time, back then
+73	ehi	intj		hey!
+74	prima	adv		before; once, formerly; beforehand, in advance
+75	fatto	adj		done, made; fit, right, made; grown
+76	qualcosa	pron		something; anything
+77	niente	pron		nothing; anything; no, any
+78	vero	adj		true; real
+79	nostro	det		our; ours
+80	davvero	adv		really, in fact; certainly, seriously; actually
+81	casa	n	f	house; home; homeland, fatherland
+82	ancora	adv		still; again; more
+83	fa	adv		ago
+84	ti	pron		you; to you; yourself
+85	così	adv		so; like this/that; thus
+86	dove	conj		where; where, whereabouts
+87	su	prep		on, upon, onto, on top; over; about, on
+88	noi	pron		we; us
+89	credere	verb		to believe; to think
+90	due	num		two
+91	quindi	conj		so; therefore, hence, thus
+92	venire	verb		to come; to arrive; to manifest itself
+93	parlare	verb		to talk, to speak
+94	anno	n	m	year
+95	delle	contraction		of the, from the
+96	piacere	verb		to be pleasing to; to be fond of; pleasure, enjoyment
+97	uomo	n	m	person, man; man
+98	certo	adv		certainly, of course, surely, definitely; certain, sure
+99	sempre	adv		always; still
+100	ad	prep		to, at, in
+101	proprio	adv		really, just; one's own
+102	succedere	verb		to happen; to succeed, follow
+103	tempo	n	m	time; time, age, period; part
+104	capire	verb		to understand
+105	loro	pron		they, them; them, to them; theirs
+106	prendere	verb		to take, hold, pick up, get; to conquer; to take
+107	quanto	adv		how much; as much as
+108	lavorare	verb		to work; to labor; to function
+109	forse	adv		maybe, perhaps, possibly, may, might; doubt
+110	detto	adj		said; called
+111	poi	adv		then; later
+112	li	pron		them
+113	vita	n	f	life; waist
+114	ragazzo	n	m	boy, young man; boyfriend
+115	nessuno	pron		none; no one, nobody; no, any
+116	trovare	verb		to find; to visit; to contact or get hold of
+117	nella	contraction		in the
+118	vi	pron		it; about it, of it, on it; there
+119	fuori	adv		outside
+120	cui	det		whose
+121	sentire	verb		to feel; to hear; to smell
+122	qualcuno	pron		someone, somebody; anyone, anybody; some
+123	persona	n	f	person, pl people, persons; someone, somebody, anybody
+124	dare	verb		to give; to yield, to bear, to produce, to return; debit
+125	voi	pron		you
+126	tanto	adv		so much, a lot
+127	amico	n	m	friend
+128	ciao	intj		hello!; goodbye!
+129	grazia	n	f	grace; pardon; favour/favor, kindness
+130	nuovo	adj		new
+131	signore	n	m	sir, gentleman, Mr; lord
+132	dopo	prep		after; later; next, after, following
+133	dei	contraction		of the, from the
+134	grazie	intj		thank you, thanks
+135	adesso	adv		now
+136	morto	adj		dead
+137	padre	n	m	father
+138	bello	adj		nice, fair, fine, pleasant; beautiful; beauty
+139	bisogno	n	m	need
+140	stesso	pron		same, same person, same man; same, same thing
+141	ed	conj		and
+142	cercare	verb		to look for; to try
+143	via	n	f	street, way; away
+144	vostro	det		your (plural); yours
+145	chiedere	verb		to ask; to ask, request
+146	meglio	adv		better; best; better, best
+147	giusto	adj		right, correct; fair, just
+148	dai	intj		an expression of encouragement; come on!
+149	modo	n	m	manner, way; mood
+150	dispiacere	verb		to upset, displease; to dislike; to mind
+151	dal	contraction		from the; since
+152	tornare	verb		to return, to come back; to return, to reappear; to start
+153	chiamare	verb		to call; to telephone; to name
+154	giorno	n	m	day
+155	troppo	adv		too much; too
+156	ogni	det		each, every
+157	senza	prep		without, -less; without; coxless
+158	problema	n	m	problem; glitch, bug
+159	volto	n	m	face
+160	qualche	det		few; some, any
+161	sicuro	adj		sure, certain; safe
+162	ecco	adv		here is..., there is; here is; that is, that is to say
+163	donna	n	f	woman; wife; queen
+164	partire	verb		to depart; to leave; to set forth
+165	bambino	n	m	child, baby, toddler, tot; boy, young boy
+166	ragazza	n	f	girl, young woman; girlfriend
+167	grande	adj		big, large; great
+168	buono	adj		good, nice; tasting good; nice, kind, benevolent
+169	mamma	n	f	mum, mom
+170	tra	prep		between; among; in
+171	era	n	f	era, age
+172	già	adv		already, yet; as early as; former, ex-
+173	male	adv		badly; evil, harm, pain
+174	madre	n	f	mother
+175	volta	n	f	time, instance, occasion; turn; vault
+176	ce	pron		us; there (ce n'è = there is)
+177	favore	n	m	favour/favor
+178	momento	n	m	moment; momentum
+179	pronto	adj		ready, prepared; willing, prompt, set; ready-made
+180	sulla	contraction		on the
+181	porre	verb		to put; to set, to place; to lay down
+182	tipo	n	m	type, kind; guy
+183	lasciare	verb		to leave; to let
+184	alle	contraction		to the, at the
+185	riuscire	verb		to manage; to be able; to be able to be accomplished
+186	mano	n	f	hand; front foot; phase
+187	uccidere	verb		to kill
+188	conoscere	verb		to know, to meet, to experience; to recognise/recognize
+189	mettere	verb		to put, to place, to lay, to set; to deposit
+190	caso	n	m	chance, fate; chance, coincidence, accident
+191	arrivare	verb		to arrive, to come, to reach; to come, to be placed
+192	appena	adv		barely, hardly; just, recently, newly; as soon as
+193	nome	n	m	name; first name; name, reputation
+194	forza	n	f	strength, force; come on!
+195	tre	num		three
+196	oggi	adv		today
+197	fino	prep		until, as far as (fino a)
+198	ai	contraction		to the, at the
+199	portare	verb		to bring, fetch, take, carry; to propose
+200	secondo	adj		second; according to
+201	degli	contraction		of the, from the
+202	signora	n	f	lady; a title of address for women; madam
+203	dentro	prep		in; inside; indoors
+204	uscire	verb		to go out, leave, exit; to get off, get out; to disappear
+205	famiglia	n	f	family; household
+206	perdere	verb		to lose; to waste; to destroy
+207	aspettare	verb		to wait for, await, wait
+208	piccolo	adj		small, little
+209	faccia	n	f	face; countenance, expression, face; side
+210	passare	verb		to pass; to exist; to there be
+211	nulla	pron		nothing, anything
+212	basta	intj		enough!
+213	ragione	n	f	reason, intellect; reason, motive, ground; right
+214	subire	verb		to undergo, to suffer
+215	insieme	adv		together; at the same time; set
+216	notte	n	f	night
+217	scusa	n	f	excuse, apology; sorry!
+218	aiutare	verb		to help, assist
+219	vivere	verb		to live; to be alive; to subsist, to be
+220	visto	n	m	visa; seen
+221	testa	n	f	head; obverse; head, the first car
+222	okay	intj		okay!
+223	ultimo	adj		last; recent, current; pertaining to last month
+224	storia	n	f	history; story; relationship
+225	ah	intj		ah!
+226	morire	verb		to die
+227	tesoro	n	m	valuable things, treasure; term of endearment, treasure
+228	servire	verb		to serve; to be useful; to be necessary
+229	sotto	prep		under, beneath, underneath; below, south of; down
+230	soldo	n	m	coin; (soldi) money
+231	leggere	verb		to read
+232	settimana	n	f	week
+233	moglie	n	f	wife
+234	porto	n	m	port, harbour
+235	minuto	n	m	minute
+236	fratello	n	m	brother, sibling; brother
+237	finire	verb		to finish; to end up; to finish, to end
+238	bravo	adj		good, well-behaved; good, skilful, capable, clever, fine
+239	quale	pron		which ... ?; what?; which?
+240	occhio	n	m	eye; watch out!
+241	migliore	adj		better; the best
+242	primo	adj		first; initial; main, principal
+243	meno	adv		less; minus
+244	vecchio	adj		old, outworn; old-fashioned, out-of-date; mature, ripe
+245	unico	adj		only, sole, one, single; unique, unparalleled, unequalled
+246	macchina	n	f	machine; car, motorcar
+247	piano	adv		slowly, quietly; floor; plan
+248	avanti	adv		forward, ahead, onward; forward; come in!
+249	preso	adj		busy, taken up, preoccupied; taken, occupied
+250	polizia	n	f	police
+251	finito	adj		finished; finite
+252	lì	adv		there
+253	capo	n	m	boss, head, chief
+254	paura	n	f	fear; worry, anxiety; a feeling
+255	felice	adj		happy; glad; blessed, lucky
+256	mentre	conj		while; as; whilst
+257	entrare	verb		to enter, to go in; to fit, to be contained
+258	provare	verb		to try, to try out, to test; to try, to attempt
+259	domani	adv		tomorrow
+260	sperare	verb		to hope; to count on, trust; to candle
+261	cambiare	verb		to exchange; to change
+262	diventare	verb		to become, to go, to turn
+263	domanda	n	f	question; request, demand, claim, application
+264	amore	n	m	love
+265	abbastanza	adv		enough, sufficiently; quite, fairly; enough
+266	serio	adj		serious; earnest
+267	guardare	verb		to examine; to look after, to guard; to look
+268	usare	verb		to use; to do; to exercise
+269	poco	adv		little, not much; few
+270	restare	verb		to stay, to remain
+271	giocare	verb		to play, specifically; to respond to bait
+272	prova	n	f	trial, test, experiment; examination, exam, test
+273	iniziare	verb		to begin, to set about; to join, to incorporate
+274	vicino	adv		near, close; neighbour
+275	comunque	conj		however, whatever; anyhow, in any case, regardless
+276	parte	n	f	part; deal; place, zone, area, parts
+277	strano	adj		strange, odd, dodgy; whimsical
+278	mese	n	m	month
+279	presto	adv		soon; early; quickly
+280	nemmeno	adv		not even; not … either
+281	sera	n	f	evening
+282	figlio	n	m	son; child
+283	tenere	verb		to hold; to keep; to hold up
+284	dottore	n	m	doctor; doctor, graduate, Mr
+285	mangiare	verb		to eat; to tuck in, to start to eat; to live
+286	girare	verb		to turn, stir, turn over; to tour, travel; to pass
+287	neanche	conj		neither; not … either; not even
+288	strada	n	f	road, way, street; conduct, behavior
+289	qua	adv		here
+290	amare	verb		to love, to like
+291	pregare	verb		to pray; to pray to; to beg, to ask humbly
+292	lavoro	n	m	work; labour/labor; job, task
+293	diavolo	n	m	devil
+294	figlia	n	f	daughter
+295	sembrare	verb		to seem, to look, to appear; to sound, taste or feel
+296	quasi	conj		as if; almost, nearly; almost
+297	parola	n	f	word; speech; instruction or truth
+298	controllare	verb		to check, verify, inspect, examine; to supervise, watch
+299	colpa	n	f	fault; blame; guilt
+300	prossimo	adj		very near, near, close; next
+301	ricordo	n	m	memory, recollection, remembrance; reminiscences
+302	contro	prep		against; counter
+303	rimanere	verb		to stay; to remain; to be left
+304	alcuno	adj		some, a few; no
+305	papa	n	m	pope
+306	posto	n	m	place, spot; place, position; often not translated
+307	invece	adv		instead
+308	terra	n	f	ground; soil; planet
+309	dollaro	n	m	dollar
+310	almeno	adv		at least
+311	scuola	n	f	school; class, lesson; grade
+312	possibile	adj		possible; everything possible
+313	prego	intj		you're welcome; please
+314	magari	adv		maybe; if only
+315	difficile	adj		difficult, hard; difficult time or moment
+316	forte	adj		strong; loud; stressed
+317	dormire	verb		to sleep
+318	papà	n	m	dad, papa
+319	stasera	adv		this evening, tonight
+320	scusi	intj		excuse me, pardon me
+321	stupido	adj		stupid, daft; idiot, fool, moron, clot
+322	nelle	contraction		in the
+323	corpo	n	m	body; body, corpse; corpus
+324	indietro	adv		back, behind, backwards
+325	ricordare	verb		to remember, to recall, to recollect; to remind
+326	sangue	n	m	blood
+327	perfetto	adj		perfect; perfect tense
+328	caro	adj		dear, sweetheart; dear, precious, expensive; dear
+329	traduzione	n	f	translation
+330	tardi	adv		late
+331	acqua	n	f	water; stretch or expanse of water; body of water
+332	ieri	adv		yesterday
+333	aiuto	n	m	help; help!
+334	mentire	verb		to lie; to falsify, to fake
+335	festa	n	f	feast; holiday; holidays, vacation
+336	mondo	n	m	world
+337	ciò	pron		this; that
+338	puntare	verb		to push, lean, rest, plant, brace
+339	piede	n	m	foot
+340	mezzo	adj		half; middle
+341	sorella	n	f	sister
+342	veramente	adv		really, indeed, actually, truly
+343	bere	verb		to drink
+344	ottimo	adj		excellent, great
+345	mandare	verb		to send, forward, dispatch, transmit; to throw, cast
+346	passato	n	m	past
+347	immaginare	verb		to imagine, picture, fancy, conceive
+348	sacco	n	m	sack, bag; sack, sackful, bag, bagful; sac
+349	qualsiasi	det		any; whatever, whichever; every, each
+350	scoprire	verb		to uncover; to discover, find out; to sight
+351	stanza	n	f	room
+352	senso	n	m	sense; sense, feeling; idea, impression
+353	roba	n	f	things, stuff; goods, property, belongings; clothes, gear
+354	alto	adj		high, tall; deep; loud
+355	dato	n	m	datum; given value; fact
+356	entrambi	pron		both
+357	verso	prep		toward; at about; close to
+358	dietro	prep		behind; after, next; behind, at the back
+359	foto	n	f	photo, snap
+360	scrivere	verb		to write; to spell; to write down
+361	cinque	num		five
+362	ricevere	verb		to receive, get, have, be given, take; to accept
+363	lungo	adj		long; along
+364	vivo	adj		alive, live; brisk, animate, vivacious; living person
+365	genere	n	m	kind; gender; gender, voice
+366	signorina	n	f	young lady; miss, young lady; Miss
+367	quattro	num		four
+368	suonare	verb		to play (music); to ring
+369	pazzo	adj		crazy, insane, mad; madman
+370	attimo	n	m	moment, instant, second; bit
+371	pure	adv		also, too; even
+372	probabilmente	adv		probably, likely, possibly, easily
+373	film	n	m	film, movie
+374	smetterla	verb		to stop or give up an activity; to leave off; to stop
+375	arma	n	f	weapon, arms; arm, force
+376	pagare	verb		to pay; to pay for
+377	continuo	adj		continuous
+378	agire	verb		to act or operate; to work, run or function
+379	fantastico	adj		fantastic; fantastic, wonderful, great, terrific
+380	libro	n	m	book; phloem; foliage
+381	squadra	n	f	set square, triangle; team, squad, group, side
+382	carino	adj		nice; cute; pretty
+383	contare	verb		to count; to include; to tell
+384	pezzo	n	m	piece, chunk; hunk; plot
+385	rendere	verb		to give back, to return; to yield; to render
+386	omicidio	n	m	murder, homicide
+387	affare	n	m	affair, matter; deal, bargain; thing
+388	giovane	adj		young; youthful; a youth
+389	tizio	n	m	man, someone, guy, what's-his-name
+390	fermo	adj		still, stopped
+391	faro	n	m	lighthouse; headlight, headlamp
+392	esattamente	adv		exactly, precisely, just
+393	lontano	adv		far; distant
+394	ordine	n	m	order
+395	continuare	verb		to continue, to keep on doing; to continue, to resume
+396	telefonare	verb		to communicate by telephone
+397	passo	n	m	step, pace
+398	intendere	verb		to mean; to understand, grasp, see; to believe
+399	sopra	prep		over; more than; above
+400	rispondere	verb		to answer, to reply, to respond; to correspond
+401	pistola	n	f	pistol, handgun; pistole
+402	perso	adj		lost, wasted
+403	notizia	n	f	item of news; piece of information
+404	puttana	n	f	trollop, strumpet, whore, streetwalker
+405	importante	adj		important
+406	vincere	verb		to win; to vanquish, to conquer, to defeat; to overcome
+407	facile	adj		easy; cosy; effortless
+408	pieno	adj		full
+409	parere	verb		to look, to seem, to appear; to seem
+410	successo	n	m	success; hit; bestseller
+411	voce	n	f	voice; animal noise, call; headword, entry
+412	fortuna	n	f	luck; fortune
+413	diverso	adj		different, diverse
+414	comprare	verb		to buy
+415	matrimonio	n	m	marriage; wedding
+416	divertire	verb		to amuse, to entertain
+417	cena	n	f	dinner
+418	fine	n	f	end; fine, thin
+419	genitore	n	m	parent
+420	fuoco	n	m	fire
+421	là	adv		there
+422	causa	n	f	cause; lawsuit
+423	salvare	verb		to save, rescue, retrieve, deliver
+424	cura	n	f	care; accuracy; cure
+425	avvocato	n	m	lawyer, counsel, solicitor, barrister
+426	vittima	n	f	victim
+427	seguire	verb		to follow, to pursue
+428	nero	adj		black; fascist, the extreme right; ink
+429	sparare	verb		to shoot, to fire; to shoot something, to fire something
+430	buongiorno	intj		good day; good morning; good afternoon
+431	davanti	adv		in front
+432	sicurezza	n	f	safety, security; certainty, reliability; confidence
+433	nei	contraction		in the
+434	dalle	contraction		from the
+435	ospedale	n	m	hospital
+436	correre	verb		to run; to hurry, to rush; to traverse
+437	fermare	verb		to stop, arrest; to hold
+438	paese	n	m	country; village; town
+439	attenzione	n	f	attention; watch out!
+440	re	n	m	king
+441	zitto	adj		quiet, silent; be quiet!, shush!, sh!, shut up!
+442	capitare	verb		to happen; to turn up, to arise, to occur
+443	cattivo	adj		bad; wicked, naughty; villain, bad guy
+444	negli	contraction		in the
+445	presidente	n	mf	president, head
+446	voglia	n	f	wish, will, desire, longing; birthmark
+447	importare	verb		to be important, to matter; to import
+448	libero	adj		free; clear, unobstructed; libero, sweeper
+449	però	conj		yet, but, however, nevertheless
+450	sesso	n	m	sex
+451	milione	num		million
+452	idiota	n	mf	idiot
+453	andarsene	verb		to go away, leave
+454	città	n	f	town, city
+455	decidere	verb		to choose, to decide; to settle, to decide, to resolve
+456	tranquillo	adj		calm, sober, tranquil
+457	vestito	n	m	dress, suit; dressed
+458	cliente	n	mf	customer; guest; client
+459	sulle	contraction		on the
+460	incontrare	verb		to meet
+461	chiaro	adj		clear; light
+462	speciale	adj		special; particular, peculiar; -quality
+463	revisione	n	f	review; servicing; overhaul
+464	scherzare	verb		to joke, to kid, to jest, to be funny
+465	grosso	adj		big, large
+466	chiave	n	f	key
+467	durante	prep		during
+468	solito	adj		usual, habitual, customary, same old; that habitually
+469	bianco	adj		white; blank; linen
+470	chiudere	verb		to close, to shut; to close
+471	giornata	n	f	day
+472	gruppo	n	m	group, cluster, party, team, covey; pack; peloton
+473	rubare	verb		to steal; to commit a theft
+474	chiunque	pron		whoever; anyone, anybody
+475	pace	n	f	peace
+476	musica	n	f	music
+477	informazione	n	f	information
+478	oddio	intj		oh God; oh my God; God!
+479	cielo	n	m	sky; heaven
+480	sui	contraction		on the
+481	prigione	n	f	jail, prison; imprisonment, incarceration, detention
+482	funzionare	verb		to function, to work; synonym of fungere
+483	sbagliare	verb		to make a mistake, be wrong
+484	aprire	verb		to open; to unlock; to turn on
+485	colpo	n	m	blow, knock, shock; punch, hit, pound; shot
+486	assolutamente	adv		absolutely, completely, totally, dead
+487	andata	n	f	outward journey, journey there; first leg
+488	futuro	adj		future; soon-to-be; the future
+489	imparare	verb		to learn; to teach
+490	carta	n	f	paper; map; menu
+491	intenzione	n	f	intention, intent, purpose, mind, wish
+492	sbagliato	adj		wrong, mistaken, erroneous, incorrect
+493	piuttosto	adv		rather
+494	intero	adj		whole, entire; intact; complete, full, total
+495	semplice	adj		simple; easy; simple person
+496	accordo	n	m	accord, agreement, bond; arrangement
+497	aria	n	f	air; look, appearance, countenance; airs
+498	nave	n	f	ship
+499	brutto	adj		ugly, bad, nasty; ugly person
+500	servizio	n	m	service, serve; facility, feature, utility, setting
+501	palla	n	f	ball; lie
+502	mille	num		thousand, one thousand
+503	umano	adj		human; humane, compassionate; human being
+504	dello	contraction		of the, from the
+505	duro	adj		hard; tough, harsh; stringy
+506	aspetto	n	m	appearance, look; aspect, side, angle, point of view
+507	veloce	adj		fast, quick, speedy, rapid; cursory
+508	giù	adv		down, downstairs, below
+509	camera	n	f	room; chamber; bedroom
+510	capello	n	m	a single hair; head hair
+511	esistere	verb		to exist, to be
+512	bella	adj		beautiful (feminine)
+513	segreto	adj		secret
+514	grado	n	m	degree; level; rank
+515	soldi	n	m	money
+516	salve	intj		hello!; hi!; hail!
+517	qualunque	pron		whatever thing, whichever thing; any; whatever, whichever
+518	mostrare	verb		to show; to indicate, to point
+519	morte	n	f	death
+520	odiare	verb		to hate, to detest, to loathe
+521	rosso	adj		red; ginger, red; any red pigment
+522	fra	prep		between; among; in
+523	ascoltare	verb		to listen to; to obey; to auscultate
+524	benvenuto	adj		welcome; welcome!
+525	servo	n	m	servant
+526	promettere	verb		to promise; to look like
+527	cerca	n	f	search
+528	insomma	adv		then, well, after all; well, well then; so-so
+529	onore	n	m	honour/honor; reputation; credit
+530	verità	n	f	truth
+531	porta	n	f	gate; door; port
+532	appuntamento	n	m	appointment, meeting, rendezvous; date, tryst
+533	preoccupare	verb		to worry, to trouble, to bother
+534	salvo	prep		except, but, save; except that
+535	ridere	verb		to laugh; to laugh at
+536	dimenticare	verb		to forget
+537	punto	n	m	point, jot, iota; full stop, period; dot
+538	personale	adj		personal, private; staff, personnel
+539	incontro	adv		towards; encounter, meeting; match
+540	fretta	n	f	hurry, haste, rush
+541	finalmente	adv		at last; in the end, lastly, finally; at last!
+542	gamba	n	f	leg; leg, shank; stroke
+543	piangere	verb		to weep, cry
+544	viaggiare	verb		to travel, to journey; to run, to travel; to tour
+545	diritto	adv		straight; straight, direct; upright, erect, straight
+546	riuscito	adj		that has had a certain outcome or result; successful
+547	dolce	adj		sweet; gentle, mild; luscious, sooth
+548	bocca	n	f	mouth
+549	cane	adj		freezing, biting; terrible, dreadful, awful
+550	ottenere	verb		to obtain, to achieve, to gain; to obtain, to get
+551	effetto	n	m	effect; appearance, show; impression, sensation
+552	oltre	prep		beyond, over, on the other side of
+553	giurare	verb		to swear, vow
+554	unito	adj		united; close; plain
+555	americano	n	m	American
+556	valere	verb		to be worth; to be valid; to apply
+557	ballare	verb		to dance; to fidget; to totter, to wobble, to shake
+558	studiare	verb		to study; to investigate, to research
+559	agente	n	m	agent, representative
+560	smettere	verb		to stop or cease
+561	scegliere	verb		to choose
+562	aperto	adj		open; unlocked
+563	nascondere	verb		to hide, to conceal; to disguise
+564	normale	adj		normal; shunpike
+565	circa	prep		regarding, concerning; about, approximately
+566	santo	adj		holy; saint; Saint
+567	ovviamente	adv		obviously, evidently, clearly; of course, naturally
+568	amo	n	m	hook
+569	natale	adj		native; birthday; birth
+570	gentile	adj		kind, courteous; gentle; lovely
+571	bastardo	adj		bastard
+572	tirare	verb		to pull, to draw, to tug, to drag
+573	mattina	n	f	morning
+574	scena	n	f	scene; stage
+575	programma	n	m	programme/program, schedule, agenda; plan
+576	sistema	n	m	system; method, process
+577	regola	n	f	rule, norm, code, principle, order; moderation, restraint
+578	resta	n	f	awn, ear
+579	povero	adj		poor; poor man, pauper; the poor, the needy, poor people
+580	simile	adj		similar; such
+581	guardia	n	f	guard; watch, guard duty, sentry duty
+582	paziente	adj		patient
+583	ricerca	n	f	research; study, paper, essay, work, project
+584	accettare	verb		to accept, to admit; to go along with
+585	lettera	n	f	letter; footnote; letters, literature
+586	soltanto	adv		only, just, but, alone, merely
+587	relazione	n	f	connection; relationship; relation
+588	volare	verb		to fly; to go quickly
+589	cristo	n	m	Christ
+590	attento	adj		careful, close, focusing; watch out!; look out!
+591	sposato	adj		married, wedded
+592	divertente	adj		funny, amusing, entertaining, fun; whimsical, playful
+593	incredibile	adj		incredible, unbelievable
+594	generale	adj		general
+595	caldo	adj		warm, hot; heat; fervour, ardour
+596	lista	n	f	list, pile; strip, stripe
+597	uso	n	m	use; usage; custom
+598	terribile	adj		terrible, terrifying, fearful; horrible, awful, dreadful
+599	regalo	n	m	present, gift
+600	sognare	verb		to dream
+601	offrire	verb		to offer, treat
+602	temere	verb		to fear
+603	cavallo	n	m	horse; horsepower; crotch, fork
+604	questione	n	f	question, issue, matter, point; argument, quarrel
+605	dolore	n	m	ache, pain; sorrow, grief
+606	fortunato	adj		lucky
+607	esatto	adj		exact, correct, right; precise, accurate, diligent
+608	oppure	conj		or; otherwise, or else
+609	completamente	adv		completely, fully
+610	calmo	adj		calm, peaceful, quiet, still
+611	finché	conj		as long as, while
+612	canzone	n	f	song
+613	ormai	adv		already, yet; nearly, almost
+614	pericoloso	adj		dangerous, risky, insecure, unsafe
+615	tuoi	n	m	"your parents"
+616	vendere	verb		to sell
+617	semplicemente	adv		simply, plainly, plain; just, simply, only, solely
+618	zio	n	m	uncle
+619	specie	adv		especially, particularly; kind, type, sort
+620	scritto	adj		written; having been written on; handwriting
+621	muovere	verb		to move; to initiate; to proceed, to move
+622	manco	adv		not even; left
+623	sala	n	f	room; hall; axletree
+624	compagnia	n	f	company, gathering, group, party
+625	nello	contraction		in the
+626	cadere	verb		to fall; to fall over, tumble; to die
+627	medico	adj		medical; doctor, physician
+628	posizione	n	f	position; whereabouts
+629	glielo	pron		it to him, her or them
+630	spesso	adv		often; thick; dense
+631	suoi	n	m	"his/her parents"
+632	accadere	verb		to happen
+633	pena	n	f	pain; sorrow; trouble
+634	base	n	f	base, alkaline; basis
+635	insegnare	verb		to teach; to teach, to lecture
+636	rispettare	verb		to respect, honour/honor
+637	chiuso	adj		closed
+638	biglietto	n	m	ticket; card; note, slip
+639	combattere	verb		to agitate or stir
+640	linea	n	f	line; dash
+641	occhiata	n	f	look, glance, gander
+642	testimone	n	mf	witness; best man; baton
+643	saltare	verb		to jump, to leap, to spring
+644	comandare	verb		to rule; to order, give orders, command
+645	schifo	n	m	disgust, nausea, loathing; crap, rubbish
+646	decisione	n	f	decision; decisiveness
+647	attaccare	verb		to stick, attach, append; to attack
+648	contento	adj		satisfied, pleased; content, happy
+649	numero	n	m	number; numeral, figure, digit; sketch
+650	cervello	n	m	cerebrum; brain; an individual or person
+651	terzo	adj		third; uninvolved, neutral, third-party; others
+652	peggio	adv		worse; worst; the worst thing, the worst part
+653	soldato	n	m	soldier
+654	addio	intj		goodbye, farewell
+655	addosso	prep		on, next to; on
+656	preparare	verb		to coach, train, groom; to concoct
+657	animale	adj		animal; beast
+658	occupare	verb		to occupy, take over, squat in; to occupy, take up, fill
+659	zona	n	f	a zone, area or district
+660	crimine	n	m	crime
+661	negozio	n	m	shop, a store; deal, bargain business; legal transaction
+662	creare	verb		to create; to appoint; to cause
+663	sedersi	verb		to sit, sit down, take a seat
+664	realtà	n	f	reality; situation
+665	droga	n	f	spice; a natural drug; drug
+666	nonna	n	f	grandmother, granny
+667	necessario	adj		necessary; indispensable; required
+668	giro	n	m	turn, twist, rotation, revolution; detour; lap
+669	scommettere	verb		to bet, to wager; to detach, to separate
+670	impossibile	adj		impossible; inconceivable, absurd; unbearable, impossible
+671	letto	n	m	bed; riverbed
+672	episodio	n	m	episode
+673	guidare	verb		to guide, lead, show, escort; to manage, run
+674	nemico	adj		enemy; hostile, foe; enemy, foe
+675	proposito	n	m	purpose, intention, plan, design
+676	casino	n	m	mess; racket
+677	luogo	n	m	place
+678	gioco	n	m	game; backlash
+679	appartamento	n	m	apartment, flat
+680	mancare	verb		to be lacking, to be missing; to lack
+681	bar	n	m	café
+682	anima	n	f	the innermost part of something
+683	conosciuto	adj		known; well-known; the known, that which is known
+684	lezione	n	f	class, lecture
+685	sorpreso	adj		surprised, astonished, amazed
+686	cioè	adv		namely; a meaningless filler; like, well, I mean
+687	scoperto	adj		uncovered; open; bare
+688	resto	n	m	rest, remainder, balance; change, rest
+689	compleanno	n	m	birthday
+690	proteggere	verb		to shield or protect
+691	visita	n	f	visit
+692	serata	n	f	evening, night
+693	intorno	adv		around, round; of the surroundings; around, nearby
+694	video	n	m	display; monitor
+695	esserci	verb		to be at a place, to be there; there be, it to be
+696	risolvere	verb		to solve; to resolve; to settle
+697	sogno	n	m	dream
+698	spalla	n	f	shoulder; back; back, rear
+699	conto	n	m	calculation; account; bill
+700	presentare	verb		to present; to introduce
+701	coraggio	noun		courage, bravery, valour/valor; cheer up!
+702	reale	adj		real; royal
+703	inglese	adj		English; Englishman, Englishwoman
+704	ringraziare	verb		to thank
+705	liberare	verb		to clear, vacate, free
+706	provato	adj		exhausted; proven, established; tested
+707	partito	n	m	party, political party; resolution, decision
+708	triste	adj		sad, unhappy, bleak
+709	fondo	adj		deep; bottom; fund
+710	sicuramente	adv		surely, certainly, definitely, of course; safely
+711	birra	n	f	beer; beer, glass of beer
+712	denaro	n	m	money; denier
+713	cellulare	adj		cellular; cellular phone, cell phone, cellular
+714	missione	n	f	mission
+715	malato	adj		ill, sick, unwell, affected, sore; diseased
+716	voluto	adj		deliberate, intentional; wanted, desired
+717	corso	adj		Corsican; course; stream, waterway
+718	otto	num		eight
+719	borsa	n	f	bag, handbag, purse, briefcase; scholarship, bursary
+720	forma	n	f	form; shape; mould/mold
+721	fronte	n	f	forehead, brow; squall line, front; front
+722	distruggere	verb		to destroy, wipe out or ruin
+723	meraviglioso	adj		wonderful
+724	scarpa	n	f	shoe
+725	seduto	adj		sitting, seated
+726	rischiare	verb		to risk, to jeopardize; to risk
+727	azione	n	f	action, deed; share; share, security
+728	occasione	n	f	opportunity, chance, occasion, scope
+729	eroe	n	m	hero
+730	cantare	verb		to sing
+731	preoccupato	adj		worried, anxious; preoccupied
+732	togliere	verb		to take off, take away; to take out
+733	intelligente	adj		intelligent, clever, bright, smart
+734	crescere	verb		to grow, to increase, to expand; to increase
+735	deciso	adj		determined, resolute, firm
+736	assassino	adj		murderous; demanding yet scarcely profitable
+737	scorso	adj		last, previous; past; misprint
+738	fama	n	f	fame, renown; reputation, name; report, rumor
+739	direttore	n	m	manager, director; editor; conductor
+740	interessare	verb		to concern, to involve, to affect; to be of interest to
+741	precedente	adj		preceding, previous, foregoing, earlier; former
+742	stella	n	f	star
+743	altrimenti	adv		otherwise, or else
+744	compagno	adj		alike, like, similar, the same; husband, spouse; comrade
+745	notare	verb		to notice; note
+746	nonno	n	m	grandfather; grandparents
+747	ferito	n	m	a wounded or injured person
+748	aglio	n	m	garlic
+749	bomba	n	f	bomb
+750	ritardare	verb		to delay, to defer, to hold up; to retard, to slow down
+751	arrestare	verb		to halt, to stop, to check, to staunch
+752	dimenticato	adj		forgotten; godforsaken
+753	sedere	verb		to sit; to sit down, take a seat
+754	né	conj		nor; neither … nor
+755	basso	adv		low; short; narrow, thin
+756	stamattina	adv		this morning
+757	ufficiale	adj		official; officer
+758	salute	n	f	health; cheers!
+759	metro	n	m	metre, meter; ruler, measure; yardstick, criterion
+760	diversi	pron		several things/people; several
+761	raggiungere	verb		to reach, arrive at, get to, touch
+762	scendere	verb		to descend, move downward; go down
+763	codice	n	m	code; codex
+764	chiesa	n	f	church
+765	entro	prep		within, by, no later than
+766	maggiore	adj		bigger, greater; biggest, greatest; longer, longest
+767	pubblico	adj		public; the public; audience
+768	lato	n	m	side
+769	salire	verb		to go up, to come up; to ride, to mount, to board
+770	mare	n	m	sea
+771	dito	n	m	finger; toe
+772	spettacolo	n	m	show, performance, play, review; sight, view, spectacle
+773	tavolo	n	m	table, board, desk; board, panel
+774	speranza	n	f	hope
+775	iniziato	adj		initiated; initiate
+776	dunque	conj		so; then, afterwards; hence, therefore, thus
+777	operazione	n	f	operation; surgery; process
+778	infatti	adv		indeed; indeed, precisely, exactly, of course
+779	esempio	n	m	example; specimen
+780	buonanotte	intj		good night
+781	caccia	n	f	hunting; shooting; look out
+782	certamente	adv		certainly, definitely, surely, of course
+783	ovunque	adv		wherever, anywhere, everywhere
+784	toccare	verb		to touch; to be entitled to, to be up to
+785	fu	adj		deceased, late
+786	costruire	verb		to build, construct; to plan, frame
+787	nato	adj		born; né
+788	traccia	n	f	trace; sketch or blueprint; chase
+789	agli	contraction		to the, at the
+790	regina	n	f	queen
+791	responsabile	n	mf	person responsible, manager; person in charge; culprit
+792	cucina	n	f	kitchen; cooking, cookery, cuisine, food
+793	immagine	n	f	image; imago
+794	pranzare	verb		to lunch, have lunch; to dine, have dinner; to eat
+795	giudice	n	mf	judge, magistrate; umpire, judge
+796	finestra	n	f	window
+797	stanotte	adv		tonight; last night
+798	rotto	adj		broken
+799	possibilità	n	f	possibility; opportunity, chance, occasion
+800	camminare	verb		to proceed; to progress; walking
+801	maestro	adj		proficient, accomplished, expert; main, most important
+802	rompere	verb		to break; to break through; to overflow
+803	affatto	adv		completely
+804	ritornare	verb		to return, to go back
+805	arrabbiato	adj		mad, rabid; mad, angry
+806	barca	n	f	boat; skiff; sheaf
+807	classe	n	f	class; classroom; style
+808	inferno	adj		hellish, infernal; lower, inferior; hell
+809	differenza	n	f	difference
+810	trattare	verb		to treat, to handle, to deal with; to deal in, to trade
+811	stagione	n	f	season; weather
+812	luce	n	f	light; clearance; span
+813	cuore	n	m	heart; breast, bosom
+814	locale	adj		local
+815	comune	adj		mutual, common; usual, ordinary, common; majority, most
+816	mandato	n	m	mandate, charge, commission, task
+817	sistemare	verb		to settle, solve, fix, define
+818	accusa	n	f	accusation; charge
+819	documento	n	m	document
+820	promesso	adj		promised; betrothed
+821	pensiero	n	m	thought; worry
+822	telefono	n	m	telephone, phone
+823	tagliare	verb		to cut, to slash; to spike; to crop
+824	incidente	adj		incident; accident, crash
+825	desiderio	n	m	wish, desire, longing
+826	mica	adv		not at all, hardly
+827	sola	n	f	the only one, the only woman
+828	diretto	adv		direct, straight; direct, straight, immediate
+829	treno	n	m	train; gun carriage; retinue, escort
+830	banca	n	f	bank
+831	aereo	adj		aerial; aeroplane, airplane
+832	orribile	adj		horrible, loathsome; awful, dreadful; revolting, hideous
+833	pensarci	verb		to think about it; to take care of it; to deal with it
+834	ehm	intj		um, er expressing hesitation
+835	enorme	adj		huge, enormous, immense, great
+836	tocco	adj		touched; bruised; touch
+837	destro	adj		clever, able, dexterous; right, right-hand; right
+838	farla	verb		to make a fool of; to defecate
+839	parecchio	pron		quite a lot, rather a lot, a fair bit
+840	tale	det		such
+841	vino	n	m	wine
+842	privato	adj		private, personal; private person, private citizen
+843	dannazione	noun		damnation; damn, dammit, gee, blimey
+844	sergente	n	m	sergeant
+845	motivo	n	m	reason, ground; motive; motif, melody, aria
+846	scopare	verb		to sweep, to brush; to screw, to fuck
+847	matto	adj		mad, crazy; madman
+848	segnale	n	m	signal, sign
+849	messaggio	n	m	message
+850	colore	n	m	color/colour; hue; pip
+851	energia	n	f	energy
+852	pesce	n	m	fish
+853	offerta	n	f	offer; tender; bid
+854	luna	n	f	moon
+855	attraverso	prep		through; across; over
+856	esperienza	n	f	experience
+857	arte	n	f	art
+858	ospite	adj		hosting; visiting; host, hostess
+859	freddo	adj		cold; the cold; chill
+860	preferito	adj		favourite/favorite; favourite/favorite, darling, pet
+861	spirito	n	m	spirit, mind; sparkle, wit, esprit; alcohol
+862	pianeta	n	m	planet; chasuble, vestment
+863	carne	n	f	meat, flesh
+864	fidanzato	adj		engaged; fiancé; boyfriend
+865	nascosto	adj		hidden
+866	star	n	f	asterisk, pronunciation of * symbol
+867	pressione	n	f	pressure; blood pressure; steam
+868	cadavere	n	m	corpse, body, cadaver
+869	dieci	num		ten
+870	evitare	verb		to avoid, shy away from; to dodge; to ward off
+871	scatola	n	f	box; tin, can
+872	pelle	n	f	skin; hide; leather
+873	gatto	n	m	cat; tom, tomcat
+874	innocente	adj		innocent; not guilty; an innocent person
+875	studente	n	m	student; grader
+876	marito	n	m	husband
+877	giornale	n	m	newspaper; newspaper office; journal, review
+878	ricco	adj		rich, wealthy, affluent; rich, plentiful, abundant
+879	pomeriggio	n	m	afternoon
+880	condizione	n	f	condition; social background; class
+881	lottare	verb		to fight; to spar; to struggle
+882	figliolo	n	m	son; sonny
+883	edificio	n	m	building; organisation
+884	collega	n	mf	colleague
+885	colpevole	adj		guilty; culprit
+886	supporre	verb		to suppose
+887	sparire	verb		to disappear; to vanish, to fade; to go away
+888	incidere	verb		to affect, to influence; to record
+889	colpire	verb		to hit, strike, smite; to affect; to surprise, impress
+890	arrivederci	noun		goodbye, farewell
+891	periodo	n	m	period, time, span, run; year; moment
+892	caffè	n	m	coffee; café
+893	maledizione	n	f	curse, spell, malediction, bane
+894	affrontare	verb		to face or confront; to cope with
+895	legge	n	f	law
+896	ridicolo	adj		~laughable, ~funny; ridiculousness; scoff
+897	pulito	adv		cleanly, neatly; broke; clean place
+898	riprendere	verb		to take or grab again; to catch up to; to take back
+899	coppia	n	f	couple; pair; torque
+900	peggiore	adj		worse; the worst
+901	indagine	n	f	investigation, inquiry, probe, enquiry; research, search
+902	grave	adj		grave, serious; heavy; solemn
+903	nord	adj		northern; north
+904	rumore	n	m	noise, sound; reputation, rumour, name, repute
+905	riunione	n	f	meeting, assembly, conference
+906	controllo	n	m	test, check, checkup, visit; surveillance, watch
+907	campione	adj		champion; sample, model; champion, ace, master
+908	soffrire	verb		to suffer, to feel, to go through
+909	averla	n	f	shrike
+910	interno	adj		inside, indoor; internal, interior, inner
+911	perciò	conj		so, therefore, consequently, thus
+912	fantasma	n	m	ghost, spectre; illusion
+913	indossare	verb		to put on, to don, to wear
+914	colpito	adj		struck; stricken
+915	zia	n	f	aunt
+916	interesse	n	m	interest, concern; interest; money, money-making
+917	tenero	adj		tender, soft
+918	mantenere	verb		to maintain, to keep; to conserve
+919	farcela	verb		to be able to keep going; to be able to go on
+920	vento	n	m	wind
+921	turno	n	m	turn; shift; duty, guard
+922	esame	n	m	examination, test; examination, exam
+923	riconoscere	verb		to recognize; to acknowledge; to admit
+924	francese	adj		French; Frenchman, Frenchwoman, Frenchperson
+925	sinistro	adj		left; sinister
+926	permesso	adj		allowed, permitted; clearance; said to ask for permission
+927	conta	n	f	count, counting; counting-out game
+928	inutile	adj		useless, unnecessary, needless; ineffective
+929	legale	adj		lawful, legitimate; law; legal
+930	laboratorio	n	m	laboratory, lab; workshop, workroom; workshop activity
+931	soprattutto	adv		above all, most, most of all
+932	porco	adj		terrible, dirty, bad; pig, pork; a lecherous man
+933	medicina	n	f	medicine
+934	passaggio	n	m	passage, passing, gap; transfer, transition; route
+935	governare	verb		to feed, to groom, to look after
+936	scomparso	adj		lost, vanished, disappeared; dead, deceased
+937	lingua	n	f	tongue; language; strip, tongue
+938	criminale	adj		criminal
+939	sentimento	n	m	feeling, emotion, sentiment; sensation; sense
+940	ufficio	n	m	office
+941	verde	adj		green; pale; unripe
+942	inizio	n	m	beginning, start, inception; opening
+943	guida	n	f	guide; driving; handbook, manual
+944	malattia	n	f	illness, sickness, disease, ailment
+945	salva	n	f	volley, salvo; salvo, volley, storm
+946	nuova	n	f	news
+947	battaglia	n	f	battle; fight
+948	cavolo	n	m	cabbage
+949	buttare	verb		to throw about, to waste; to put out, to sprout, to shoot
+950	gestire	verb		to manage, run or administer
+951	contrario	adj		contrary, opposite, alien; opposite, contrary; antonym
+952	utile	adj		useful
+953	politico	adj		political; politician
+954	famoso	adj		famous, well-known, renowned; infamous, notorious
+955	dritto	adv		straight, directly; straight, direct; right side
+956	stazione	n	f	station
+957	muoversi	verb		to move, to shift; to hurry up, to hurry
+958	occupato	adj		occupied, busy, engaged
+959	finto	adj		false; fake; intended to mislead or distract
+960	emergenza	n	f	emergency; emergence; phenomenon, finding, act
+961	stanco	adj		tired; bored
+962	presente	adj		present; this; present tense
+963	mente	n	f	mind
+964	opera	n	f	work; opera
+965	pagato	adj		paid
+966	peccato	noun		sin; what a shame!; what a pity!
+967	onesto	adj		fair, just, decent, reasonable; honest, chaste, virtuous
+968	telecamera	n	f	television camera; camera
+969	debole	adj		weak, dim, faint; weakling; weakness
+970	spaventare	verb		to frighten, scare, spook
+971	scala	n	f	ladder; stair; scale
+972	sud	n	m	south
+973	durare	verb		to last
+974	farsi	verb		to become; to make oneself; to elaborate on in one's mind
+975	leggero	adj		light; slight; thin
+976	profondo	adv		deep, deeply, profoundly; deep, profound; depths
+977	angelo	n	m	angel
+978	fumare	verb		to smoke; to emit vapor or steam; to give in
+979	dente	n	m	tooth; cog, prong
+980	impazzire	verb		to go mad, to go crazy; to curdle
+981	progettare	verb		to plan, make plans for; to plan, design
+982	firmare	verb		to sign
+983	vestire	verb		to dress; to clothe; to make somebody's clothes
+984	maledetto	adj		cursed, damned; damn
+985	invitare	verb		to invite
+986	ammettere	verb		to admit, accept, acknowledge; to suppose, grant
+987	naturalmente	adv		naturally, of course, sure; naturally, by nature
+988	nervoso	adj		nerve; nervous; irritable, touchy, cross
+989	cugino	n	m	a male cousin
+990	odore	n	m	herbs
+991	frega	n	f	synonym of fregagione; heat, especially of fish
+992	sveglio	adj		awake; cunning
+993	torto	adj		twisted, bent, crooked; wrong, injustice
+994	urlare	verb		to scream, to yell; to howl
+995	colazione	n	f	breakfast; lunch; light meal, collation
+996	collo	n	m	neck; collar; parcel, package
+997	interessante	adj		interesting
+998	rovinare	verb		to ruin, to wreck, to spoil, to botch
+999	fiducia	n	f	trust, faith; confidence; credit
+1000	impronta	n	f	imprint, impression, print, mark, trace; footprint; sign
+1001	guaio	n	m	hardship, misfortune
+1002	fiore	n	m	surface; pl clubs
+1003	saputo	adj		that acts like a know-it-all; know-it-all
+1004	principe	n	m	prince
+1005	furgone	n	m	van; hearse; removal van
+1006	isola	n	f	island, isle
+1007	unica	n	f	only thing
+1008	memoria	n	f	memory, recall; memory, recollection, remembrance; memory
+1009	rapporto	n	m	report, statement, account
+1010	carriera	n	f	career; the fastest gait
+1011	blu	adj		blue
+1012	assurdo	n	m	absurdity
+1013	sensazione	n	f	sensation, feeling
+1014	coltello	n	m	knife
+1015	pesare	verb		to weigh; to be heavy; to weigh on, to burden
+1016	pausa	n	f	pause, break, stop, interval
+1017	tranne	prep		except, but, apart from
+1018	pubblicare	verb		to publish
+1019	ubriaco	adj		drunk; blotto; a drunk person, a blotto
+1020	sospettare	verb		to suspect; to think, to imagine, to suspect
+1021	corte	n	f	courtyard; court
+1022	nipote	n	mf	grandchild, grandson, granddaughter
+1023	cerchio	n	m	circle; hoop of a barrel
+1024	vuoto	adj		empty, vacant; gap; vacancy
+1025	militare	verb		to serve as a soldier, to militate; military; army
+1026	giustizia	n	f	justice, fairness, equity; law, justice, law enforcement
+1027	immediatamente	adv		directly; as soon as possible; instantly
+1028	pagina	n	f	page
+1029	costa	n	f	coast
+1030	baciare	verb		to kiss
+1031	grandioso	adj		grandiose, magnificent
+1032	caduto	adj		fallen; dead; dead soldier
+1033	vacanza	n	f	holiday, vacation
+1034	guadagnare	verb		to earn; to gain, to get, to obtain; to win
+1035	sceriffo	n	m	sheriff; sharif
+1036	capace	adj		large, capacious; able, capable, clever
+1037	particolare	adj		particular, private, personal; detail, particular
+1038	respirare	verb		to breathe
+1039	segnare	verb		to mark, mark out, or tick; to point or point out
+1040	risultato	n	m	result, outcome, issue
+1041	fianco	n	m	flank, haunch; side
+1042	principale	adj		main, principal; major, flagship; boss
+1043	razza	n	f	race, breed; kind, type; family, descent
+1044	dipartimento	n	m	department, district
+1045	termine	n	m	end, close; limit, term, date, time; term, word
+1046	segno	n	m	sign; mark, scratch; indication
+1047	praticamente	adv		practically; almost
+1048	bicchiere	n	m	glass, cup, tumbler; glass; beaker
+1049	bottiglia	n	f	bottle
+1050	accanto	prep		beside; next to; nearby
+1051	minaccia	n	f	threat, menace
+1052	doppio	adv		double; two; double, dual
+1053	innamorato	adj		in love, loving, smitten; lover, boyfriend, sweetheart
+1054	convincere	verb		to convince, persuade, argue, satisfy
+1055	falso	adj		false; sham; forgery
+1056	tedesco	adj		German; German language
+1057	osso	n	m	bone; stone, pit
+1058	piatto	adj		flat; plate; dish
+1059	battere	verb		to beat, to strike, to hit
+1060	rosa	adj		pink; romantic; gossip
+1061	persino	adv		even
+1062	appartenere	verb		to belong; to concern, to pertain to
+1063	campo	n	m	field; battlefield, airfield; range
+1064	uscita	n	f	exit, way out; loophole; outing, trip
+1065	nudo	adj		naked, nude, bare; nude
+1066	naso	n	m	nose
+1067	faccenda	n	f	task, labour/labor
+1068	colonnello	n	m	colonel
+1069	discutere	verb		to discuss, debate, moot, question; to argue
+1070	buio	adj		dark; darkness, dark
+1071	ladro	adj		thieving, dishonest; thief, lift; burglar
+1072	popolare	verb		to populate, to people; to populate, to inhabit
+1073	nascere	verb		to be born; to bud, to sprout
+1074	conoscenza	n	f	knowledge, cognition; acquaintance; consciousness
+1075	laggiù	adv		down there, down below; over there
+1076	soluzione	n	f	solution; liquor; solution, resolution
+1077	valore	n	m	value
+1078	tribunale	n	m	court; judicature
+1079	adulto	adj		adult, grown-up; adult
+1080	riposare	verb		to rest; to rest, to lie, to be buried
+1081	braccio	n	m	arm; upper arm; branch
+1082	filo	n	m	thread; yarn; line
+1083	alzato	adj		raised; up; elevation
+1084	infermiera	n	f	female nurse
+1085	evento	n	m	event
+1086	considerare	verb		to provide for; to take into account
+1087	perdita	n	f	loss, waste, deprivation; leak, leakage
+1088	sedia	n	f	chair
+1089	setta	n	f	sect
+1090	natura	n	f	nature; essence, character
+1091	mostro	n	m	monster
+1092	beccare	verb		to peck; to peck up; to sting or bite
+1093	seguito	adj		popular, successful
+1094	assicurare	verb		to assure, guarantee; to ensure, provide
+1095	vista	n	f	sight, eyesight, vision, visual acuity; a view, panorama
+1096	assistere	verb		to assist; to witness; to behold, to watch
+1097	anzi	conj		on the contrary; or rather; or better still
+1098	sopravvivere	verb		to survive; to outlive
+1099	uguale	adj		equal, the same
+1100	paio	n	m	pair
+1101	fidare	verb		to entrust; to give on credit, to rent out; to have faith
+1102	fiume	n	m	river
+1103	apprezzare	verb		to appreciate, to esteem, to value
+1104	fido	adj		faithful, loyal; a credit concession
+1105	bambina	n	f	babe
+1106	conversazione	n	f	conversation, talk, interview
+1107	coinvolto	adj		involved or implicated
+1108	richiesto	adj		required, needed; popular, in demand, sought-after
+1109	montagna	n	f	mountain
+1110	preparato	adj		prepared; ready, keen; preparation
+1111	sessuale	adj		sex; sexual
+1112	odio	n	m	hatred; aversion; an object of hatred
+1113	bloccato	adj		blocked; stuck
+1114	danno	n	m	damage, harm, injury; mischief
+1115	centrale	adj		central; main; head office
+1116	magia	n	f	magic; spell, charm, conjuration
+1117	cresciuto	adj		grown-up, grown, developed
+1118	minimo	adj		minimum, least
+1119	teoria	n	f	theory
+1120	proiettile	adj		synonym of propulsivo; projectile; bullet
+1121	litigare	verb		to quarrel, to fight, to argue; to break up
+1122	sorridere	verb		to smile, to grin
+1123	ponte	adj		transition; bridging, transitional; bridge
+1124	ala	n	f	wing
+1125	accesso	n	m	access, admittance, approach; login
+1126	dettaglio	n	m	detail
+1127	stavolta	adv		this time
+1128	limite	n	m	limit, limitation, bounds; boundary, border; line
+1129	ammazzare	verb		to kill, murder
+1130	organizzare	verb		to organize, arrange, set up
+1131	ripetere	verb		to repeat
+1132	oggetto	n	m	object
+1133	metà	n	f	half; centre, mid-
+1134	dannato	adj		damned; damned soul
+1135	stile	n	m	style; class
+1136	distrutto	adj		distraught; tired, stuffed
+1137	viaggio	n	m	journey, trip, tour, voyage
+1138	risposta	n	f	answer, reply, response, feedback
+1139	russo	adj		Russian; the Russian language
+1140	chiamata	n	f	call; summons
+1141	finale	adj		final, ending; end, ending, conclusion; finish
+1142	lupo	n	m	wolf
+1143	campagna	n	f	rural area: country, countryside
+1144	rilassato	adj		relaxed, easy, calm, laid-back; loose, lax
+1145	retro	adv		behind; back, rear, reverse
+1146	scherzo	n	m	joke, jest, trick, hoax, frolic
+1147	sicura	n	f	safety catch; safety lock
+1148	pessimo	adj		very bad, awful, foul, dreadful
+1149	spada	n	f	sword; épée; spades
+1150	fiero	adj		fierce, specifically; audacious, bold, daring; proud
+1151	mosso	adj		rough; wavy; blurred
+1152	area	n	f	area, surface; land, ground; field, sector
+1153	atto	adj		fit or capable; act, deed; document, deed, certificate
+1154	ultimamente	adv		lately, recently, of late
+1155	prigioniero	adj		imprisoned, captive; prisoner, captive
+1156	licenziare	verb		to dismiss; to lay off, to make redundant; to graduate
+1157	consiglio	n	m	advice, counsel; council
+1158	scelta	n	f	choice; selection, pleasure
+1159	ferire	verb		to wound, to injure, to hurt
+1160	spia	adj		spy; spy, bug; light, gauge, indicator
+1161	rifiutare	verb		to be unwilling to accept or receive
+1162	procuratore	n	m	someone who holds power of attorney
+1163	vinto	adj		defeated, beaten; loser
+1164	genio	n	m	genius; spirit, genie; the engineers, corps
+1165	bugiardo	adj		lying, false, deceitful, untruthful; liar
+1166	cappello	n	m	hat
+1167	stampa	adj		press, media; press; print
+1168	nazionale	adj		home; national, domestic; national sports team
+1169	riportare	verb		to report, carry, publish
+1170	tradurre	verb		to translate; to transfer
+1171	ognuno	pron		each one, all; everyone, everybody
+1172	pista	noun		track, trail, scent, clue; make way
+1173	motore	n	m	engine, motor
+1174	capitano	n	m	captain
+1175	debito	adj		due, proper; debt
+1176	esperto	adj		experienced, expert, skilled
+1177	sopportare	verb		to bear, sustain, carry, take, withstand
+1178	villaggio	n	m	village, hamlet
+1179	naturale	adj		natural; still
+1180	sguardo	n	m	glance, look; look, expression; view
+1181	studio	n	m	study; perusal; office
+1182	quarto	adj		fourth; quarter; quarter, fourth
+1183	significare	verb		to mean, to signify
+1184	estate	n	f	summer
+1185	principessa	n	f	princess
+1186	bastare	verb		to be enough; to be able; to last
+1187	vattene	intj		shoo!, clear off!, go away!, flip off!
+1188	pollo	n	m	chicken
+1189	schiena	n	f	back
+1190	guai	intj		woe!
+1191	federale	adj		federal
+1192	palazzo	n	m	a royal palace; a palatial urban building, a palazzo
+1193	valigia	n	f	suitcase
+1194	nonostante	prep		in spite of; notwithstanding; despite
+1195	bellezza	n	f	beauty; loveliness; handsomeness
+1196	convinto	adj		fervent, keen, sure, true blue; convinced, persuaded
+1197	carico	adj		loaded, laden; loaded; charged
+1198	sporco	adj		dirty, filthy, unclean, soiled; dirt, filth, much
+1199	paga	n	f	pay; wages; reward, recompense
+1200	orologio	n	m	clock, watch
+1201	camion	n	m	lorry, truck
+1202	chiaramente	adv		obviously, evidently
+1203	straordinario	adj		extraordinary; overtime; extraordinary thing
+1204	importanza	n	f	importance, consequence, significance
+1205	bacio	adj		shady; kiss; shade
+1206	troia	n	f	sow
+1207	completo	adj		complete, entire, full, whole; complete, absolute, total
+1208	proprietario	n	m	owner, proprietary, proprietor, landlord
+1209	amica	n	f	girlfriend
+1210	costare	verb		to cost
+1211	superare	verb		to exceed; to cross or get over; to excel
+1212	gara	n	f	competition; contest; event
+1213	antico	adj		ancient; anterior, front; synonym of anteriore
+1214	sette	num		seven
+1215	buonasera	intj		good evening
+1216	decisamente	adv		decisively, resolutely
+1217	contatto	n	m	contact
+1218	comodo	adj		convenient, handy; easy, cushy; comfortable, snug
+1219	battuto	adj		beaten, struck; defeated, overcome, beaten
+1220	orgoglioso	adj		proud; haughty
+1221	rivedere	verb		to see again, meet again; to return to, go back to
+1222	secolo	n	m	century; age, time, era; ages
+1223	positivo	adj		positive
+1224	bagno	n	m	bath; swim, bathe; bathroom
+1225	fingere	verb		to pretend; to feign; to dissemble
+1226	pietra	n	f	stone
+1227	compito	adj		poised; polite, well-mannered; job, task
+1228	maschio	adj		male, masculine; virile, manlike, manful, manly; vigorous
+1229	fresco	adj		fresh; cool; wet, fresh
+1230	distanza	n	f	distance, interval
+1231	quartiere	n	m	quarter; district, area; baulk
+1232	ordinare	verb		to order; to arrange; to prescribe
+1233	tetto	n	m	roof; cap
+1234	opinione	n	f	opinion, mind, view, attitude
+1235	bloccare	verb		to block, block up, block off; to isolate
+1236	scorrere	verb		to pass, to fly, to roll by
+1237	fonte	n	f	source, spring; source or fount; font
+1238	erba	n	f	grass; herb
+1239	lanciare	verb		to throw; to sling; to launch
+1240	esercitare	verb		to train; to drill; to accustom
+1241	sale	n	m	salt, sal
+1242	fila	n	f	line, rank; row, course; queue, line
+1243	fuggire	verb		to escape, run away, scurry away; to escape, to avoid
+1244	giardino	n	m	garden
+1245	esercito	adj		exercised; practised; trained
+1246	super	n	m	the best; superphosphate; the best grade of petrol
+1247	strega	n	f	witch, hag
+1248	eppure	conj		and yet, but, all the same, still
+1249	spiaggia	n	f	beach
+1250	cinese	adj		Chinese; a Chinese person
+1251	grasso	adj		fat; fatty, greasy; succulent
+1252	doccia	n	f	shower; drainpipe; plaster cast
+1253	causare	verb		to cause
+1254	recuperare	verb		to salvage, rescue; to recycle, restore, reclaim
+1255	richiedere	verb		to ask for, demand, apply for; to request, exact, demand
+1256	latta	n	f	tin; tin, can
+1257	massimo	adj		maximum
+1258	onda	n	f	wave
+1259	fucile	n	m	long gun, rifle
+1260	ruolo	n	m	role
+1261	vittoria	n	f	victory
+1262	creatura	n	f	creature
+1263	sigaretta	n	f	cigarette
+1264	purtroppo	adv		unfortunately, regretfully, regrettably
+1265	impegnato	adj		pawned; busy, occupied; committed
+1266	cieco	adj		blind; blind person
+1267	sparato	n	m	the collar of a men's dress shirt
+1268	martin	n	m	only used in martin pescatore
+1269	direttamente	adv		directly; straight, direct; personally
+1270	silenzio	noun		silence, quiet; silence!; shut up!
+1271	cento	num		hundred, one hundred
+1272	affari	n	m	business
+1273	tentare	verb		to try, to attempt
+1274	seriamente	adv		seriously; really
+1275	maniera	n	f	manner, way; style; manners
+1276	lavorato	adj		tooled; carved; wrought
+1277	cittadino	adj		town, city; civic, urban; citizen, subject
+1278	rischio	n	m	risk, chance, hazard, peril, danger; threat, jeopardy
+1279	universo	n	m	universe
+1280	disturbare	verb		to upset, disrupt; to interfere, jam
+1281	largo	adj		wide, broad; ample, wide, large; open sea
+1282	familiare	adj		family; domestic; familiar, well-known
+1283	allarme	n	m	alarm; alert
+1284	orecchio	n	m	ear; hearing; an ear for music
+1285	funerale	n	m	funeral; a funeral
+1286	copia	n	f	copy; print
+1287	coprire	verb		to cover; to heap
+1288	direzione	n	f	direction, way, course
+1289	altezza	n	f	height, altitude, tallness; top, peak, summit
+1290	ebreo	adj		Hebrew, Jewish; Hebrew, Jew
+1291	età	n	f	age; age, era, period
+1292	oro	adj		gold; gold, gold medal; gold jewels
+1293	membro	n	m	member; penis; member, limb
+1294	abbandonare	verb		to abandon; to give up on, to abandon; to give up
+1295	cinema	n	m	cinema, movie theater, film theatre
+1296	albero	n	m	tree; shaft, spindle; poplar tree
+1297	trappola	n	f	trap, snare, catch
+1298	copertura	n	f	covering; roofing; cover
+1299	recente	adj		recent
+1300	internet	adj		web, internet
+1301	assumere	verb		to take on, assume; to employ, hire; to consume
+1302	noto	adj		of common knowledge; well-known, known; famous, notorious
+1303	cancro	n	m	cancer
+1304	sbrigarsi	verb		to get rid; to hasten; to hurry up
+1305	società	n	f	society, community; society, association, club, circle
+1306	sito	n	m	site, specifically
+1307	sbaglio	n	m	mistake, failure, goof
+1308	civile	adj		civil; civilian; civilized, polite
+1309	cella	n	f	cell
+1310	uccello	n	m	bird
+1311	interessato	adj		concerned, involved; interested, selfish
+1312	perfettamente	adv		perfectly
+1313	autobus	n	m	bus
+1314	raccogliere	verb		to pick up, glean; to pick, pluck, harvest, reap
+1315	pillola	n	f	pill; the pill
+1316	sabato	n	m	Saturday
+1317	prendersi	verb		to grab or take hold; to grab; to begin to feel
+1318	fermarsi	verb		to stop, halt
+1319	superiore	adj		superior; greater; larger
+1320	amato	adj		beloved, dear, loved, darling; favourite/favorite
+1321	fisico	adj		physical; physicist; physique
+1322	fidarsi	verb		to trust; to rely
+1323	padrona	n	f	mistress, lady; owner; hostess
+1324	ministro	n	m	minister
+1325	bosco	n	m	woodland
+1326	liceo	n	m	lyceum
+1327	artista	n	mf	artist
+1328	noioso	adj		boring, tedious, dull, tiresome; bore
+1329	giornalista	n	mf	journalist
+1330	viso	n	m	face
+1331	armato	adj		armed; reinforced; equipped
+1332	cambiamento	n	m	a change or shift; a turn
+1333	sociale	adj		social, societal; partnership, company, form; corporate
+1334	ginocchio	n	m	knee
+1335	sposa	n	f	bride, wife
+1336	mostra	n	f	exhibition, show
+1337	trasferire	verb		to transfer, move, remove, shift; to convey, transfer
+1338	velocemente	adv		quickly, speedily, fast, rapidly
+1339	killer	n	m	hitman; murderer, assassin
+1340	paradiso	n	m	paradise
+1341	rabbia	n	f	anger, chafe; rabies
+1342	fuga	n	f	flight, escape; leak, leakage; breakaway, break
+1343	vecchia	n	f	an old woman
+1344	mancato	adj		missed; lost, wasted; failed
+1345	tasca	n	f	pocket
+1346	voto	n	m	vow; vote, ballot; mark, grade
+1347	darsi	verb		to give oneself to, yield to; to start, begin
+1348	violenza	n	f	violence
+1349	amicizia	n	f	friendship; friends
+1350	bestia	n	f	beast
+1351	alzare	verb		to lift, to raise, to heave; to raise, to put up, to up
+1352	giacca	n	f	jacket, coat
+1353	delizioso	adj		exquisite, delightful; delicious, exquisite
+1354	libertà	n	f	freedom; liberty
+1355	bugia	n	f	lie, untruth; similar to angel wings; candleholder
+1356	centinaio	n	m	hundreds, dozens
+1357	cancellare	verb		to delete, to rub out; to cross out; to cancel, to scrub
+1358	vampiro	n	m	vampire; vampire bat
+1359	nazione	n	f	nation
+1360	sincero	adj		sincere, honest
+1361	ombra	n	f	shade, shadow
+1362	medio	adj		mean, average; middle finger, tall man
+1363	rete	n	f	net, mesh; network; channel
+1364	magnifico	adj		magnificent; marvellous, wonderful; gorgeous, superb
+1365	gratis	adv		for free, gratis; free
+1366	coraggioso	adj		brave, courageous, daring, doughty
+1367	armadio	n	m	wardrobe, closet, cupboard, cabinet
+1368	vendetta	n	f	revenge, vengeance
+1369	attacco	n	m	attack, assault; attack, criticism; attack, fit, bout
+1370	dichiarazione	n	f	bid, bidding
+1371	pilota	adj		pilot; driver
+1372	produrre	verb		to produce, yield, bear, generate
+1373	zero	noun		nil; not at all
+1374	venuta	n	f	coming, arrival; female comer
+1375	puro	adj		pure
+1376	abbandonato	adj		abandoned; deserted; neglected
+1377	mattino	n	m	morning
+1378	dallo	verb		give it!; from the
+1379	versione	n	f	version
+1380	legato	adj		awkward, stiff; linked, connected, tied; legate
+1381	tecnico	adj		technical; technician; engineer
+1382	conseguenza	n	f	consequence
+1383	personaggio	n	m	figure, personality, personage; character
+1384	magico	adj		magic; enchanting
+1385	domenica	n	f	Sunday
+1386	tenente	adj		tenacious; resistant; lieutenant
+1387	avvicinare	verb		to move near, move closer, bring near
+1388	presenza	n	f	presence; attendance
+1389	progetto	n	m	plan, project, design, scheme, layout
+1390	invitato	n	m	guest
+1391	spostare	verb		to move, to shift; to change; to transfer
+1392	romantico	adj		romantic, sentimental, emotional; romantic
+1393	mentito	adj		false; fake, sham, imitation
+1394	viva	intj		hooray!; long live ... !; three cheers for ... !
+1395	costume	n	m	a custom, habit; a costume; a swimsuit
+1396	tratto	adj		taken, based; stroke, line
+1397	possedere	verb		to possess, have, own; to master
+1398	sugli	contraction		on the
+1399	obiettivo	adj		objective; goal
+1400	sciocco	adj		silly, foolish, stupid, daft
+1401	domattina	adv		tomorrow morning
+1402	credito	n	m	credit
+1403	bruciare	verb		to burn; to sear
+1404	segretario	n	m	secretary; leader; secretary bird
+1405	protezione	n	f	protection
+1406	togliersi	verb		to get out of the way
+1407	aeroporto	n	m	airport, airfield
+1408	dubbio	n	m	doubt, uncertainty, suspicion
+1409	attore	n	m	actor, player
+1410	legame	n	m	link, bond; connection, relationship, tie
+1411	divorziare	verb		to divorce, to get divorced
+1412	prestito	n	m	loan; loanword
+1413	folla	n	f	crowd; mob; multitude, host
+1414	donare	verb		to give as a gift; to donate; to make a donation
+1415	sorpresa	n	f	surprise
+1416	est	n	m	east
+1417	confermare	verb		to confirm
+1418	terapia	n	f	therapy, treatment
+1419	banda	n	f	side; tape or strip; band
+1420	cibo	n	m	food
+1421	pizza	n	f	reel; bore
+1422	riguardo	n	m	respect, connection, regard
+1423	scomparire	verb		to disappear, vanish
+1424	gioia	n	f	joy, delight; synonym of gioiello
+1425	registrare	verb		to register, record, note; to record, tape, video
+1426	scienza	n	f	science; learning, knowledge
+1427	attraversare	verb		to cross, to go through, to span
+1428	richiamare	verb		to call again, call back, recall; to attract, draw, call
+1429	venduto	adj		corrupt, sellout; a sellout
+1430	salutare	verb		to welcome, to greet, to salute
+1431	rinunciare	verb		to renounce, give up, abandon, forgo
+1432	indiano	adj		Indian; Indian, Native American
+1433	spingere	verb		to push, press; to shove; to drive, lead
+1434	pratico	adj		practical; experienced, skilled; practical person
+1435	fico	n	m	fig
+1436	taglia	n	f	size; size or dimensions
+1437	esplosione	n	f	explosion, blast, burst; explosion; release
+1438	festeggiare	verb		to celebrate; to welcome warmly; to celebrate, to party
+1439	orso	n	m	bear
+1440	indovinare	verb		to guess; to predict; to divine, to foretell
+1441	confine	n	m	border, frontier; boundary
+1442	roma	n		a type of rice
+1443	fastidio	n	m	trouble, bother, nuisance
+1444	topo	n	m	mouse, rat; thief
+1445	ambulanza	n	f	ambulance; field hospital
+1446	senatore	n	m	senator, member of the Senate
+1447	dappertutto	adv		everywhere, all over the place
+1448	tè	n	m	tea
+1449	esplodere	verb		to fire
+1450	condividere	verb		to share
+1451	arrivi	n	m	arrivals
+1452	finora	adv		so far, till now, up to now, yet
+1453	gas	n	m	carbon dioxide; petrol; poison gas
+1454	agenzia	n	f	agency, bureau; branch office
+1455	patto	n	m	pact, agreement
+1456	negativo	adj		negative
+1457	camicia	n	f	shirt, dress shirt; jacket; armour/armor
+1458	sprecare	verb		to waste; to squander
+1459	moto	n	f	motorcycle; movement; motion
+1460	percento	n	m	percent
+1461	grato	adj		appreciated, welcome; grateful
+1462	parcheggiare	verb		to park
+1463	vantaggio	n	m	advantage, vantage; favour/favor, plus, benefit, edge
+1464	aumentare	verb		to increase, to rise, to spike, to go up
+1465	assieme	adv		together; along; synonym of insieme
+1466	sostenere	verb		to sustain, to bear, to stand, to suffer; to play, to act
+1467	rovinato	adj		ruined, damaged
+1468	votare	verb		to vote; to put to a vote; to approve by vote, to vote in
+1469	muro	n	m	wall
+1470	giocatore	n	m	player
+1471	pane	n	m	bread; block; thread
+1472	accidente	n	m	accident, mishap
+1473	appunto	adv		exactly, precisely; note; reproach
+1474	gloria	n	f	glory; praise
+1475	coinvolgere	verb		to involve, to implicate
+1476	vendita	n	f	sale; shop; transfer
+1477	tazza	n	f	cup, mug
+1478	svegliare	verb		to wake up, to awaken
+1479	intervento	n	m	intervention; presence, attendance; operation, surgery
+1480	confuso	adj		confused; muddled; embarrassed
+1481	chilo	n	m	kilo; chyle
+1482	accetto	adj		welcome
+1483	anziano	adj		elder, senior; aged
+1484	geloso	adj		jealous
+1485	livello	n	m	level; level, tier; plane
+1486	gola	n	f	throat; gluttony; gorge, defile
+1487	adorabile	adj		adorable, sweet, lovely
+1488	crisi	n	f	crisis; fit; panic
+1489	cameriera	n	f	waitress; maid, housemaid; chambermaid
+1490	cacciare	verb		to hunt, to prey on; to hunt, to shoot, to snare
+1491	resistere	verb		to resist; to withstand; to endure
+1492	catturare	verb		to capture, to catch; to seize; to download
+1493	cambio	n	m	exchange; change; gear, stickshift
+1494	simpatico	adj		sympathetic, invisible; sympathetic
+1495	polvere	n	f	dust, powder
+1496	commettere	verb		to commit, to perpetrate; to join or fit together
+1497	accendere	verb		to light, set alight, ignite, kindle; to turn on
+1498	parente	n	mf	relative, relation; sibling
+1499	materiale	adj		material; physical, bodily; rough, uncouth
+1500	scientifico	adj		scientific
+1501	terreno	adj		ground; earthly, worldly, terrene, terrestrial
+1502	scambiare	verb		to exchange, swap, switch, bandy
+1503	totale	adj		total; absolute, unconditional, implicit
+1504	rapina	n	f	robbery, mugging; plunder
+1505	visione	n	f	vision; sight; view
+1506	italiano	adj		Italian; the Italian language
+1507	cavare	verb		to take off; to get or obtain; to profit
+1508	lord	n	m	gentleman
+1509	furto	n	m	theft; plagiarism; stolen goods
+1510	originale	adj		original; genuine, pure; character, odd person
+1511	sterlina	n	f	pound, sterling
+1512	femmina	adj		female
+1513	cucinare	verb		to cook
+1514	corda	n	f	rope; chord, cord; chord
+1515	metterci	verb		to take
+1516	funzione	n	f	function; office, position; service
+1517	condurre	verb		to lead, to guide, to escort
+1518	calcio	n	m	a kick; association football, soccer; butt
+1519	accompagnare	verb		to go with, come with, accompany, escort
+1520	mettersi	verb		to put on, wear; to start, begin, set about, set, turn to
+1521	picchiare	verb		to beat, to hit, to thrash, to hammer
+1522	lago	n	m	lake
+1523	commissione	n	f	commission, committee, board; commission, fee, charge
+1524	demone	n	m	demon
+1525	emozione	n	f	emotion; excitement
+1526	pioggia	n	f	rain
+1527	tenda	n	f	tent; curtain, blind, shade; awning, sunshade, sunblind
+1528	congratulazioni	intj		congratulations!
+1529	affittare	verb		to rent, to let, to hire out
+1530	vera	n	f	wedding ring, wedding band; puteal, wellhead
+1531	potente	adj		powerful, potent, mighty; powerful person
+1532	formaggio	n	m	cheese
+1533	analisi	n	f	analysis, testing, test; parsing
+1534	arrivo	n	m	arrival; finish, finish line
+1535	furbo	adj		astute, cunning, sly, wily, crafty
+1536	pulire	verb		to clean; to clear
+1537	sissignore	intj		"yes indeed, of course."
+1538	baby	adj		early, anticipated; made up of minors
+1539	risorsa	n	f	resource; asset
+1540	facilmente	adv		easily; probably
+1541	sufficiente	adj		sufficient, enough; self-important, haughty, conceited
+1542	attorno	adv		around
+1543	disgustoso	adj		disgusting, revolting, repellent
+1544	miglio	n	m	millet
+1545	corridoio	n	m	corridor, passage; aisle
+1546	preciso	adj		precise, exact, thorough; identical
+1547	tavola	n	f	table; board, panel, plank, slab; plate
+1548	professionista	adj		professional; professional, pro
+1549	speso	adj		spent
+1550	fallo	n	m	fault, error; foul; phallus
+1551	neppure	conj		not even
+1552	piscina	n	f	swimming pool; plunge pool
+1553	partecipare	verb		to attend, to be present; to inform, to acquaint
+1554	contratto	adj		contracted, shrunk, tense; contract, agreement, deed
+1555	scrivania	n	f	desk; synonym of desktop
+1556	moda	n	f	fashion, trend, style, vogue; fashion; craze, custom
+1557	suggerire	verb		to prompt
+1558	prezioso	adj		precious, valuable, costly, invaluable; jewel, valuable
+1559	ione	n	m	ion
+1560	centro	n	m	centre, center; middle, midpoint; core, heart
+1561	maschera	n	f	mask; commedia dell'arte stock character; usher
+1562	bevuto	adj		drunk, drunken
+1563	mollare	verb		to let go, get off; to drop, maroon; to punch, slap
+1564	accidenti	intj		expression of anger; damn it!; expression of amazement
+1565	solamente	adv		only, just, but, alone, merely
+1566	chissà	adv		who knows?
+1567	fase	n	f	stroke; line
+1568	reso	n	m	return; rhesus
+1569	magazzino	n	m	warehouse, store; stock; department store
+1570	stretto	adj		narrow; tight; strict
+1571	specialmente	adv		especially, particularly, mainly
+1572	perdonare	verb		to forgive, pardon, excuse; to forgive, pardon
+1573	ingresso	n	m	entrance, hall; entry, entrance
+1574	tomba	n	f	tomb, grave
+1575	tornata	n	f	round; session
+1576	illegale	adj		illegal, unlawful, lawless, false
+1577	insistere	verb		to insist on something; to harp on
+1578	insegnante	adj		teaching; teacher, master
+1579	tuttavia	conj		but, still; nevertheless, however
+1580	giapponese	adj		Japanese; stubborn
+1581	vomitare	verb		to vomit, to throw up
+1582	spendere	verb		to spend; expenditure
+1583	completare	verb		to finish, complete, conclude; to see through; to wrap up
+1584	carter	n	m	chain guard; oil sump
+1585	punta	n	f	point, head, tip, top, peak, end; toe; pinch, touch, hint
+1586	orario	adj		time; hourly, per hour; timetable, schedule
+1587	frattempo	n	m	meantime
+1588	pazzesco	adj		crazy, insane; nonsensical, preposterous
+1589	fiamma	n	f	flame; flash
+1590	puntato	adj		dotted, bulleted
+1591	elettrico	adj		electric
+1592	teatro	n	m	theater; drama
+1593	partita	n	f	match, game; lot, parcel, batch, stock; entry, item
+1594	marino	adj		sea, marine, nautical, seaside
+1595	castello	n	m	castle
+1596	discussione	n	f	discussion; argument; quarrel
+1597	prete	n	m	priest, clergyman, minister, pastor
+1598	continuato	adj		continued, continuous
+1599	morale	adj		moral; morals; moral philosophy
+1600	mappa	n	f	map; the wards of a traditional key

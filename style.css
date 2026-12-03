@@ -425,6 +425,10 @@ button.link:disabled { opacity: 0.4; cursor: default; }
 .deck-list .info { flex: 1; min-width: 0; }
 .deck-list .name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .deck-list .actions { display: flex; gap: 0.4rem; flex: none; }
+.library-head { margin-top: 2rem; margin-bottom: 0.25rem; }
+#libraryList .lang { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); background: none; border: 0; padding: 0.6rem 0 0; }
+#libraryList .name { white-space: normal; }
+#libraryList .pill:disabled { opacity: 0.6; cursor: default; }
 
 /* ---- dialogs ---- */
 

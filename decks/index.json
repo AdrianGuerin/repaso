@@ -1,0 +1,12 @@
+{
+  "format": "repaso-library",
+  "version": 1,
+  "decks": [
+    {"id": "spanish-top-500", "file": "decks/spanish-top-500.json", "language": "Spanish", "level": "Beginner", "name": "Spanish: 500 most common words", "description": "The 500 most frequent Spanish words with English meanings, most frequent first.", "cards": 500},
+    {"id": "spanish-501-1500", "file": "decks/spanish-501-1500.json", "language": "Spanish", "level": "Intermediate", "name": "Spanish: next 1,000 words (501–1,500)", "description": "Intermediate Spanish vocabulary: frequency ranks 501 to 1,500, with English meanings. Nouns come with their article.", "cards": 1000},
+    {"id": "french-top-500", "file": "decks/french-top-500.json", "language": "French", "level": "Beginner", "name": "French: 500 most common words", "description": "The 500 most frequent French words with English meanings, most frequent first. Nouns come with their article.", "cards": 500},
+    {"id": "french-501-1500", "file": "decks/french-501-1500.json", "language": "French", "level": "Intermediate", "name": "French: next 1,000 words (501–1,500)", "description": "Intermediate French vocabulary: frequency ranks 501 to 1,500, with English meanings. Nouns come with their article.", "cards": 1000},
+    {"id": "italian-top-500", "file": "decks/italian-top-500.json", "language": "Italian", "level": "Beginner", "name": "Italian: 500 most common words", "description": "The 500 most frequent Italian words with English meanings, most frequent first. Nouns come with their article.", "cards": 500},
+    {"id": "italian-501-1500", "file": "decks/italian-501-1500.json", "language": "Italian", "level": "Intermediate", "name": "Italian: next 1,000 words (501–1,500)", "description": "Intermediate Italian vocabulary: frequency ranks 501 to 1,500, with English meanings. Nouns come with their article.", "cards": 1000}
+  ]
+}

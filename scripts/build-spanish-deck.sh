@@ -8,17 +8,22 @@
 # dropped, senses tagged slang/vulgar/regional are skipped, and the back is kept
 # to a few meanings.
 #
-# Usage: scripts/build-spanish-deck.sh path/to/frequency.csv path/to/es-en.data [count]
+# Usage: scripts/build-spanish-deck.sh frequency.csv es-en.data [FROM TO DECK_ID "Name" "Description"]
+#   default: ranks 1-500 -> decks/spanish-top-500.json
 set -euo pipefail
 FREQ="$1"
 DICT="$2"
-COUNT="${3:-500}"
-OUT="$(dirname "$0")/../decks/spanish-top-500.json"
+FROM="${3:-1}"
+COUNT="${4:-500}"
+DECKID="${5:-spanish-top-500}"
+NAME="${6:-Spanish: 500 most common words}"
+DESC="${7:-The 500 most frequent Spanish words with English meanings, most frequent first.}"
+OUT="$(dirname "$0")/../decks/$DECKID.json"
 
 # Hand fixes: scripts/spanish-overrides.tsv (word, pos, back; back "-" = skip the word).
 OVERRIDES="$(dirname "$0")/spanish-overrides.tsv"
 
-awk -v COUNT="$COUNT" '
+awk -v FROM="$FROM" -v COUNT="$COUNT" '
 # ---- pass 0: overrides ---------------------------------------------------
 FILENAME == ARGV[1] { if (FNR > 1) { split($0, o, "\t"); ov[o[1] SUBSEP o[2]] = o[3] } next }
 function jesc(x) { gsub(/\\/, "\\\\", x); gsub(/"/, "\\\"", x); gsub(/\t/, " ", x); return x }
@@ -70,7 +75,8 @@ FNR == 1 { flush(); next }
     else if (gd ~ /^f/) front = (word ~ /^(agua|alma|hambre|arma|área|aula|ala|águila|hacha|habla|ave|asma)$/ ? "el " : "la ") word
     else if (gd ~ /^m/) front = "el " word
   }
-  if (made++) printf ",\n"
+  if (++made < FROM) next
+  if (made > FROM) printf ",\n"
   id = word "-" pos; gsub(/[^a-zA-Z0-9áéíóúüñÁÉÍÓÚÜÑ-]/, "_", id)
   printf "  {\"id\": \"es-%s\", \"front\": \"%s\", \"back\": \"%s\", \"pos\": \"%s\"}", jesc(id), jesc(front), jesc(out[k]), pos
 }
@@ -78,14 +84,14 @@ END { printf "\n" }
 ' "$OVERRIDES" "$DICT" "$FREQ" > "$OUT.cards"
 
 {
-  cat <<'HEAD'
+  cat <<HEAD
 {
   "format": "repaso-deck",
   "version": 1,
   "deck": {
-    "id": "spanish-top-500",
-    "name": "Spanish: 500 most common words",
-    "description": "The 500 most frequent Spanish words with English meanings, most frequent first.",
+    "id": "$DECKID",
+    "name": "$NAME",
+    "description": "$DESC",
     "source": "Built with scripts/build-spanish-deck.sh from github.com/doozan/spanish_data: word frequencies (CC BY-SA 3.0, hermitdave/FrequencyWords) and definitions from English Wiktionary (CC BY-SA). This deck is shared under CC BY-SA 4.0.",
     "updatedAt": 1764763200000
   },

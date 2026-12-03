@@ -1,0 +1,1600 @@
+1	je	pron		I
+2	avoir	verb		to have; to own; to possess
+3	être	verb		to be; to be located; to be situated
+4	de	prep		from; of; by
+5	un	article		an, a; one, someone; one
+6	le	article		the; my, your, etc; a, an, per
+7	la	pron		her, it
+8	pas	adv		not (ne … pas); step, pace
+9	que	conj		that; than; what
+10	vous	pron		you, to you
+11	tu	pron		you
+12	à	prep		to; at, in, on; at
+13	et	conj		and
+14	il	pron		he; it
+15	ce	pron		it, this, that; he, she, it, they; this, that
+16	ne	adv		not (ne … pas)
+17	en	prep		in; to; by
+18	on	pron		one, people, you, someone; we
+19	ça	pron		that; this; it
+20	pour	prep		for; to; for, to
+21	mon	det		my
+22	faire	verb		to do; to make; to say, to go
+23	pouvoir	verb		can, to be able to; may; to be possible
+24	qui	pron		who, whom; who, which, that; whom
+25	mais	conj		but, although
+26	dire	verb		to say, to tell; to tell; to say
+27	tout	pron		everything; all; totally
+28	savoir	verb		to know; to know how; to be able to, to be apt to
+29	dans	prep		to; in, within; during
+30	nous	pron		we; us
+31	aller	verb		to go; to attend; to be going
+32	bien	adv		well; indeed; so
+33	elle	pron		she; it
+34	si	conj		if, whether; if; even if
+35	y	pron		there; there, thither
+36	non	adv		no
+37	avec	prep		with; too, also
+38	plus	adv		more, most; more; in negated sentences
+39	devoir	verb		must, to have to, should; duty; exercise, assignment
+40	te	pron		you; yourself
+41	moi	pron		me
+42	ils	pron		they
+43	oui	adv		yes
+44	sur	prep		on, upon; on top of; from on top of
+45	quoi	pron		what; what, which; enough
+46	votre	det		your, belonging to you
+47	comme	conj		as; like, as; such as
+48	vouloir	verb		to want, wish, desire; to expect; to think
+49	ici	adv		here
+50	toi	pron		you; yourself
+51	bon	adj		good; right, correct, appropriate; well
+52	lui	pron		him, he, it; him, her
+53	fait	n	m	fact; done
+54	pourquoi	adv		why
+55	chose	n	f	thing
+56	où	adv		where; at that time; when
+57	là	adv		referring to physical place; there
+58	rien	pron		nothing
+59	voir	verb		to see
+60	quand	conj		when
+61	son	det		his, her, their, its
+62	autre	pron		another; other
+63	alors	adv		then; so, hence; so, well, well then
+64	ton	det		your
+65	comment	adv		how; pardon?
+66	par	prep		through; by; over
+67	notre	det		our
+68	ou	conj		or; either...or
+69	quelque	det		some
+70	merci	intj		thank you
+71	juste	adv		exactly, precisely; just, only; fair, just
+72	très	adv		very
+73	jamais	adv		never; ever
+74	aussi	adv		too, also, as well; as
+75	même	adv		even; same; very
+76	vraiment	adv		truly, really, genuinely; really; very
+77	parler	verb		to speak, talk; to be able to communicate in a language
+78	sa	det		his, her, its, their, one's
+79	venir	verb		to come
+80	maintenant	adv		now, currently
+81	tous	pron		all; everybody
+82	falloir	verb		to need, have to, to be necessary; to take; to be missing
+83	deux	num		two
+84	allez	intj		come on!, go on!
+85	ta	det		your
+86	petit	adj		small; little; petty
+87	peu	adv		little; not very much/many; few
+88	temps	n	m	time; weather; tense
+89	prendre	verb		to take; to eat; to drink
+90	toujours	adv		always; still
+91	encore	adv		still; more; again
+92	besoin	n	m	need; want
+93	homme	n	m	man
+94	mes	det		my
+95	vie	n	f	life
+96	sûr	adj		sure, certain; trustworthy; safe
+97	leur	pron		them; their
+98	accord	n	m	agreement (d'accord = OK)
+99	personne	pron		no one, nobody; anyone
+100	penser	verb		to think, imagine, believe
+101	peut-être	adv		maybe, perhaps
+102	seul	adj		lonely; alone; only
+103	femme	n	f	woman; wife
+104	fois	n	f	time, occasion (une fois = once)
+105	partir	verb		to go away, leave, depart; to originate; to go
+106	jour	n	m	day; daylight, light; opening, aperture
+107	quel	pron		what; which; what, what a
+108	donc	adv		therefore, consequently; thus
+109	sans	prep		without
+110	monde	n	m	world; people
+111	vrai	adv		true; truly; real, proper
+112	trouver	verb		to find; to think or consider; to find oneself
+113	avant	prep		before; before, in front of, ahead of; beforehand
+114	fille	n	f	girl; daughter
+115	trop	adv		too; too much; very, really, so
+116	an	n	m	year
+117	père	n	m	father; Sr
+118	dieu	n	m	god
+119	passer	verb		to pass; to go past; to cross
+120	après	prep		after, later than in time; afterwards; that being said
+121	tuer	verb		to kill; to rock, to be awesome
+122	ouais	intj		yeah
+123	ses	det		his, her, its, their, one's
+124	sortir	verb		to exit, go out, come out; to take out, bring out
+125	aimer	verb		to love; to like
+126	comprendre	verb		to understand, comprehend; to comprise, include
+127	mettre	verb		to put; to place; to put on
+128	mal	adv		badly; bad; trouble, difficulty
+129	arriver	verb		to arrive; to happen; to cope, to manage
+130	chez	prep		to, at, in or into the place of
+131	ami	n	m	friend
+132	déjà	adv		already, before; again; for a start, firstly
+133	depuis	prep		since; since, ever since; for ~
+134	mourir	verb		to die; to be dying
+135	beaucoup	adv		much, very much, a lot
+136	nouveau	adj		new, novel; new person, new thing
+137	grand	adj		big; tall; grown up, big
+138	mère	n	f	mother
+139	mieux	adv		more, -er; the best of one's ability, one's best
+140	enfant	n	mf	child; son, native
+141	monsieur	n	m	mister, sir; gentleman
+142	désolé	adj		desolate, forsaken; sorry; apologetic
+143	tes	det		your
+144	gens	n	m	people
+145	heure	n	f	hour, time; o'clock
+146	maison	adj		homemade; in-house; first-rate, top-notch
+147	mort	n	f	death; dead
+148	aider	verb		to help; to aid; to use
+149	voilà	adv		there is, here is; there you go
+150	laisser	verb		to leave, to leave behind; to forget, to leave alone
+151	dernier	adj		last; latest; latter
+152	croire	verb		to believe; to believe, to accept as true
+153	problème	n	m	problem; trouble
+154	aucun	pron		none, no-one; no, none, not any
+155	soit	conj		either … or; so be it
+156	donner	verb		to donate; to come across
+157	celui	pron		the one
+158	soir	n	m	evening
+159	cela	pron		that
+160	appeler	verb		to call; to call, phone, ring; to call for, summon
+161	nom	n	m	name; noun
+162	raison	n	f	reason; common difference; common ratio
+163	attendre	verb		to wait for, to await; to expect
+164	salut	intj		hi!; bye!
+165	cet	det		this
+166	reste	n	m	rest, remainder; a trace or vestige which remains
+167	moment	n	m	a while; moment, momentum
+168	argent	n	m	silver; money, cash
+169	truc	n	m	procedure, technique; trick
+170	premier	adj		first
+171	bonjour	intj		hello, good morning
+172	rester	verb		to stay; to remain, be left over; to stay, to remain
+173	moins	adv		less; minus
+174	maman	n	f	mummy, mommy, mom, mum
+175	demander	verb		to ask; to request; to wonder
+176	plaire	verb		to please, to appeal to; to enjoy
+177	air	n	m	tune, aria; appearance
+178	papa	n	m	papa, a child's father
+179	entre	prep		between; among
+180	essayer	verb		to test, to try on; to try, to attempt; to try one's hand
+181	beau	adj		beautiful, handsome, nice
+182	famille	n	f	family
+183	main	n	f	hand; handball; quire
+184	peur	n	f	fear
+185	question	n	f	issue, matter, topic, problem
+186	chercher	verb		to look for, to seek; to look; to pick up, to go and get
+187	idée	n	f	idea
+188	voiture	n	f	car
+189	gars	n	m	lad, guy; guys
+190	tête	n	f	head; header; a bright spark, a quick study
+191	travail	n	m	work; labor; job
+192	prêt	adj		ready; loan; lending, loaning
+193	trois	num		three
+194	assez	adv		to a sufficient or moderate degree; enough; sufficiently
+195	eh	intj		hey; eh
+196	chance	n	f	luck
+197	coup	n	m	blow, hit, strike; fast and instantaneous action
+198	affaire	n	f	business; matter; affair
+199	minute	n	f	minute
+200	porte	n	f	door; gate
+201	vite	adv		quickly
+202	entendre	verb		to hear; to be able to hear; to mean
+203	fou	adj		mad, crazy; madman; jester
+204	merde	intj		shit!
+205	hé	intj		hey; eh
+206	pendant	prep		during, throughout, for the duration of; hanging
+207	mauvais	adj		bad; wrong, incorrect
+208	elles	pron		they
+209	nuire	verb		to harm, to spoil
+210	parti	n	m	(political) party; gone
+211	vivre	verb		to live; to experience
+212	aujourd'hui	adv		today; nowadays
+213	demain	adv		tomorrow
+214	hein	intj		huh, hey, eh
+215	fil	n	m	yarn, thread, wire; grain; edge
+216	tard	adv		late
+217	puis	conj		and; then; after
+218	suivre	verb		to follow; to get; to take
+219	année	n	f	year
+220	arrêter	verb		to stop, to come to a standstill
+221	tant	adv		so much; so many; both ... and
+222	combien	adv		how much; how many
+223	sens	n	m	meaning, sense; sense, sensation; sense, intelligence
+224	revenir	verb		to come back, to return; to grow back
+225	vieux	adj		old; old person; old chap
+226	rendre	verb		to give back; to render; to pay
+227	frère	n	m	brother; bro
+228	perdre	verb		to lose; to get lost
+229	histoire	n	f	story; history; lie, fantasy, invention
+230	changer	verb		to exchange; to change; to change, alter
+231	passé	adj		past; last; faded
+232	été	n	m	summer; been
+233	super	adj		great, super
+234	jouer	verb		to play; to bid, gamble
+235	devenir	verb		to become; future
+236	contre	prep		against; as against; in exchange for
+237	ensemble	adv		together; set, whole
+238	semaine	n	f	week
+239	amour	n	mf	love
+240	droit	n	m	right, law; straight
+241	sang	n	m	blood
+242	travailler	verb		to work; to study; to struggle
+243	œil	n	m	eye
+244	lire	verb		to read; to play; to be read
+245	revoir	verb		to see again; to re-examine
+246	cas	n	m	case, situation; case
+247	sous	prep		below, under
+248	aide	n	f	help
+249	boire	verb		to drink
+250	regarder	verb		to look at; to watch; to face
+251	gros	adj		big, thick, fat; coarse, rough; an overweight person
+252	connaître	verb		to know, to be familiar with; to know, to experience
+253	commencer	verb		to begin, commence
+254	genre	n	m	kind, sort, type; gender
+255	demande	n	f	request; demand; small fine
+256	type	n	m	guy; type, kind
+257	seulement	adv		only
+258	bébé	n	m	baby
+259	police	n	f	police; font
+260	car	conj		as, since, because, for
+261	ville	n	f	town, city
+262	mois	n	m	month
+263	finir	verb		to finish, end, complete; to end up
+264	manger	verb		to eat; food, foodstuff
+265	tenir	verb		to have; to hold; to keep
+266	certain	det		some; certain, guaranteed
+267	jeune	adj		young; youth, a young person
+268	côté	n	m	side
+269	place	n	f	place, square, plaza, piazza; place, space, room
+270	chéri	adj		cherished; beloved; dear, darling, honey, sweetheart
+271	endroit	n	m	place, spot
+272	chaque	adj		each; every
+273	longtemps	adv		for a long time; over a long period
+274	tomber	verb		to fall; to come down; to bump into, to come across
+275	façon	n	f	way; manner; fashion
+276	plein	adj		full
+277	payer	verb		to pay; to buy; pay for
+278	pris	adj		taken; occupied
+279	rentrer	verb		to go back, to re-enter; to go home, to come home
+280	ni	conj		neither; nor
+281	compte	n	m	account; count
+282	train	n	m	train
+283	attention	n	f	attention; careful!
+284	fort	adv		strongly; much, a lot; very
+285	dur	adv		hard; hard, tough; harsh
+286	mot	n	m	word; note, message; answer to an enigma
+287	corps	n	m	body; corpse; field
+288	voici	adv		here is, here are
+289	tirer	verb		to draw, drag, pull; to shoot; to draw, to consider
+290	dont	pron		of/from whom/which, whose; whereof; by which
+291	garçon	n	m	boy; young man; man
+292	madame	n	f	madam, Mrs. or Ms; lady, woman
+293	sentir	verb		to smell; to sense, feel; to smell of, taste of
+294	matin	n	m	morning
+295	terre	n	f	earth; soil; land, property
+296	tellement	adv		so; so much; very
+297	heureux	adj		happy; glad; lucky, fortunate
+298	tiens	intj		here!, well!
+299	gagner	verb		to win; to earn; to gain
+300	eau	n	f	water
+301	fin	n	f	end; thin, fine
+302	meilleur	n	m	best
+303	écouter	verb		to listen; to listen to
+304	arme	n	f	weapon
+305	pardon	noun		pardon, forgiveness; excuse me; sorry
+306	suite	n	f	result; sequel; sequence
+307	vers	prep		towards; to; around, circa
+308	cause	n	f	cause (à cause de = because of)
+309	là-bas	adv		there, over there; down there; yonder
+310	marcher	verb		to walk; to travel; to move
+311	apprendre	verb		to learn; to teach
+312	devant	prep		confronted with, faced with; in front of, before; outside
+313	enfin	adv		finally; in the end; at last, finally
+314	mari	n	m	husband
+315	bureau	n	m	desk; office; ticket office
+316	garder	verb		to keep; to retain; to store
+317	loin	adv		far, distant
+318	boulot	n	m	work; job
+319	rencontrer	verb		to meet; to come across
+320	docteur	n	m	a doctor; a doctor, especially a male doctor
+321	plutôt	adv		rather, instead; rather; rather, pretty, kind of
+322	chef	n	m	boss, chief; chef
+323	école	n	f	school
+324	jeu	n	m	game; play; set
+325	hier	adv		yesterday
+326	dormir	verb		to sleep
+327	envoyer	verb		to send; to gulp down with relish
+328	feu	n	m	fire; traffic light
+329	prochain	adj		upcoming; nearby; next
+330	utiliser	verb		to use, to utilize
+331	montrer	verb		to show; to point to; to point out
+332	sauver	verb		to save, rescue; to protect; to save
+333	euh	intj		er, um, uh
+334	dehors	prep		outside; outside of
+335	vérité	n	f	truth
+336	confiance	n	f	confidence; trust
+337	entrer	verb		to enter
+338	journée	n	f	day; daytime
+339	fini	adj		completed, done; finished, over; limited, finite
+340	téléphone	n	m	telephone
+341	génial	adj		ingenious, characteristic of a genius
+342	acheter	verb		to purchase; buy
+343	film	n	m	movie, film
+344	équipe	n	f	team
+345	propos	n	m	aim, intention; remark
+346	plan	n	m	plan; map
+347	joli	adj		pretty; cute
+348	propre	adj		own; clean; toilet-trained
+349	servir	verb		to serve; to be used for; to set up
+350	guerre	n	f	war
+351	voler	verb		to fly through the air; to pursue flying
+352	près	adv		near; close
+353	marche	n	f	march; walk; movement
+354	garde	n	mf	a watch, guard; sentry service performed by soldiers
+355	long	adj		long
+356	cher	adv		dearly, expensively; dear, beloved; expensive, costly
+357	dessus	adv		on; on top; upstairs
+358	fête	n	f	party; celebration
+359	mariage	n	m	marriage; wedding; union
+360	retrouver	verb		to find; to rediscover; to remember
+361	oublier	verb		to forget; to leave something behind by accident
+362	entendu	adj		understood; heard
+363	chien	n	m	dog; cock, hammer
+364	parent	adj		related; similar; relative, relation, family member
+365	gentil	adj		kind, sweet; well behaved, good; pleasant, amiable, nice
+366	cour	n	f	courtyard; court; following
+367	bonne	adj		good (feminine)
+368	content	adj		content, satisfied, pleased
+369	occuper	verb		to occupy, to take up; to employ
+370	noir	adj		black in colour; dark; drunk
+371	sécurité	n	f	security, safety
+372	secret	n	m	secret
+373	numéro	n	m	number; phone number; issue
+374	exactement	adv		exactly, quite
+375	service	n	m	service; favour
+376	presque	adv		almost
+377	derrière	prep		behind; at the bottom of, behind
+378	ben	intj		Well; uh
+379	capitaine	n	mf	captain, leader
+380	porter	verb		to carry; to support, to bear; to wear
+381	quitter	verb		to leave, to quit
+382	amie	n	f	friend
+383	perdu	adj		lost
+384	envie	n	f	desire, lust, urge; appetite, craving; envy
+385	ordre	n	m	order; region; kind, sort
+386	livre	n	m	book; pound
+387	valoir	verb		to be worth; to earn, to win, to bring; to be equal to
+388	moyen	adj		middle; average; means
+389	inquiet	adj		worried; anxious
+390	lieu	n	m	place; locus
+391	battre	verb		to beat; to defeat; to beat up
+392	pied	n	m	foot; leg, foot
+393	pays	n	m	land; region; home ground
+394	instant	n	m	instant, minute, moment
+395	tour	n	f	tower; apartment building; turn, circumference
+396	bientôt	adv		soon
+397	rêve	n	m	dream
+398	peine	n	f	punishment; psychological pain, sorrow; effort, trouble
+399	cinq	num		five
+400	haut	adv		high; tall; early
+401	agir	verb		to act, to do; to work, to have an effect; to act
+402	excusez-moi	intj		excuse me
+403	sérieux	adj		serious; really? for real?
+404	bas	adv		low; bass; socks
+405	ainsi	adv		in this way, thus
+406	courir	verb		to run; to hurry; to rush
+407	retour	n	m	return; second coming; feedback
+408	présent	adj		present; current, present; the now, the present moment
+409	autant	adv		so much; just as well, might as well/may as well
+410	carte	n	f	card; chart; map
+411	différent	adj		different
+412	blanc	adj		white color; blank, unused; white
+413	facile	adj		easy, simple
+414	difficile	adj		difficult; choosy, fussy, picky
+415	lequel	pron		which, that, whom; which one
+416	meurtre	n	m	murder
+417	important	adj		important
+418	quatre	num		four
+419	route	n	f	road; route, way, path
+420	faute	n	f	error, mistake; fault, blame; wrong, misdemeanor
+421	mentir	verb		to lie
+422	choix	n	m	choice; pick, draft pick
+423	pièce	n	f	room in a house, etc; patch; piece
+424	plaisir	n	m	pleasure
+425	parfois	adv		sometimes
+426	esprit	n	m	mind, spirit; wit
+427	bizarre	adj		bizarre, odd, strange, funny; peculiar, quaint
+428	dollar	n	m	dollar, usually the US dollar
+429	sujet	n	m	subject, topic
+430	verre	n	m	glass; Object of this substance
+431	état	n	m	state, condition; status
+432	drôle	adj		funny, amusing; strange, weird, bizarre; child, kid, lad
+433	humain	adj		human; humane
+434	décider	verb		to decide; to persuade, convince
+435	faux	adv		badly; inaccurately; untruly
+436	clair	adv		clearly; clear; light
+437	ensuite	adv		in turn, subsequently, thereafter, then
+438	écrire	verb		to write
+439	répondre	verb		to reply, to answer; to answer for
+440	idiot	adj		idiotic; stupid
+441	malade	adj		ill, unwell, sick; Mentally disturbed; crazy
+442	victime	n	f	victim
+443	erreur	n	f	error; mistake
+444	rapport	n	m	ratio; report; relationship
+445	pauvre	adj		poor; lacking, scanty; poor, pitiable
+446	appel	n	m	call; appeal
+447	nuit	n	f	night
+448	preuve	n	f	evidence, proof
+449	impossible	adj		impossible
+450	avocat	n	m	lawyer, attorney; avocado
+451	ferme	adj		firm; roof truss; farm
+452	tel	pron		one; like, as; such as
+453	cœur	n	m	heart; the core of a nuclear reactor; frog
+454	ceci	pron		this
+455	calme	adj		calm; quiet, peaceful; calmness, stillness
+456	simple	adj		simple, easy
+457	café	n	m	coffee
+458	force	n	f	strength
+459	client	n	m	customer
+460	hôpital	n	m	hospital
+461	tôt	adv		early
+462	dès	prep		from, as soon as
+463	souvenir	verb		to remember; memory
+464	visage	n	m	face
+465	nul	det		no, none; nil, zero; of poor quality, lousy, rubbish
+466	sauf	prep		except, save; excluding, barring; safe
+467	retourner	verb		to turn over; to turn upside-down; to flip
+468	salle	n	f	hall; room; front of house
+469	compris	adj		understood; included; you hear me? understood?
+470	sûrement	adv		surely, certainly; probably
+471	rue	n	f	street, road
+472	chemin	n	m	path, way, road
+473	dîner	verb		to dine; dinner, evening meal
+474	vendre	verb		to sell; to sell out
+475	doute	n	m	doubt
+476	musique	n	f	music
+477	parfait	adj		perfect; perfect tense
+478	balle	n	f	ball; bullet; franc, euro
+479	cool	intj		cool! great!
+480	continuer	verb		to continue
+481	roi	n	m	king
+482	copain	n	m	friend, chum, mate, pal, buddy
+483	avis	n	m	opinion; piece of advice; notice
+484	soirée	n	f	evening; evening activity, party
+485	seigneur	n	m	lord
+486	effet	n	m	effect; spin, bend, curl
+487	ouvrir	verb		to open; to begin, to initiate; to open, to begin
+488	sac	n	m	bag, sack; plunder, loot
+489	cul	n	m	arse, butt
+490	second	adj		second
+491	poser	verb		to stop carrying, to put down; to ask or pose; to land
+492	choisir	verb		to choose
+493	groupe	n	m	group
+494	joue	n	f	cheek
+495	protéger	verb		to protect; to protect oneself; to protect one's
+496	marié	adj		married; groom
+497	promettre	verb		to promise; to be promising, to be hopeful; to hope
+498	emmener	verb		to take off, take away or out
+499	partout	adv		everywhere
+500	bras	n	m	arm
+501	recevoir	verb		to receive; to entertain
+502	face	n	f	face, side (en face = opposite)
+503	intérieur	adj		interior; interior, inside
+504	réussir	verb		to manage to do something; to pass
+505	général	adj		general, usual; general
+506	recherche	n	f	research; search
+507	surtout	adv		above all; especially
+508	retard	n	m	delay
+509	rire	verb		to laugh; laugh
+510	manquer	verb		to lack; to be lacking in; to be short of
+511	toucher	verb		to touch; to affect; to receive, to get
+512	expliquer	verb		to explain
+513	coucher	verb		to lay, to lay down; to put to bed, to put up
+514	plait	verb		post-1990 spelling of plaît
+515	pareil	adv		the same; alike; such
+516	rappeler	verb		to call again; to call back; to remind
+517	médecin	n	mf	physician; doctor
+518	bois	n	m	wood; wood, woodland; antler
+519	sinon	conj		except, apart from; if not; otherwise, or else
+520	risque	n	m	risk
+521	sembler	verb		to seem, to resemble, to look like
+522	honneur	n	m	honor
+523	sale	adj		dirty; bad, unpleasant; vile, despicable
+524	clé	n	f	key; wrench, spanner; USB stick
+525	normal	adj		okay, alright
+526	maître	n	m	master; leader; teacher
+527	réponse	n	f	response, answer, reply; response, reaction
+528	monter	verb		to go up, to climb; to get on, get in; to rise
+529	début	n	m	start, beginning
+530	cadeau	n	m	present, gift
+531	surpris	adj		surprised
+532	sœur	n	f	sister; nun
+533	souvent	adv		often
+534	loi	n	f	law
+535	grave	adj		serious; solemn; low-pitched
+536	mets	n	m	dish
+537	libre	adj		free, at liberty; clear, free, vacant
+538	rouge	adj		red; a supporter of the Republican Party
+539	cacher	verb		to hide; alternative spelling of casher
+540	lettre	n	f	letter
+541	continu	adj		continuous, uninterrupted
+542	manque	n	m	lack, absence; stress due to drug withdrawal
+543	permettre	verb		to permit, to allow; to allow, to enable
+544	patron	n	m	a boss, employer; a pimp or brothel-keeper
+545	voyage	n	m	trip, journey, voyage; travel
+546	chaud	adj		warm, hot; on heat; heat, warmth
+547	dû	n	m	what is owed, what is due, money's worth
+548	scène	n	f	stage; scene; drama, the theater
+549	cheveu	n	m	a headhair
+550	apporter	verb		to bring; to take; to give, to give, supply
+551	bonsoir	intj		good evening
+552	ligne	n	f	line; route, course, service, line; cable
+553	grâce	n	f	grace, charm; favour; mercy
+554	accepter	verb		to accept
+555	ancien	adj		old, former, ex-; ancient; an old person
+556	relation	n	f	relationship
+557	incroyable	adj		incredible
+558	dossier	adj		embarrassing; folder
+559	stupide	adj		stupid
+560	terminer	verb		to end; to finish; to terminate
+561	âge	n	m	age
+562	pote	n	mf	mate, buddy
+563	conduire	verb		to drive; to lead, to conduct
+564	voix	n	f	voice; vote
+565	raconter	verb		to recount; to tell; to narrate
+566	noël	n	m	Christmas
+567	prix	n	m	prize; price
+568	système	n	m	system; period
+569	obtenir	verb		to get, to obtain
+570	bateau	n	m	boat
+571	lumière	n	f	light; lumen
+572	jeter	verb		to throw; to throw away, to discard; to throw oneself
+573	amoureux	adj		love; in love; lover
+574	gamin	adj		mischievous, naughty; kid
+575	point	n	m	full stop, period; stitch pattern; dot
+576	détruire	verb		to destroy; to destruct; to demolish
+577	spécial	adj		special
+578	ramener	verb		to take back, bring back, restore; to draw, pull
+579	seconde	n	f	second
+580	dix	num		ten
+581	probablement	adv		probably
+582	conseil	n	m	piece of advice; council
+583	cheval	n	m	horse
+584	patient	n	m	patient, outpatient
+585	froid	adj		cold; distant, unfriendly; cold, chill
+586	américain	adj		of or pertaining to America; American
+587	fils	n	m	son; any male descendant
+588	habitude	n	f	habit
+589	règle	n	f	rule, regulation; rule, period of ruling; ruler
+590	hôtel	n	m	hotel
+591	ailleurs	adv		elsewhere; somewhere else
+592	oublie	n	f	wafer; host
+593	liste	n	f	list
+594	disparaître	verb		to disappear; to despawn
+595	celui-là	pron		that one; the former
+596	magnifique	adj		magnificent, splendid, superb
+597	tueur	n	m	killer; slaughterer
+598	oncle	n	m	uncle
+599	table	n	f	flat surface atop various objects
+600	neuf	adj		brand new, very new; nine
+601	vérifier	verb		to verify
+602	anniversaire	n	m	birthday; anniversary
+603	remettre	verb		to put back, replace; to put back on; to restart
+604	simplement	adv		simply
+605	sympa	adj		nice; likeable; appealing, attractive
+606	contrôle	n	m	control; verification, checking; test
+607	inspecteur	n	m	inspector; assessor
+608	amener	verb		to reel in; to lead
+609	part	n	f	share; portion, part, slice; proportion
+610	dangereux	adj		dangerous
+611	avancer	verb		to advance, to go forward; to progress
+612	offrir	verb		to offer; to provide; to give as a gift
+613	avion	n	m	aeroplane
+614	complètement	adv		completely
+615	nouvelle	n	f	news, a piece of information; novella, short story
+616	dos	n	m	back; backstroke; spine
+617	espèce	n	f	type, sort, kind; species; cash, specie, coin
+618	public	n	m	audience
+619	paix	n	f	peace
+620	impression	n	f	impression; printing
+621	chanson	n	f	song
+622	bouge	n	m	hovel; dive; bulge, protuberance
+623	asseoir	verb		to sit down, to seat, make sit
+624	découvrir	verb		to discover; to show, to reveal
+625	journal	adj		That is relative to each day; diary, journal; newspaper
+626	témoin	n	m	witness; best man; baton
+627	okay	intj		OK
+628	tourner	verb		to turn; to change; to rotate
+629	censé	adj		supposed to, meant to
+630	absolument	adv		absolutely; totally; completely
+631	marier	verb		to marry, to marry off
+632	dame	n	f	lady; draughts, checkers
+633	personnel	adj		personal; staff, members of staff, personnel
+634	armé	adj		armed
+635	ennemi	adj		enemy
+636	préparer	verb		to prepare; to prepare for
+637	bordel	n	m	brothel; bloody mess, goddamn mess
+638	faim	n	f	hunger
+639	autour	prep		around, about; around
+640	camp	n	m	campness
+641	fier	verb		to trust, to rely; proud, gratified, honoured
+642	décision	n	f	decision
+643	arrière	adv		far, far away; late; rear, behind, hinter-
+644	papier	n	m	paper; article, piece; paperwork
+645	boîte	n	f	box; tin, can; company, employer
+646	exact	adj		precise
+647	proche	adj		close, near, closeby, nearby; close, near
+648	colère	n	f	anger, rage; wrath
+649	coin	n	m	corner
+650	or	n	m	gold
+651	hors	prep		outside, out of, off
+652	soin	n	m	care
+653	montre	n	f	watch, wristwatch
+654	jambe	n	f	leg
+655	forme	n	f	shape; form
+656	soldat	n	m	soldier
+657	âme	n	f	soul, heart, mind; soul, person; bore
+658	parlez	intj		over
+659	descendre	verb		to go down; to descend; to put down
+660	plusieurs	adj		several, many, a lot
+661	gauche	adj		left; awkward, gawky, clumsy
+662	professeur	n	m	teacher; professor
+663	manière	n	f	manner, way
+664	gosse	n	mf	child, kid
+665	vaisseau	n	m	ship, vessel; vessel
+666	bar	n	m	bass
+667	dedans	prep		inside, in, within; towards the inside; inwardly
+668	information	n	f	information
+669	chacun	pron		each, each one; every, everyone
+670	vivant	adj		alive; living; living person
+671	enlever	verb		to remove, take off, take away, clear
+672	attaque	n	f	attack; onset of a syllable
+673	poste	n	f	post office; mail, postal service/system; job, post
+674	adorer	verb		to love, to adore; to worship
+675	combattre	verb		to fight, to combat; to oppose, to struggle
+676	ouvert	adj		open; switched on
+677	signe	n	m	sign; gesture
+678	drogue	n	f	drug
+679	baiser	verb		to kiss; kiss
+680	blague	n	f	joke
+681	allô	intj		hello; hello!
+682	ciel	noun		sky; heaven; canopy
+683	pari	n	m	wager, bet; gamble, risk
+684	intérêt	n	m	interest; point; benefit, advantage
+685	étrange	adj		strange; foreign
+686	juge	n	m	judge; referee
+687	soleil	n	m	sun; sunflower
+688	pire	adj		bad; harmful, serious; the worst
+689	moitié	n	f	half; significant other
+690	récupérer	verb		to get back, to recover, to recuperate
+691	selon	prep		according to; whichever applies; depending on
+692	partie	n	f	part; party; game, play
+693	danger	n	m	danger
+694	offre	n	f	offer; bid; supply
+695	classe	n	f	class, type, group; class, cohort
+696	enquête	n	f	inquest, investigation, examination; survey, inquiry
+697	bleu	adj		blue; very rare, underdone; the color blue
+698	excuser	verb		to excuse
+699	paraître	verb		to appear; to be published; to appear, to seem
+700	sentiment	n	m	an opinion
+701	responsable	adj		responsible; person in charge, manager
+702	trou	n	m	hole; blank; pause in conversation
+703	tenter	verb		to attempt; to tempt; to be desirable or interesting to
+704	doucement	adv		softly; quietly; gently
+705	triste	adj		sad
+706	touche	n	f	touch; key, button; fingerboard
+707	arrivée	n	f	arrival
+708	don	n	m	gift, talent, knack; gift; donation
+709	visiter	verb		to visit
+710	mignon	adj		cute; a small pastry
+711	capable	adj		able, capable
+712	amuser	verb		to amuse, to entertain; to have fun, to enjoy oneself
+713	présenter	verb		to present, to introduce; to show, to present; to look
+714	bouillir	verb		to boil
+715	compter	verb		to count; to reckon, allow; to include
+716	parole	noun		speech, language; word utterance, expression
+717	couper	verb		to cut, cut up; to chop, to sever
+718	opération	n	f	operation
+719	entier	adj		whole; whole, integer; entire, whole
+720	chanter	verb		to sing; to crow
+721	fondre	verb		to melt, melt down, smelt; to melt
+722	bord	n	m	border, edge, limit; boundary; side
+723	merveilleux	adj		marvelous, brilliant
+724	gueule	n	f	gullet, snout, face; mug; mouth
+725	empêcher	verb		to stop; to prevent; to hinder
+726	réunion	n	f	meeting; set union
+727	oublié	adj		forgotten
+728	frapper	verb		to hit, to strike, to bash; to knock; to bang
+729	projet	n	m	project; plan
+730	celui-ci	pron		this one; the latter
+731	contact	n	m	contact
+732	centre	n	m	centre, center
+733	invité	adj		invited; guest
+734	compagnie	n	f	company
+735	tombe	n	f	grave; tomb
+736	pleurer	verb		to cry, to weep; to shed tears; to mourn, to cry for
+737	coupable	adj		guilty; culpable, responsible; culprit
+738	cuisine	n	f	kitchen; culinary art or cuisine
+739	test	n	m	a test, a tryout, a review
+740	reprendre	verb		to take back, recover, regain
+741	écrit	adj		written; writing
+742	télé	n	f	TV, telly
+743	doux	adv		gently; sweet; soft
+744	moi-même	pron		myself
+745	sauter	verb		to jump, leap; to jump over; to sauté
+746	debout	adv		standing, stood up, upright; awake; get up!
+747	bière	n	f	beer; bier; coffin
+748	danser	verb		to dance
+749	imaginer	verb		to imagine
+750	déjeuner	verb		to lunch, to eat lunch, to have lunch; to have breakfast
+751	doigt	n	m	finger; toe
+752	riche	adj		rich; rich person
+753	bête	adj		silly; avoidable; beast, animal
+754	épouser	verb		to marry, to wed; to marry, to get married, wed
+755	appartement	n	m	apartment, flat
+756	pourtant	adv		however, yet
+757	change	n	m	exchange
+758	travers	n	m	outside; wide side
+759	santé	noun		health; cheers!
+760	cerveau	n	m	brain
+761	course	n	f	run, running; race; errand
+762	enfer	n	m	Hell; hell
+763	base	n	f	base, basis
+764	bruit	n	m	a noise; a rumor or report
+765	dommage	noun		damage; injury; a shame, a pity
+766	expérience	n	f	experiment, trial, test; experience
+767	arrêté	adj		fixed, immovable, settled; order
+768	disparu	adj		disappeared; extinct; missing in action person
+769	dingue	adj		incredible, unbelievable
+770	créer	verb		to create
+771	robe	n	f	dress, frock; fur, coat; wine's colour
+772	membre	n	m	member; limb, member; member, penis
+773	discuter	verb		to argue, to debate; to discuss; to chat
+774	méchant	adj		mean, unkind; jerk; baddie, bad guy, villain
+775	signer	verb		to sign; to cross oneself
+776	directeur	adj		leading, guiding; director; school principal
+777	espérer	verb		to hope; to hope for; to have faith, to trust
+778	diable	n	m	rogue, devil; hand truck
+779	vol	n	m	flight; stealing, theft, robbery
+780	image	n	f	picture, image; frame; A mental representation
+781	mur	n	m	wall
+782	vidéo	adj		video
+783	machine	n	f	machine, device; engine
+784	bouche	n	f	mouth
+785	caméra	n	f	video camera; camera
+786	réaliser	verb		to direct; to fulfill; to perform
+787	société	n	f	society; company, firm
+788	courant	adj		current, present; fluent; common
+789	attraper	verb		to trap; to catch
+790	fleur	n	f	flower; bloom; blossom
+791	adresse	n	f	address; entry; skill, adroitness
+792	éviter	verb		to avoid; to dodge, to shun, to bypass; to avert
+793	prouver	verb		to prove
+794	fenêtre	n	f	window
+795	monstre	adj		enormous; monster
+796	officier	verb		to officiate; officer
+797	intéresser	verb		to interest; to make interested; to be interested
+798	fermer	verb		to shut; to close; to do up
+799	là-dedans	adv		inside there; in this affair, with this
+800	bouger	verb		to move; to budge
+801	réfléchir	verb		to reflect; to ponder, to reflect; to realize
+802	banque	n	f	bank
+803	honte	n	f	shame
+804	terrible	adj		great, excellent
+805	blessé	adj		injured, wounded
+806	urgence	n	f	emergency, urgency
+807	milieu	n	m	middle; center; setting
+808	rejoindre	verb		to join, to join up; to rejoin, join together; to reach
+809	action	n	f	action, act, deed; campaign; stock, share
+810	inutile	adj		useless, unnecessary, pointless
+811	mer	n	f	sea; the ocean
+812	survivre	verb		to survive; to outlive
+813	bain	n	m	bath
+814	gouvernement	n	m	government
+815	tromper	verb		to deceive, lead astray, mislead
+816	rose	adj		pink; erotic, blue; rosy, rose-tinted
+817	époque	adj		vintage; epoch; time
+818	pierre	n	f	stone
+819	ignorer	verb		to ignore; to be unaware of, to be ignorant of
+820	vide	adj		empty; devoid; blank
+821	anglais	adj		English
+822	peau	n	f	skin of a person or animal; hide, fur; skin
+823	assurer	verb		to assure, to ensure, to make sure; to do
+824	arranger	verb		to arrange; to suit, to be convenient; to be set for
+825	niveau	n	m	level; level, the stage of a video game
+826	ennui	n	m	boredom; lassitude; trouble, issue, annoyance
+827	quartier	n	m	quarter, district, neighbourhood; piece, chunk
+828	bande	n	f	band, strip; stripe; strip
+829	exemple	n	m	example
+830	occupé	adj		busy; taken; occupied
+831	radio	n	f	radio, tuner; short for radiographie
+832	appartenir	verb		to belong; to concern
+833	futur	adj		future; future, future tense
+834	refuser	verb		to refuse
+835	tort	n	m	fault; wrong, error
+836	commandant	n	m	commander; major
+837	attaquer	verb		to attack; to diminish; to spoil
+838	magasin	n	m	shop, store; warehouse, storehouse; magazine
+839	rôle	n	m	role; character
+840	abandonner	verb		to give up; to abandon, forsake; to give oneself
+841	félicitation	n	f	congratulation
+842	suspect	adj		suspicious; a suspect
+843	blesser	verb		to wound, to injure; to injure oneself
+844	résultat	n	m	outcome; result; bottom line
+845	reçu	adj		accomplished; receipt
+846	peuple	n	m	people
+847	chat	n	m	cat; cat, tom, tomcat; tag, tig
+848	sept	num		seven
+849	héros	n	m	hero
+850	appris	adj		learnt
+851	trace	n	f	track
+852	étranger	adj		foreign; unacquainted; foreigner
+853	remarquer	verb		to observe; to point out, remark upon; to notice
+854	ridicule	adj		ridiculous; absurd
+855	douleur	n	f	pain; distress
+856	morceau	n	m	piece, slice, bit, morsel
+857	vin	n	m	wine
+858	innocent	n	m	an innocent person
+859	match	n	m	match, game
+860	dent	n	f	tooth; cog
+861	inquiéter	verb		to worry; to be worried, to worry
+862	ordinateur	n	m	a computer, a computing device
+863	camion	n	m	lorry; truck
+864	honnête	adj		honest; decent, acceptable
+865	virer	verb		to bear, veer; to turn into, become; to transfer
+866	nez	n	m	nose; someone who invents perfumes
+867	chaussure	n	f	shoe; the shoe industry
+868	rapide	adv		fast; rapidly; quickly
+869	criminel	adj		criminal; crime
+870	secours	n	m	aid; assistance; help
+871	planète	n	f	planet
+872	lune	n	f	the Moon; any natural satellite of a planet
+873	bienvenu	adj		welcome; a person who is welcomed
+874	environ	adv		about, close to, around; a surrounding area
+875	couleur	n	f	color/colour
+876	poisson	n	m	fish
+877	arbre	n	m	tree; axle; drive shaft
+878	reconnaître	verb		to recognise; to acknowledge, to admit; to acknowledge
+879	charge	n	f	load, burden; cargo, freight; responsibility, charge
+880	danse	n	f	dance
+881	atteindre	verb		to attain; to reach; to accomplish
+882	apparemment	adv		apparently
+883	avenir	n	m	future
+884	glace	n	f	ice; glass; mirror
+885	chérir	verb		to cherish
+886	église	n	f	church
+887	première	n	f	premiere, première; first; the penultimate year of lycée
+888	sérieusement	adv		seriously
+889	bravo	n	m	applause, cheers; swordsman
+890	défense	n	f	defence; prohibition; tusk
+891	vêtement	n	m	garment, item of clothing; clothes, clothing
+892	détail	n	m	detail
+893	approche	n	f	approach
+894	reine	n	f	queen
+895	souci	n	m	worry; concern; a problem
+896	nourriture	n	f	food, nourishment
+897	politique	adj		political; politics; policy
+898	plupart	n	f	main part, majority; most of
+899	tas	n	m	heap, pile, a great many
+900	lycée	adj		Lyceus, Lycean; a public secondary school
+901	sexe	adj		pornographic; horny, sexually aroused; sexy
+902	énorme	adj		enormous, huge
+903	privé	adj		private
+904	lever	verb		to raise, lift; to rise, stand up; to rise, come up
+905	pitié	n	f	pity, mercy
+906	billet	n	m	note, a brief message; ticket
+907	procès	n	m	lawsuit; trial
+908	hum	intj		um..., hm
+909	thé	n	m	tea
+910	pose	n	f	extension
+911	deuxième	adj		second
+912	nécessaire	adj		necessary; kit
+913	nord	n	m	north
+914	mensonge	n	m	lie, falsehood
+915	occasion	n	f	occasion, opportunity; cause; bargain, good deal
+916	sol	n	m	soil, earth; ground; floor
+917	pousser	verb		to push; to grow; to utter
+918	voisin	adj		neighbouring, neighboring; similar; neighbour, neighbor
+919	terrain	n	m	ground, landscape; field; lot, plot, parcel
+920	note	n	f	mark, grade; bill, check; touch, hint, note
+921	oreille	n	f	ear
+922	ressembler	verb		to resemble; to be similar to each other
+923	tante	n	f	aunt
+924	ravir	verb		to ravish; to ravish, delight or thrill
+925	ficher	verb		to plug in; to file, to record, to track; to make fun
+926	régler	verb		to sort out, to settle; to set, to adjust; to regulate
+927	réel	adj		real
+928	oiseau	n	m	bird
+929	huit	num		eight
+930	connu	adj		known; famous; a well-known person
+931	sud	n	m	south
+932	grand-mère	n	f	grandmother
+933	spectacle	n	m	a sight, a showing, a display
+934	embrasser	verb		to kiss
+935	cent	num		hundred
+936	traverser	verb		to cross, to go across
+937	lancer	verb		to throw; to start, to launch; to call out, yell
+938	bombe	n	f	bomb; aerosol; a hottie, a bombshell
+939	traiter	verb		to treat; to render treatment; to process, spray, coat
+940	lien	n	m	tie, bond; link
+941	rencontre	n	f	encounter; meeting; fixture
+942	couple	n	m	a force couple; a pure moment; an ordered pair
+943	lâche	adj		loose, slack; cowardly, low; coward
+944	frais	adj		fresh; fresh, cool; fresh, recent
+945	prévenir	verb		to prevent, to avert, to guard against
+946	contrat	n	m	contract
+947	casser	verb		to break; to break up
+948	piste	n	f	track or trail; track; runway
+949	joyeux	adj		joyful, happy
+950	presse	n	f	press, papers; press
+951	cible	n	f	target
+952	échapper	verb		to escape, evade; to escape, break out
+953	belle	n	f	beautiful woman, belle, beauty
+954	envoyé	n	m	envoy; messenger; correspondent
+955	couteau	n	m	knife; razor clam; any bivalve in the genus Solen
+956	sergent	n	m	sergeant
+957	salope	adj		immoral, promiscuous, slutty; mean, unkind
+958	réalité	n	f	reality; actuality; truth
+959	certainement	adv		certainly; probably
+960	ange	n	m	angel
+961	lorsque	conj		when
+962	cru	adj		raw; growth; vineyard
+963	maladie	n	f	illness, disease
+964	français	adj		French
+965	sacré	adj		sacred, holy; religious; very important
+966	bob	n	m	bucket hat, fishing hat
+967	importance	n	f	significance
+968	empreinte	n	f	imprint
+969	aimé	adj		beloved
+970	mérite	n	m	merit
+971	intéressant	adj		interesting
+972	vert	adj		green
+973	craindre	verb		to fear
+974	mener	verb		to lead, to take; to lead, to run, to take charge
+975	espace	n	m	space
+976	programme	n	m	a program
+977	faible	adj		weak; low, small; weakness, soft spot
+978	vent	n	m	wind; empty words, hot air; wind instrument
+979	fantôme	n	m	ghost
+980	énergie	n	f	energy
+981	cousin	n	m	cousin
+982	voyons	intj		really!; yeah right!
+983	inviter	verb		to invite
+984	unité	n	f	unity; unit; ones
+985	costume	n	m	a suit worn by a man
+986	série	n	f	series
+987	souffrir	verb		to suffer; to endure
+988	construire	verb		to build
+989	bouteille	n	f	bottle; experience
+990	partenaire	n	mf	partner
+991	sexuel	adj		sexual
+992	crise	n	f	crisis; attack, fit; tantrum, scene, fit of anger
+993	étudier	verb		to study
+994	blessure	n	f	wound; injury
+995	salaud	adj		vile, base
+996	toilette	n	f	toilet; routine of grooming or cleaning
+997	étage	n	m	floor, storey; stage, division of a geological period
+998	nature	adj		plain, unseasoned; condomless, bareback, raw dog, natural
+999	pression	n	f	pressure; popper, snap
+1000	île	n	f	island
+1001	double	adj		double, two; duplicate
+1002	policier	adj		police; policeman, police officer; police movie
+1003	mémoire	n	f	memory; memo; dissertation, paper
+1004	menace	n	f	threat
+1005	enfuir	verb		to escape; to flee
+1006	produire	verb		to produce, to yield; to happen, take place; to perform
+1007	différence	n	f	difference
+1008	réveiller	verb		to awaken; to wake up
+1009	nerveux	adj		nerve; nervous; nervous, anxious
+1010	excellent	adj		splendid
+1011	naître	verb		to be born
+1012	envers	prep		in relation to, toward
+1013	étoile	n	f	star
+1014	sourire	verb		to smile; smile
+1015	mille	num		thousand, one thousand, a thousand; mile
+1016	langue	n	f	tongue; language
+1017	immédiatement	adv		immediately
+1018	finalement	adv		finally; last; lastly
+1019	grand-père	n	m	grandfather
+1020	principal	adj		main, key, principal; that which matters most
+1021	gérer	verb		to manage
+1022	revenu	n	m	revenue; income; tempering, drawing
+1023	voleur	adj		thieving, thievish; robber, thief; flier
+1024	puissant	adj		powerful; mighty
+1025	retirer	verb		to take off; to remove; to pull out
+1026	foutu	adj		done for, screwed, fucked, doomed
+1027	université	n	f	university
+1028	carrière	n	f	racecourse; career; quarry
+1029	entreprise	n	f	company, business; enterprise, project
+1030	dépendre	verb		to depend; to depend, to rely
+1031	bienvenue	noun		welcome; welcome!; you're welcome
+1032	remercier	verb		to thank
+1033	engager	verb		to pledge, commit; to hire, sign, snap up; to involve
+1034	beauté	n	f	beauty
+1035	crier	verb		to cry out; to shout; to creak
+1036	marque	n	f	mark; brand
+1037	fermé	adj		closed; switched off
+1038	acte	n	m	act
+1039	taxi	n	m	taxi driver; helicopter or plane used for transport
+1040	stop	noun		stop sign; brake lights; stop lights
+1041	poche	n	f	pocket; pouch; poach
+1042	durant	prep		during, while
+1043	article	n	m	merchandise, sales article; section; moment
+1044	restaurer	verb		to restore; to dine, to eat
+1045	repas	n	m	meal, repast
+1046	page	n	f	page, web page; page, page boy
+1047	saint	adj		saintly; holy; a male saint
+1048	week-end	n	m	weekend; synonym of fin de semaine
+1049	préféré	adj		favourite
+1050	réparer	verb		to repair, fix, mend
+1051	pont	n	m	bridge
+1052	coupe	n	f	goblet, cup; cup; cut
+1053	contraire	adj		opposite; contradictory; hostile, unfavourable
+1054	partager	verb		to share; to divide up; to divide
+1055	taille	n	f	size; waist
+1056	supporter	verb		to support; to bear; supporter, fan
+1057	grandir	verb		to grow, get bigger; to grow up; to magnify
+1058	utile	adj		useful
+1059	prisonnier	n	m	prisoner
+1060	goût	n	m	taste, flavour; taste, discrimination; taste
+1061	excuse-moi	intj		excuse me?
+1062	changement	n	m	change
+1063	découvert	adj		discovered; uncovered, unprotected, exposed; overdraft
+1064	courage	intj		chin up! keep going! take heart!
+1065	détester	verb		to hate, to detest
+1066	obligé	adj		obligated
+1067	après-midi	n	mf	afternoon
+1068	imbécile	adj		stupid, foolish, acting like an imbecile; imbecile
+1069	adieu	noun		farewell; farewell, adieu; goodbye, see you soon
+1070	assis	adj		sat, sat down, seated
+1071	apprécier	verb		to appreciate; to like
+1072	court	adj		short
+1073	parmi	prep		among, amongst; amid, amidst
+1074	mériter	verb		to deserve, merit
+1075	montagne	n	f	mountain; a very large, muscular man
+1076	malin	adj		malignant; cunning, crafty; shrewd person, smart person
+1077	direction	n	f	direction; management
+1078	objet	n	m	thing, object; aim, goal
+1079	accès	n	m	access; attack, sudden fit, bout
+1080	bonheur	n	m	happiness
+1081	affaires	n	f	belongings; business
+1082	superbe	adj		superb; excellent, impressive; haughty
+1083	appareil	n	m	apparatus, device; telephone; aircraft
+1084	nu	adj		naked; nude; bare
+1085	source	n	f	source, spring; source, origin
+1086	valeur	n	f	value, worth; valor, gallantry; quality, character
+1087	épouse	n	f	female spouse, wife
+1088	rater	verb		to miss; to screw up; to mess up
+1089	puisque	conj		since, because
+1090	nombre	n	m	number
+1091	fuir	verb		to escape; to flee; to leak
+1092	militaire	adj		military, militaristic; military; a soldier
+1093	exploser	verb		to explode
+1094	rêver	verb		to dream
+1095	lors	adv		then, at that time
+1096	regard	n	m	look, glance; sight, gaze, eyes; manhole
+1097	russe	adj		Russian; Russian language
+1098	bosser	verb		to work, labour, do a day's work
+1099	terme	n	m	terms; conclusion, end; term
+1100	surveiller	verb		to monitor, to survey, to watch
+1101	poursuivre	verb		to pursue, to chase; to pursue, to persecute, to torment
+1102	convaincre	verb		to convince, to persuade; to convict
+1103	rat	n	m	sweetheart; scrooge
+1104	alcool	n	m	spirits, hard liquor
+1105	quitte	adj		quits
+1106	totalement	adv		totally
+1107	commande	n	f	order
+1108	arrêt	n	m	stopping, checking, arrest; stop; judgment, ruling
+1109	vue	n	f	sight; sight, eyesight, vision; view
+1110	ressentir	verb		to feel; to suffer from the effects of
+1111	démon	n	m	demon; daemon
+1112	président	n	m	president; chairperson; Speaker
+1113	identité	n	f	identity
+1114	cellule	n	f	cell; table cell
+1115	adulte	adj		adult
+1116	chapeau	n	m	hat; introductory text; lead of an article
+1117	unique	adj		unique; only
+1118	extérieur	adj		exterior; exterior, outside
+1119	perte	n	f	loss; ruin; undoing
+1120	nettoyer	verb		to clean; to wipe clean
+1121	cassé	adj		broken
+1122	couverture	n	f	blanket; coverage; cover, covering
+1123	médical	adj		medical
+1124	lit	n	m	bed
+1125	évidemment	adv		of course, evidently, obviously
+1126	princesse	n	f	princess
+1127	chasse	n	f	hunt, hunting
+1128	formidable	adj		fantastic, tremendous
+1129	commun	adj		common; communal
+1130	troisième	adj		third
+1131	prévoir	verb		to anticipate, foresee, expect; to forecast; to plan
+1132	tribunal	n	m	court, court of law
+1133	nombreux	adj		numerous, many
+1134	bref	adv		in short, in brief, briefly; brief
+1135	paie	n	f	pay, salary
+1136	job	n	mf	work
+1137	afin	conj		to; so that
+1138	joie	n	f	joy
+1139	sein	n	m	breast; bosom
+1140	étude	n	f	study
+1141	leçon	n	f	lesson
+1142	faveur	n	f	favour
+1143	poulet	n	m	chicken
+1144	campagne	n	f	country, countryside; campaign
+1145	examen	n	m	examination, inspection, study, analysis; exam, test
+1146	pause	n	f	pause, break
+1147	connaissance	n	f	knowledge; acquaintance
+1148	lui-même	pron		himself, itself
+1149	allemand	adj		German; of the German language
+1150	attendu	prep		given, in view of; awaited, anticipated; expected
+1151	mètre	n	m	metre/meter
+1152	procureur	n	m	representative, agent; attorney, prosecutor; pastor
+1153	shérif	n	m	sheriff
+1154	sais-tu	intj		you know
+1155	réfléchi	adj		reflexive; thoughtful
+1156	contrôler	verb		to check or examine; to control
+1157	lait	n	m	milk; an individual serving of milk
+1158	professionnel	adj		professional
+1159	caché	adj		hidden
+1160	destin	n	m	destiny, fate
+1161	marre	adv		fed up (en avoir marre)
+1162	pain	n	m	bread; piece of bread; food
+1163	foi	n	f	Faith
+1164	lâcher	verb		to release; to loosen; to let go
+1165	assister	verb		to assist, to aid; to attend, to be present
+1166	talent	n	m	a talent, a gift, a knack
+1167	présence	n	f	presence
+1168	genou	n	m	knee; lap
+1169	mouvement	n	m	movement; motion
+1170	brûler	verb		to burn; to burn oneself
+1171	joueur	adj		playful; player
+1172	responsabilité	n	f	responsibility; legal liability
+1173	labo	n	m	lab
+1174	assassin	adj		deadly; fatal; that kills
+1175	pardonner	verb		to pardon, forgive; to excuse
+1176	suffire	verb		to be enough, to suffice
+1177	plat	adj		flat; a flat area of ground; a flat thing
+1178	amène	adj		pleasant
+1179	toit	n	m	roof
+1180	cours	n	m	stream of water, river; course
+1181	discours	n	m	speech; speech, address, talk, oral presentation
+1182	magie	n	f	magic; the art illusionism
+1183	coincé	adj		stuck; close-minded; a tightass, an uptight person
+1184	odeur	n	f	smell, odour
+1185	justement	adv		precisely, exactly; accurately; just, just then
+1186	rapidement	adv		speedily; quickly
+1187	bâtiment	n	m	building, edifice; building industry, construction
+1188	échange	n	m	exchange
+1189	cache	n	f	cache, hiding place for later retrieval; cover, mask
+1190	mince	adj		thin, slim, slender; drat!, darn!; wow!, blimey!
+1191	jaloux	adj		jealous
+1192	piège	n	m	trap, snare, booby trap; pitfall
+1193	chinois	adj		of China; Chinese; Greek
+1194	ministre	n	mf	minister
+1195	joué	adj		irrevocable
+1196	condition	n	f	term, condition; condition, state
+1197	parc	n	m	park; playpen; pen
+1198	coffre	n	m	chest, box; boot, trunk
+1199	déranger	verb		to bother; to disrupt; to disarray/disarrange
+1200	menteur	adj		mendacious, lying; liar; bluffer
+1201	fond	n	m	back; bottom; fund
+1202	os	n	m	bone; snag, hitch
+1203	inconnu	adj		unknown, obscure, unfamiliar, strange
+1204	infirmière	n	f	nurse
+1205	direct	adv		directly; live broadcast, live reporting
+1206	jardin	n	m	garden
+1207	joindre	verb		to join; to connect; to attach
+1208	génie	n	m	genie; genius; guardian spirit
+1209	plage	n	f	beach; range
+1210	cou	n	m	neck
+1211	vitesse	n	f	speed; gear
+1212	saison	n	f	season
+1213	défendre	verb		to defend; to forbid
+1214	folie	n	f	madness, folly, insanity; silliness, craziness; folly
+1215	juif	adj		Jewish; Jew
+1216	majesté	n	f	majesty
+1217	malgré	prep		despite, in spite of; against will, despite protest
+1218	étudiant	adj		studying; student
+1219	trésor	n	m	treasure; treasury
+1220	là-haut	adv		up there
+1221	sorte	n	f	sort, kind, type; way, manner
+1222	crétin	n	m	cretin
+1223	flingue	n	m	shooter, pistol, gat
+1224	résoudre	verb		to resolve; to resolve, to make up one's mind
+1225	théorie	n	f	theory
+1226	profond	adj		deep; profound
+1227	toi-même	pron		yourself
+1228	cinéma	n	m	cinema, filmmaking; cinema
+1229	émission	n	f	emission; programme, show
+1230	collègue	n	mf	colleague; friend
+1231	malheureusement	adv		unfortunately; sadly
+1232	surprendre	verb		to surprise; to catch out
+1233	limite	adj		edgy, borderline, almost objectionable; limit
+1234	parfaitement	adv		perfectly
+1235	élever	verb		to raise; to bring up
+1236	siècle	n	m	century
+1237	complet	adj		full, without room for more; complete, entire; a suit
+1238	pantalon	n	m	trousers, pants
+1239	bataille	n	f	battle; war
+1240	diriger	verb		to run; to direct; to supervise
+1241	pilote	n	m	pilot; driver
+1242	reposer	verb		to put down, to place; to rest; to rest, to repose
+1243	passage	n	m	the time when such an act occurs
+1244	traîner	verb		to pull, drag; to bring; to suffer, to linger
+1245	suivant	adj		next, following; follower, attendant
+1246	propriétaire	adj		proprietary; owner
+1247	cri	n	m	cry, shout
+1248	succès	n	m	success; achievement
+1249	au-dessus	adv		above
+1250	couvrir	verb		to cover up, to cover; to cover
+1251	aise	adj		joyous, glad; satisfaction; joy
+1252	lourd	adj		heavy; loaded with; clumsy, oafish
+1253	organiser	verb		to organise; to plan an event
+1254	débarrasser	verb		to clear; to rid, to relieve; to get rid, rid oneself
+1255	mesure	n	f	measure; measurement
+1256	vendredi	n	m	Friday
+1257	maire	n	mf	mayor
+1258	charmant	adj		charming
+1259	fantastique	adj		fantastic; related to the fantastique genre
+1260	ombre	n	f	shade, shadow; darkness; ghost
+1261	exister	verb		to exist
+1262	risquer	verb		to risk, to put at risk; to face, to incur
+1263	également	adv		equally; too; also
+1264	mine	n	f	look, appearance; mine
+1265	causer	verb		to cause; to speak; to speak, talk, chat
+1266	fac	n	f	university
+1267	traitement	n	m	treatment; processing
+1268	samedi	n	m	Saturday
+1269	scientifique	adj		scientific; scientist
+1270	côte	n	f	rib; hill, slope; coast
+1271	attirer	verb		to attract; to lure, to entice
+1272	détective	n	mf	detective
+1273	victoire	n	f	victory; win
+1274	moteur	adj		motive, driving; motor, engine; engine
+1275	meurtrier	adj		deadly, bloody, murderous; murderer
+1276	titre	n	m	heading, title; title; tittle
+1277	gardien	n	m	guard; guardian, warden; guardian
+1278	tir	n	m	shot, shooting; shooting; shooting range
+1279	supérieur	adj		superior; upper, senior; above
+1280	artiste	n	mf	artist
+1281	mode	n	f	fashion, trend; method, means, way, mode; mode, mood
+1282	deviner	verb		to guess; to work out, figure out; to sense, perceive
+1283	final	adj		final
+1284	van	n	m	a winnowing basket; a horse trailer
+1285	naturel	adj		natural; naturalness
+1286	libérer	verb		to vacate, to move out of
+1287	prévu	adj		planned, expected
+1288	hasard	n	m	chance; a coincidence; hazard
+1289	fesse	n	f	buttock
+1290	paquet	n	m	packet; pack; parcel
+1291	dimanche	n	m	Sunday
+1292	millier	n	m	thousand; a number of about a thousand
+1293	conseiller	verb		to advise; to counsel; counsellor, advisor
+1294	journaliste	n	mf	a journalist; a reporter
+1295	agréable	adj		pleasurable, nice, pleasant, agreeable
+1296	plaisant	adj		pleasing; pleasant
+1297	fumer	verb		to smoke; to emit smoke; to steam
+1298	frappe	n	f	hit; strike, striking, kick
+1299	vif	adj		alive; lively, brisk; vivid, bright
+1300	aveugle	adj		blind; a blind man or woman
+1301	lance	n	f	a spear, lance; a lancer; a hose
+1302	admettre	verb		to admit, to accept, to recognize; to admit, to accept
+1303	immeuble	n	m	building; apartment building
+1304	marin	adj		maritime; marine; seaman
+1305	douche	n	f	shower
+1306	particulier	adj		particular; peculiar; an individual
+1307	vache	adj		harsh; cow
+1308	acteur	n	m	actor
+1309	retenir	verb		to retain, hold; to remember; to accept
+1310	ouest	n	m	west
+1311	identifier	verb		to identify; to log in
+1312	poids	n	m	weight
+1313	directement	adv		directly
+1314	chaise	n	f	chair, seat
+1315	cadavre	n	m	corpse, cadaver; empty bottle, empty
+1316	annuler	verb		to cancel
+1317	vision	n	f	vision, sight
+1318	univers	n	m	universe
+1319	tableau	n	m	painting; picture; writing board
+1320	volonté	n	f	wish, will
+1321	viande	n	f	meat; an object of sexual desire; a piece of meat
+1322	siège	n	m	seat, chair; siege; headquarters, head office
+1323	célèbre	adj		famous
+1324	emploi	n	m	job; employment; use
+1325	filer	verb		to spin; to thread through; to spin a thread
+1326	forcer	verb		to force
+1327	bal	n	m	dance party, ball
+1328	sorcière	n	f	witch, sorceress
+1329	contacter	verb		to contact
+1330	social	adj		social, related to society, community
+1331	assurance	n	f	self-confidence; assurance, guarantee; insurance
+1332	proposer	verb		to propose, suggest; to propose
+1333	profiter	verb		to be profitable or beneficial; to thrive, do well
+1334	promesse	n	f	promise
+1335	naissance	n	f	birth
+1336	marché	n	m	market; deal, contract
+1337	franchement	adv		frankly; sincerely; vigorously, without doubting oneself
+1338	créature	n	f	anything created or devised by a person
+1339	indien	adj		Indian
+1340	recommencer	verb		to restart, start over, start again
+1341	chaîne	n	f	chain; channel; warp
+1342	briser	verb		to break; snap; to become broken
+1343	salon	n	m	living room; show, exhibition
+1344	répéter	verb		to repeat; to repeat oneself; to rehearse, practice
+1345	local	adj		local
+1346	canon	adj		hot, sexy; cannon, gun; barrel
+1347	heureusement	adv		luckily, fortunately; happily
+1348	queue	n	f	tail; queue, line; cue
+1349	chemise	n	f	shirt; folder
+1350	paradis	n	m	paradise; Heaven; gods
+1351	délicieux	adj		delicious; delightful
+1352	style	n	m	fashion, trend, style; flair
+1353	épisode	n	m	episode
+1354	aéroport	n	m	airport
+1355	fusil	n	m	rifle, gun; steel to strike sparks from a flint
+1356	bague	n	f	ring
+1357	contenir	verb		to contain; to hold, to take, to seat
+1358	abandonné	adj		given up, abandoned; abandonee, one who is abandoned
+1359	conscience	n	f	consciousness
+1360	correspondre	verb		to correspond; to write to; to transfer
+1361	pur	adj		pure
+1362	couche	n	f	nappy/diaper; coat; layer
+1363	chocolat	adj		chocolate; chocolate-coloured; deceived
+1364	livrer	verb		to deliver; to hand over, deliver; to betray
+1365	corde	n	f	rope; chord; line
+1366	supposer	verb		to suggest, to imply
+1367	modèle	n	m	model, example, design; template
+1368	prétendre	verb		to claim, to allege; to expect, to consider necessary
+1369	douter	verb		to doubt; to suspect, to have an inkling
+1370	prof	n	mf	teacher, professor
+1371	coûter	verb		to cost
+1372	durer	verb		to last
+1373	menacer	verb		to threaten; to endanger, to jeopardise
+1374	mandat	n	m	mandate; postal order, money order
+1375	installer	verb		to install; to place; to settle
+1376	cauchemar	n	m	nightmare
+1377	refaire	verb		to get reaccustomed to; to freshen up, to recuperate
+1378	veste	n	f	jacket
+1379	désormais	adv		henceforth, from now on
+1380	gaz	n	m	gas; flatulence
+1381	élève	n	mf	schoolboy, pupil, student; schoolchild, pupil, student
+1382	énerver	verb		to vex, to get on one's nerves
+1383	centaine	n	f	a hundred or so, about a hundred; hundreds
+1384	internet	n	m	the Internet
+1385	chèque	n	m	cheque
+1386	vendu	adj		corrupt; a sellout; it's a deal! deal!
+1387	remonter	verb		to rise again, to go up again; to go up, to ride up
+1388	personnage	n	m	character; person
+1389	commander	verb		to order
+1390	sombre	adj		dark
+1391	physique	adj		physical, sportive; physics
+1392	camarade	n	mf	buddy, mate; comrade
+1393	impliquer	verb		to implicate, to accuse; to imply; to involve
+1394	fiancé	adj		engaged
+1395	remplacer	verb		to replace
+1396	frappé	adj		beaten, hit; iced, chilled
+1397	pluie	n	f	rain
+1398	sage	adj		wise: prudent, cautious, and judicious; a sage
+1399	nouvelles	n	f	news
+1400	retrait	n	m	retreat; withdrawal; out
+1401	autrement	conj		otherwise, or else; differently, in another way or manner
+1402	fédéral	adj		federal
+1403	pistolet	n	m	gun, pistol; spray gun; weird person
+1404	lèvre	n	f	lip
+1405	taire	verb		to be quiet, to be silent
+1406	produit	n	m	product; production
+1407	heu	intj		alternative spelling of euh
+1408	véritable	adj		veritable
+1409	métier	n	m	job, profession, trade; skill, craft
+1410	surveillance	n	f	supervision
+1411	puce	n	f	flea; chip, silicon chip; bullet
+1412	connaitre	verb		post-1990 spelling of connaître
+1413	forêt	n	f	forest
+1414	bouton	n	m	button; bud; pimple, spot, zit
+1415	neige	n	f	snow, crystalline frozen precipitation; cocaine, crack
+1416	enterrer	verb		to bury; to inter; to ditch, to bury
+1417	casse	n	m	breakage; breaker's yard, wreck yard; case
+1418	épée	n	f	sword; glaive
+1419	respirer	verb		to breathe
+1420	demi	adv		half; partially; almost
+1421	man	det		my
+1422	doué	adj		talented; gifted; endowed
+1423	caisse	n	f	box, crate; cash register; checkout
+1424	boule	n	f	ball, globe; bowl; scoop
+1425	rivière	n	f	a river
+1426	précis	adj		which does not leave doubt; specific, explicit
+1427	laver	verb		to wash; to wash oneself
+1428	récemment	adv		recently
+1429	porté	adj		fond of, fixated on something
+1430	bout	n	m	end, extremity, tip; bit, piece, scrap; end
+1431	herbe	n	f	grass; weed; marijuana
+1432	qu	n	m	alternative spelling of ku
+1433	léger	adj		light; slight
+1434	armée	n	f	army; armed forces
+1435	annoncer	verb		to announce; to predict, foretell; to approach
+1436	charger	verb		to load; to charge; to put in charge
+1437	autorité	n	f	authority
+1438	loup	n	m	wolf; bass; mask, eyemask
+1439	magique	adj		magic, magical
+1440	violence	n	f	act of violence
+1441	calmer	verb		to calm, pacify, soothe; to calm down, abate, subside
+1442	terroriste	adj		terroristic; terrorist
+1443	cloche	n	f	bell
+1444	zéro	num		zero; zero, nought, oh; zero, nought
+1445	usine	n	f	factory; mill; works
+1446	gâcher	verb		to ruin, spoil, mar, wreck, waste
+1447	aventure	n	f	adventure; venture; affair
+1448	réveillé	adj		awake
+1449	sort	n	m	fate, destiny; lot
+1450	accuser	verb		to accuse; to find fault with; to show
+1451	civil	adj		lay; civilian
+1452	ventre	n	m	belly; antinode
+1453	respire	n	m	alternative spelling of respir
+1454	accompagner	verb		to accompany, to escort
+1455	curieux	adj		possessing curiosity; rubbernecker
+1456	puissance	prep		to the power of
+1457	remplir	verb		to fill, to fill up; to fill in; to fulfil
+1458	épaule	n	f	shoulder
+1459	moral	adj		incorporeal; morale, optimism
+1460	inventer	verb		to invent
+1461	hâte	n	f	haste; impatience
+1462	battu	adj		beaten
+1463	cardiaque	adj		cardiac; heart
+1464	souris	n	f	mouse; computer mouse; a part of a leg of lamb
+1465	agence	n	f	agency
+1466	employé	n	m	employee; nonmanagerial worker
+1467	sauvage	adj		wild, untouched, unspoiled, pristine
+1468	romantique	adj		romantic
+1469	fouiller	verb		to search; to search, frisk; to go into, investigate
+1470	singe	n	m	monkey; ape
+1471	taper	verb		to slap, knock, beat; to type; to hit, to beat, to rap
+1472	fiston	n	m	boy, son, sonny, lad, young man
+1473	effrayer	verb		to frighten, to scare, to affray
+1474	entraîner	verb		to coach, to train; to carry, pull, drive; to drag
+1475	visite	n	f	visit
+1476	là-dessus	adv		on this, here; thereupon, with this
+1477	renvoyer	verb		to resend, retransmit; to send again; to send back
+1478	amitié	n	f	friendship, amity
+1479	transformer	verb		to transform
+1480	égal	adj		equal; indifferent, of no importance to
+1481	repartir	verb		to leave again, to go back; to restart, to set off again
+1482	élevé	adj		high, aloft, perched
+1483	rumeur	n	f	rumour / rumor
+1484	annonce	n	f	advertisement
+1485	geste	n	m	gesture; move, motion
+1486	lapin	n	m	rabbit
+1487	disque	n	m	disc
+1488	crédit	n	m	credit; course credit
+1489	confirmer	verb		to confirm; to uphold; to be confirmed, be corroborated
+1490	valise	n	f	case, suitcase
+1491	respecter	verb		to respect; to meet; to comply with
+1492	uniforme	adj		uniform; a uniform
+1493	fonctionner	verb		to function, to work
+1494	gang	n	mf	gang, group of ill-doer
+1495	total	adj		perfect
+1496	sénateur	n	m	senator
+1497	attente	n	f	wait; expectation; shoulder strap insignia
+1498	espion	n	m	spy
+1499	précédemment	adv		before, before now
+1500	cabinet	n	m	an office, a surgery; a cabinet
+1501	version	n	f	model; translation
+1502	lac	n	m	lake
+1503	bosse	n	f	bump; hump; dent
+1504	facilement	adv		easily
+1505	réseau	n	m	network
+1506	technique	adj		technical; technique, technology
+1507	rempli	adj		filled
+1508	chauffeur	n	m	stoker; fireman; driver
+1509	clairement	adv		clearly; patently
+1510	activité	n	f	activity; activity, hustle and bustle
+1511	sommeil	n	m	sleep; sleepiness
+1512	compliqué	adj		complicated, intricate, convoluted; difficult, hard
+1513	poupée	n	f	doll
+1514	tiré	n	m	drawee
+1515	prêtre	n	m	priest
+1516	traduction	n	f	translation
+1517	voyager	verb		to travel, to voyage
+1518	repos	n	m	rest, ease, repose
+1519	secrétaire	n	mf	secretary; writing desk, secretaire
+1520	rendu	n	m	an instance of rendering, a render; change; stock
+1521	débile	adj		dumb, stupid, retarded; retard
+1522	frontière	n	f	boundary, frontier, border
+1523	arrestation	n	f	arrest
+1524	rayon	n	m	ray, beam; spoke; radius
+1525	plaisanter	verb		to joke
+1526	cochon	n	m	pig
+1527	désir	n	m	desire
+1528	ruiner	verb		to ruin
+1529	document	n	m	file
+1530	placer	verb		to place; to seat
+1531	tâche	n	f	task; assignment
+1532	ours	n	m	bear; masthead, imprint; rough cut
+1533	violer	verb		to violate
+1534	gorge	n	f	throat; breast
+1535	couché	adj		in bed; lying
+1536	fer	n	m	iron; horseshoe; steel tip
+1537	sortie	n	f	exit; way out; act of exiting
+1538	lundi	n	m	Monday
+1539	navire	n	m	ship
+1540	choc	n	m	hit, strike; shock; electrical shock
+1541	peinture	n	f	painting; painting, canvas; description, depiction
+1542	théâtre	n	m	theatre
+1543	aile	n	f	wing; fender, wing; side, wing, ala
+1544	paye	n	f	salary, pay; payment; ages, a long time
+1545	horreur	n	f	horror; eyesore
+1546	allo	intj		post-1990 spelling of allô
+1547	souhaiter	verb		to wish; to hope
+1548	poil	n	m	hair; bristle
+1549	comportement	n	m	behaviour/behavior, demeanour/demeanor
+1550	marrant	adj		funny, amusing
+1551	véhicule	n	m	vehicle; yana
+1552	rendez-vous	n	m	date; rendezvous; appointment
+1553	logique	adj		logical; logic
+1554	officiel	adj		official
+1555	assassiner	verb		to assassinate
+1556	interroger	verb		to question, interrogate
+1557	gratuit	adj		free of charge; gratuitous, for no reason
+1558	escalier	n	m	step, stair; staircase
+1559	avouer	verb		to avow; to confess; to approve
+1560	propriété	n	f	property; property, attribute
+1561	habiter	verb		to live in, to occupy; to live
+1562	période	n	f	period; as in interval of time; era
+1563	discussion	n	f	debate, argument; argument, fight, row
+1564	raté	adj		failed, screwed up; missed
+1565	pub	n	f	Television ad or advert
+1566	mortel	adj		mortal; deadly; wicked
+1567	géant	adj		giant, huge, enormous; giant; giant slalom
+1568	réaction	n	f	reaction
+1569	studio	n	m	pied-à-terre, garçonnière
+1570	fortune	n	f	fate, destiny; luck; fortune, wealth
+1571	enfermer	verb		to lock up, lock in, lock away; to imprison, entrap
+1572	avantage	n	m	advantage
+1573	jean	n	m	a pair of jeans
+1574	qualité	n	f	quality
+1575	chute	n	f	fall; fall, drop; fall, collapse, downfall
+1576	possibilité	n	f	possibility
+1577	guérir	verb		to cure, to heal; to recover, to heal
+1578	somme	n	f	sum; total; nap
+1579	couloir	n	m	corridor, hallway; aisle; slipstream
+1580	interdit	adj		forbidden, prohibited, off-limits; stupefied, at a loss
+1581	essai	n	m	try, trial; assay; try
+1582	alerte	adj		alert; agile
+1583	chiffre	n	m	a digit i.e. 0,1,2,3,4,5,6,7,8,9; figure; cipher
+1584	précieux	adj		precious
+1585	original	n	m	an unusual or eccentric person; an original manuscript
+1586	rompre	verb		to break, to snap; to stop, to block, to interrupt
+1587	sous-titrage	n	m	subtitling
+1588	affreux	adj		frightful, causing fear; terrible, rubbish, awful
+1589	brillant	adj		shining; shiny
+1590	fromage	n	m	cheese
+1591	serpent	n	m	snake
+1592	événement	n	m	event
+1593	enchanté	adj		enchanted, delighted; pleased to meet you
+1594	esclave	n	mf	slave
+1595	ed	n	m	eth
+1596	étonner	verb		to surprise
+1597	dette	n	f	debt
+1598	ballon	n	m	ball; balloon; round-bottom flask
+1599	courageux	adj		courageous, brave, daring
+1600	minuit	n	m	midnight
