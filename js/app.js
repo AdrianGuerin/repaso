@@ -244,7 +244,7 @@ function renderControls() {
   const touch = matchMedia('(pointer: coarse)').matches;
   // Same text on every card, so the controls never shift between cards.
   $('#swipeHint').textContent = !studying ? ''
-    : touch ? 'Tap to flip · swipe to grade, flipped or not'
+    : touch ? 'Tap to flip · swipe to grade'
     : 'Space flips · arrow keys grade';
 
   if (studying) {
@@ -425,8 +425,8 @@ async function renderLibrary() {
         <div class="muted small"></div>
       </div>
       <div class="actions"><button class="pill"></button></div>`;
-    li.querySelector('.name').textContent = entry.name;
-    li.querySelector('.small').textContent = `${entry.level} · ${entry.cards} cards`;
+    li.querySelector('.name').textContent = entry.label || entry.name;
+    li.querySelector('.small').textContent = `${entry.cards.toLocaleString()} cards`;
     li.title = entry.description;
     const btn = li.querySelector('button');
     btn.textContent = added ? 'Added ✓' : 'Add';
