@@ -22,12 +22,15 @@ Then open http://localhost:8080/. On GitHub Pages it works as-is, and on Android
 
 ## Deck library
 
-**Decks → Library** lists ready-made decks (`decks/index.json`): Spanish, French and Italian, each as *Beginner* (the 500 most common words) and *Intermediate* (ranks 501–1,500). Nouns include their article. Removing a library deck and adding it back restores your progress on it.
+**Decks → Library** lists ready-made decks (`decks/index.json`): Spanish, French and Italian, each as *Beginner* (the 500 most common words) and *Intermediate* (ranks 501–1,500), plus a hand-picked *Essentials* deck for Spanish (pronouns, core verbs, where things are, the house, the street; see [`scripts/essentials/README.md`](scripts/essentials/README.md) for how it is chosen). Nouns include their article. Removing a library deck and adding it back restores your progress on it.
+
+Decks keep separate progress by default. **Settings → Share progress between decks** makes a word that is in two decks (say *la mesa* in Essentials and Beginner) count as one: reviewing it in either deck counts for both, and with *All decks* it shows once. Turning it off gives each deck its own history back.
 
 To rebuild them (data downloads are large, so they're not in the repo):
 
 - **Spanish**: `scripts/build-spanish-deck.sh frequency.csv es-en.data [FROM TO ID "Name" "Description"]` with files from [doozan/spanish_data](https://github.com/doozan/spanish_data).
 - **French / Italian**: `scripts/build-wiktionary-wordlist.sh French fr fr_50k.txt fr.jsonl 1600 scripts/overrides/fr.tsv > scripts/wordlists/fr.tsv`, using [FrequencyWords](https://github.com/hermitdave/FrequencyWords/tree/master/content/2018) and the [kaikki.org](https://kaikki.org/dictionary/French/) Wiktionary extract, then `scripts/build-wordlist-deck.sh` to cut decks from the list. Hand fixes go in `scripts/overrides/<lang>.tsv`.
+- **Essentials**: `scripts/build-essentials-deck.sh` from `scripts/essentials/` (method and usage in its README).
 - `scripts/build-deck-index.sh` regenerates `decks/index.json`.
 
 ## Importing cards

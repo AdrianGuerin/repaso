@@ -32,13 +32,18 @@ function useless(g) {
   return g ~ /(plural|feminine|masculine|alternative|obsolete|archaic|dated|misspelling|abbreviation|initialism|apocopic|clipping|diminutive|augmentative|superlative|comparative|eye dialect|pronunciation spelling|nonstandard|contraction|form) (of|form)/ || g ~ /(equivalent of|ellipsis of|senses|\\)/ || g ~ /^(used|forms|denotes|indicates|expresses|points|substitutes|dependent|a pronoun|see )/
 }
 # Add a gloss: strip notes, split on ";", keep new short senses.
-function addgloss(key, g,    parts, np, i, p) {
+function addgloss(key, g,    parts, np, i, p, q) {
   gsub(/\[[^]]*\]/, "", g); gsub(/\{\{[^}]*\}\}/, "", g)
   while (g ~ /\([^()]*\)/) gsub(/ *\([^()]*\)/, "", g)
   np = split(g, parts, /; */)
   for (i = 1; i <= np; i++) {
     p = trim(parts[i])
-    if (p == "" || useless(tolower(p)) || length(p) > 40) continue
+    # A long gloss keeps its head if that is a plain short meaning ("flesh, the soft
+    # part of a body which…" -> "flesh").
+    if (length(p) > 40) { q = p; sub(/,.*$/, "", q); if (q == p || length(q) > 20 || q !~ /^[a-z][a-z \047-]*$/) continue; p = q }
+    # Descriptions rather than translations ("A variation of brisca for three players").
+    if (p ~ /^(A|An|The) [a-z]/) continue
+    if (p == "" || useless(tolower(p))) continue
     if (index("; " out[key] ";", "; " p ";")) continue
     if (cnt[key] >= 3 || length(out[key]) + length(p) > 55) return
     out[key] = (cnt[key] ? out[key] "; " : "") p
@@ -53,7 +58,7 @@ FILENAME == ARGV[2] {
   if (pos == "") next
   if ($0 ~ /^  g: /) { if (!(key in gender)) gender[key] = substr($0, 6); next }
   if ($0 ~ /^  gloss: /) { flush(); pending = substr($0, 10); next }
-  if ($0 ~ /^    q: / && $0 ~ /vulgar|slang|colloquial|derogatory|offensive|euphemis|informal|sport|rare|figurative|Mexico|Spain|Argentina|Chile|Peru|Colombia|Caribbean|Cuba|Venezuela|Central America|Latin America|Rioplatense|regional|archaic|literary|dated/) { bad = 1; next }
+  if ($0 ~ /^    q: / && $0 ~ /vulgar|slang|colloquial|derogatory|offensive|euphemis|informal|\ysports?\y|rare|figurative|Mexico|Spain|Argentina|Chile|Peru|Colombia|Caribbean|Cuba|Venezuela|Central America|Latin America|Rioplatense|regional|archaic|literary|dated/) { bad = 1; next }
   if ($0 ~ /^  [a-z]/) flush()
   next
 }

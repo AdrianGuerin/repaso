@@ -2,7 +2,7 @@
 //
 // Data model:
 //   deck   { id, name, description, updatedAt, deleted?, dirty? }
-//   card   { id, deckId, front, back, order, updatedAt, deleted? }
+//   card   { id, deckId, front, back, key?, order, updatedAt, deleted? }
 //   review { id, cardId, rating, ts, device, void? }
 //
 // Progress is never stored as "card X is due Friday". It is an append-only log
@@ -194,6 +194,7 @@ export async function addLibraryDeck(payload) {
     deckId: src.id,
     front: c.front,
     back: c.back,
+    ...(c.key ? { key: c.key } : {}), // names the word across decks, for "Share progress"
     order: i,
     updatedAt,
   }));

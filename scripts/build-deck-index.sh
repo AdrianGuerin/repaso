@@ -6,6 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 LIBRARY="
+spanish-essentials|Spanish|Essentials|Essentials: 377 everyday words by topic
 spanish-top-500|Spanish|Beginner|Beginner: 500 most common words
 spanish-501-1500|Spanish|Intermediate|Intermediate: next 1,000 most common words
 french-top-500|French|Beginner|Beginner: 500 most common words

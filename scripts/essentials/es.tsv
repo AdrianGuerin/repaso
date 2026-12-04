@@ -1,0 +1,379 @@
+# Spanish words for scripts/essentials/concepts.tsv. See scripts/essentials/README.md.
+# id	front	pos	back (blank = the concept's English)	key (blank = derived from front)
+yes	sí	adv
+no	no	adv
+please	por favor	phrase
+thanks	gracias	interj
+hello	hola	interj
+goodbye	adiós	interj		es-adiós-n
+sorry	perdón	interj
+okay	de acuerdo	phrase	okay, agreed (Spain also: vale)
+i	yo	pron
+you_inf	tú	pron
+you_formal	usted	pron
+he	él	pron
+she	ella	pron
+we	nosotros, nosotras	pron	we (m. / f.)
+they	ellos, ellas	pron	they (m. / f.)
+my	mi	determiner
+your_inf	tu	determiner
+his_her	su	determiner
+this	este, esta	determiner	this (m. / f.)
+that	ese, esa	determiner	that (m. / f.)
+all	todo	determiner
+you_pl	ustedes	pron	you (plural; in Latin America also informal)
+our	nuestro, nuestra	determiner	our (m. / f.)
+this_thing	esto	pron
+that_thing	eso	pron
+something	algo	pron
+nothing	nada	pron
+someone	alguien	pron
+nobody	nadie	pron
+other	otro	determiner
+you_pl_inf	vosotros, vosotras	pron	you (plural, informal; used in Spain)
+each	cada	determiner
+what	¿qué?	pron
+who	¿quién?	pron
+where	¿dónde?	adv
+when_q	¿cuándo?	adv
+why	¿por qué?	adv
+how	¿cómo?	adv
+how_much	¿cuánto?	determiner	how much? (¿cuántos? = how many?)
+which	¿cuál?	pron
+be_identity	ser	v
+be_state	estar	v
+have	tener	v
+there_is	hay	v	there is, there are (from haber)
+go	ir	v
+come	venir	v
+do	hacer	v
+want	querer	v
+can	poder	v
+need	necesitar	v
+like	gustar	v	to please; me gusta = I like (it)
+know_fact	saber	v
+say	decir	v
+speak	hablar	v
+see	ver	v
+give	dar	v
+take	tomar	v
+leave	salir	v
+eat	comer	v
+drink	beber	v
+sleep	dormir	v
+live	vivir	v
+work_v	trabajar	v
+buy	comprar	v
+understand	entender	v
+think	pensar	v
+call	llamar	v	to call; llamarse = to be called (me llamo… = my name is…)
+have_to	tener que	phrase
+know_person	conocer	v
+look	mirar	v
+hear	oír	v
+listen	escuchar	v
+carry	llevar	v
+put	poner	v
+bring	traer	v
+enter	entrar	v
+arrive	llegar	v
+return	volver	v
+pay	pagar	v
+open_v	abrir	v
+close_v	cerrar	v
+read	leer	v
+write	escribir	v
+learn	aprender	v
+believe	creer	v
+wait	esperar	v
+look_for	buscar	v
+find	encontrar	v
+help	ayudar	v
+start	empezar	v
+finish	terminar	v
+walk	caminar	v	to walk (Spain also: andar)
+play	jugar	v	to play (a game, a sport)
+feel	sentir	v
+ask_q	preguntar	v
+ask_for	pedir	v
+stay	quedarse	v		es-quedar-v
+sell	vender	v
+use	usar	v
+run	correr	v
+sit	sentarse	v		es-sentar-v
+get_up	levantarse	v		es-levantar-v
+wash	lavar	v
+cook	cocinar	v
+clean_v	limpiar	v
+answer_v	contestar	v
+change_v	cambiar	v
+travel	viajar	v
+study	estudiar	v
+remember	recordar	v
+forget	olvidar	v
+lose	perder	v
+in	en	prep
+on_top	encima de	prep		es-encima-adv
+under	debajo de	prep		es-debajo-adv
+in_front	delante de	prep		es-delante-adv
+behind	detrás de	prep		es-detrás-adv
+next_to	al lado de	prep
+near	cerca (de)	adv
+far	lejos (de)	adv
+here	aquí	adv
+there	allí	adv
+left	la izquierda	n	the left (a la izquierda = on/to the left)
+right	la derecha	n	the right (a la derecha = on/to the right)
+to	a	prep
+between	entre	prep
+inside	dentro (de)	adv
+outside	fuera (de)	adv
+up	arriba	adv
+down	abajo	adv
+straight	todo recto	adv	straight ahead (Latin America: derecho)
+turn	girar	v
+from	desde	prep
+until	hasta	prep
+opposite	enfrente (de)	adv
+around	alrededor (de)	adv
+toward	hacia	prep
+cross	cruzar	v
+follow	seguir	v
+and	y	conj
+or	o	conj
+but	pero	conj
+because	porque	conj
+if	si	conj
+with	con	prep
+without	sin	prep
+for	para	prep
+of	de	prep
+also	también	adv
+very	muy	adv
+much	mucho	adv
+little	poco	adv	little, not much (un poco = a little)
+more	más	adv
+always	siempre	adv
+never	nunca	adv
+now	ahora	adv
+today	hoy	adv
+tomorrow	mañana	adv	tomorrow (la mañana = the morning)
+yesterday	ayer	adv
+well	bien	adv
+when_conj	cuando	conj
+that_conj	que	conj
+by	por	prep
+like_as	como	adv		es-como-conj
+neither	tampoco	adv
+less	menos	adv
+only	solo	adv
+already	ya	adv
+still	todavía	adv
+sometimes	a veces	adv
+then	entonces	adv
+after	después	adv
+before	antes	adv
+badly	mal	adv
+again	otra vez	adv
+too_much	demasiado	adv
+enough	bastante	adv
+soon	pronto	adv
+big	grande	adj
+small	pequeño	adj
+good	bueno	adj
+bad	malo	adj
+new	nuevo	adj
+old	viejo	adj
+hot	caliente	adj	hot (food, water…; hot weather: hace calor)
+cold	frío	adj
+young	joven	adj
+long	largo	adj	long (not "large")
+short_len	corto	adj
+tall	alto	adj
+short_ht	bajo	adj
+easy	fácil	adj
+hard	difícil	adj
+cheap	barato	adj
+expensive	caro	adj
+fast	rápido	adj
+happy	contento	adj
+sad	triste	adj
+tired	cansado	adj
+sick	enfermo	adj
+hungry	tener hambre	phrase
+open_adj	abierto	adj
+closed	cerrado	adj
+pretty	bonito	adj
+same	mismo	adj
+first	primero	adj
+white	blanco	adj
+black	negro	adj
+red	rojo	adj
+blue	azul	adj
+green	verde	adj
+slow	lento	adj
+thirsty	tener sed	phrase
+full	lleno	adj
+empty	vacío	adj
+clean	limpio	adj
+dirty	sucio	adj
+ugly	feo	adj
+different	diferente	adj
+free	gratis	adj
+busy	ocupado	adj
+ready	listo	adj	ready; clever
+last	último	adj
+yellow	amarillo	adj
+grey	gris	adj
+brown	marrón	adj	brown (Latin America also: café)
+colour	el color	n
+house	la casa	n
+room	la habitación	n
+kitchen	la cocina	n	kitchen; cooking
+bathroom	el baño	n
+wall	la pared	n
+floor	el suelo	n	floor; ground (Latin America: el piso)
+door	la puerta	n
+window	la ventana	n
+table	la mesa	n
+chair	la silla	n
+bed	la cama	n
+key	la llave	n
+phone	el teléfono	n	phone (mobile: el móvil in Spain, el celular in Latin America)
+book	el libro	n
+apartment	el apartamento	n	apartment, flat (Spain also: el piso)
+living_room	el salón	n	living room (Latin America: la sala)
+ceiling	el techo	n
+stairs	la escalera	n	stairs; ladder
+light	la luz	n	light; electricity
+fridge	la nevera	n	fridge (also el frigorífico; Latin America: el refrigerador)
+shower	la ducha	n
+tv	la televisión	n	television, TV (la tele)
+computer	el ordenador	n	computer (Latin America: la computadora)
+cup	la taza	n
+glass	el vaso	n
+plate	el plato	n
+clothes	la ropa	n
+bag	la bolsa	n
+dog	el perro	n
+cat	el gato	n
+bedroom	el dormitorio	n
+sofa	el sofá	n
+wardrobe	el armario	n	wardrobe, closet, cupboard
+lamp	la lámpara	n
+toilet	el inodoro	n	toilet (the fixture; the room is el baño)
+mirror	el espejo	n
+garden	el jardín	n
+fork	el tenedor	n
+knife	el cuchillo	n
+spoon	la cuchara	n
+bottle	la botella	n
+towel	la toalla	n
+box	la caja	n	box; checkout, till
+paper	el papel	n
+pen	el bolígrafo	n
+rubbish	la basura	n
+street	la calle	n
+car	el coche	n	car (Latin America: el carro, el auto)
+bus	el autobús	n
+shop	la tienda	n
+city	la ciudad	n
+road	la carretera	n	road (between towns)
+square	la plaza	n
+corner	la esquina	n
+traffic_light	el semáforo	n
+train	el tren	n
+station	la estación	n	station; season
+building	el edificio	n
+bank	el banco	n	bank; bench
+school	la escuela	n	school (also: el colegio)
+town	el pueblo	n	town, village; people (a nation)
+way	el camino	n	way, path, road
+place	el lugar	n
+country	el país	n
+bike	la bicicleta	n
+stop	la parada	n
+bridge	el puente	n
+park	el parque	n
+market	el mercado	n
+pharmacy	la farmacia	n
+church	la iglesia	n
+neighbourhood	el barrio	n
+pavement	la acera	n
+ticket	el billete	n	ticket; banknote (Latin America ticket: el boleto)
+map	el mapa	n	map (masculine)
+police	la policía	n
+person	la persona	n
+man	el hombre	n
+woman	la mujer	n	woman; wife
+child	el niño, la niña	n	child; boy, girl
+friend	el amigo, la amiga	n	friend (m. / f.)
+family	la familia	n
+mother	la madre	n
+father	el padre	n	father (los padres = parents)
+name	el nombre	n
+people	la gente	n	people (singular in Spanish: la gente es…)
+son	el hijo, la hija	n	son, daughter (los hijos = children)
+brother	el hermano, la hermana	n	brother, sister
+doctor	el médico, la médica	n
+husband	el marido	n
+grandparent	el abuelo, la abuela	n
+baby	el bebé	n
+teacher	el profesor, la profesora	n
+neighbour	el vecino, la vecina	n
+partner	el novio, la novia	n
+head	la cabeza	n
+hand	la mano	n	hand (feminine despite -o)
+foot	el pie	n
+eye	el ojo	n
+body	el cuerpo	n
+face	la cara	n
+mouth	la boca	n
+hair	el pelo	n
+arm	el brazo	n
+leg	la pierna	n
+back	la espalda	n
+tooth	el diente	n
+food	la comida	n	food; meal, lunch
+water	el agua (f.)	n	water (feminine, but el agua)
+bread	el pan	n
+coffee	el café	n	coffee; café
+milk	la leche	n
+wine	el vino	n
+beer	la cerveza	n
+meat	la carne	n
+fish	el pescado	n	fish (as food; the live animal: el pez)
+chicken	el pollo	n
+egg	el huevo	n
+fruit	la fruta	n
+breakfast	el desayuno	n
+dinner	la cena	n
+tea	el té	n
+rice	el arroz	n
+apple	la manzana	n
+vegetables	la verdura	n	vegetables, greens
+cheese	el queso	n
+salt	la sal	n
+sugar	el azúcar	n
+lunch	el almuerzo	n	lunch (in Spain often: la comida)
+thing	la cosa	n
+time	el tiempo	n	time; weather
+hour	la hora	n	hour; time (¿qué hora es? = what time is it?)
+day	el día	n	day (masculine)
+week	la semana	n
+year	el año	n
+night	la noche	n
+money	el dinero	n
+work_n	el trabajo	n
+month	el mes	n
+morning	la mañana	n	morning (mañana = tomorrow)
+afternoon	la tarde	n
+problem	el problema	n	problem (masculine)
+question	la pregunta	n
+word	la palabra	n
+life	la vida	n
+answer	la respuesta	n
+language	el idioma	n	language (masculine)
+world	el mundo	n
+sun	el sol	n
+rain	la lluvia	n

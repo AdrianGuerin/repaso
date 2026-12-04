@@ -1,0 +1,379 @@
+# Essentials: the language-neutral concept list. See scripts/essentials/README.md.
+# id	domain	tier	english
+yes	basics	1	yes
+no	basics	1	no; not
+please	basics	1	please
+thanks	basics	1	thank you, thanks
+hello	basics	1	hello, hi
+goodbye	basics	1	goodbye, bye
+sorry	basics	1	sorry; excuse me
+okay	basics	2	okay, agreed
+i	people	1	I
+you_inf	people	1	you (informal)
+you_formal	people	1	you (formal)
+he	people	1	he
+she	people	1	she
+we	people	1	we
+they	people	1	they
+my	people	1	my
+your_inf	people	1	your (informal)
+his_her	people	1	his, her, its; your (formal); their
+this	people	1	this
+that	people	1	that
+all	people	1	all, every; everything
+you_pl	people	2	you (plural)
+our	people	2	our
+this_thing	people	2	this (thing), this one
+that_thing	people	2	that (thing), that one
+something	people	2	something
+nothing	people	2	nothing
+someone	people	2	someone, somebody
+nobody	people	2	nobody, no one
+other	people	2	other, another
+you_pl_inf	people	3	you (plural, informal)
+each	people	3	each, every
+what	questions	1	what?
+who	questions	1	who?
+where	questions	1	where?
+when_q	questions	1	when?
+why	questions	1	why?
+how	questions	1	how?
+how_much	questions	1	how much? how many?
+which	questions	2	which? which one?
+be_identity	verbs	1	to be (what something is: identity, origin, time)
+be_state	verbs	1	to be (where and how: location, states)
+have	verbs	1	to have
+there_is	verbs	1	there is, there are
+go	verbs	1	to go
+come	verbs	1	to come
+do	verbs	1	to do, to make
+want	verbs	1	to want; to love (a person)
+can	verbs	1	can, to be able to
+need	verbs	1	to need
+like	verbs	1	to like
+know_fact	verbs	1	to know (a fact, how to)
+say	verbs	1	to say, to tell
+speak	verbs	1	to speak, to talk
+see	verbs	1	to see
+give	verbs	1	to give
+take	verbs	1	to take; to have (food, drink)
+leave	verbs	1	to leave, to go out
+eat	verbs	1	to eat
+drink	verbs	1	to drink
+sleep	verbs	1	to sleep
+live	verbs	1	to live
+work_v	verbs	1	to work
+buy	verbs	1	to buy
+understand	verbs	1	to understand
+think	verbs	1	to think
+call	verbs	1	to call
+have_to	verbs	2	to have to, must
+know_person	verbs	2	to know (a person, a place), to meet
+look	verbs	2	to look (at), to watch
+hear	verbs	2	to hear
+listen	verbs	2	to listen (to)
+carry	verbs	2	to carry, to take; to wear
+put	verbs	2	to put, to place
+bring	verbs	2	to bring
+enter	verbs	2	to enter, to go in
+arrive	verbs	2	to arrive
+return	verbs	2	to come back, to go back
+pay	verbs	2	to pay
+open_v	verbs	2	to open
+close_v	verbs	2	to close, to shut
+read	verbs	2	to read
+write	verbs	2	to write
+learn	verbs	2	to learn
+believe	verbs	2	to believe
+wait	verbs	2	to wait (for); to hope
+look_for	verbs	2	to look for
+find	verbs	2	to find
+help	verbs	2	to help
+start	verbs	2	to start, to begin
+finish	verbs	2	to finish, to end
+walk	verbs	2	to walk
+play	verbs	2	to play
+feel	verbs	2	to feel
+ask_q	verbs	2	to ask (a question)
+ask_for	verbs	2	to ask for, to order
+stay	verbs	3	to stay
+sell	verbs	3	to sell
+use	verbs	3	to use
+run	verbs	3	to run
+sit	verbs	3	to sit down
+get_up	verbs	3	to get up
+wash	verbs	3	to wash
+cook	verbs	3	to cook
+clean_v	verbs	3	to clean
+answer_v	verbs	3	to answer
+change_v	verbs	3	to change
+travel	verbs	3	to travel
+study	verbs	3	to study
+remember	verbs	3	to remember
+forget	verbs	3	to forget
+lose	verbs	3	to lose
+in	position	1	in, on, at
+on_top	position	1	on top of, on
+under	position	1	under, below
+in_front	position	1	in front of
+behind	position	1	behind
+next_to	position	1	next to, beside
+near	position	1	near, close (to)
+far	position	1	far (from)
+here	position	1	here
+there	position	1	there
+left	position	1	left
+right	position	1	right (direction)
+to	position	1	to (a place); at
+between	position	2	between, among
+inside	position	2	inside
+outside	position	2	outside
+up	position	2	up, upstairs, above
+down	position	2	down, downstairs, below
+straight	position	2	straight ahead
+turn	position	2	to turn
+from	position	2	from; since
+until	position	2	until; as far as
+opposite	position	3	opposite, across from
+around	position	3	around
+toward	position	3	toward
+cross	position	3	to cross
+follow	position	3	to follow; to keep going
+and	connectors	1	and
+or	connectors	1	or
+but	connectors	1	but
+because	connectors	1	because
+if	connectors	1	if
+with	connectors	1	with
+without	connectors	1	without
+for	connectors	1	for, in order to
+of	connectors	1	of, from
+also	connectors	1	also, too
+very	connectors	1	very
+much	connectors	1	a lot; much, many
+little	connectors	1	little, not much
+more	connectors	1	more
+always	connectors	1	always
+never	connectors	1	never
+now	connectors	1	now
+today	connectors	1	today
+tomorrow	connectors	1	tomorrow
+yesterday	connectors	1	yesterday
+well	connectors	1	well, fine
+when_conj	connectors	2	when (not a question)
+that_conj	connectors	2	that (I think that…)
+by	connectors	2	for; by; through; per
+like_as	connectors	2	like, as
+neither	connectors	2	not either, neither
+less	connectors	2	less, fewer
+only	connectors	2	only
+already	connectors	2	already
+still	connectors	2	still, yet
+sometimes	connectors	2	sometimes
+then	connectors	2	then, so
+after	connectors	2	after, afterwards, later
+before	connectors	2	before
+badly	connectors	2	badly; wrong
+again	connectors	2	again
+too_much	connectors	3	too, too much
+enough	connectors	3	enough; quite
+soon	connectors	3	soon
+big	describing	1	big, large
+small	describing	1	small, little
+good	describing	1	good
+bad	describing	1	bad
+new	describing	1	new
+old	describing	1	old
+hot	describing	1	hot
+cold	describing	1	cold
+young	describing	2	young
+long	describing	2	long
+short_len	describing	2	short (length)
+tall	describing	2	tall, high; loud
+short_ht	describing	2	short, low; quiet
+easy	describing	2	easy
+hard	describing	2	difficult, hard
+cheap	describing	2	cheap
+expensive	describing	2	expensive
+fast	describing	2	fast, quick
+happy	describing	2	happy, pleased
+sad	describing	2	sad
+tired	describing	2	tired
+sick	describing	2	ill, sick
+hungry	describing	2	to be hungry
+open_adj	describing	2	open
+closed	describing	2	closed
+pretty	describing	2	pretty, nice
+same	describing	2	same
+first	describing	2	first
+white	describing	2	white
+black	describing	2	black
+red	describing	2	red
+blue	describing	2	blue
+green	describing	2	green
+slow	describing	3	slow
+thirsty	describing	3	to be thirsty
+full	describing	3	full
+empty	describing	3	empty
+clean	describing	3	clean
+dirty	describing	3	dirty
+ugly	describing	3	ugly
+different	describing	3	different
+free	describing	3	free (no charge)
+busy	describing	3	busy
+ready	describing	3	ready
+last	describing	3	last
+yellow	describing	3	yellow
+grey	describing	3	grey
+brown	describing	3	brown
+colour	describing	3	colour
+house	house	1	house, home
+room	house	1	room
+kitchen	house	1	kitchen
+bathroom	house	1	bathroom
+wall	house	1	wall
+floor	house	1	floor; ground
+door	house	1	door
+window	house	1	window
+table	house	1	table
+chair	house	1	chair
+bed	house	1	bed
+key	house	1	key
+phone	house	1	telephone, phone
+book	house	1	book
+apartment	house	2	apartment, flat
+living_room	house	2	living room
+ceiling	house	2	ceiling; roof
+stairs	house	2	stairs
+light	house	2	light
+fridge	house	2	fridge
+shower	house	2	shower
+tv	house	2	television, TV
+computer	house	2	computer
+cup	house	2	cup, mug
+glass	house	2	glass (for drinking)
+plate	house	2	plate; dish
+clothes	house	2	clothes
+bag	house	2	bag
+dog	house	2	dog
+cat	house	2	cat
+bedroom	house	3	bedroom
+sofa	house	3	sofa, couch
+wardrobe	house	3	wardrobe, cupboard
+lamp	house	3	lamp
+toilet	house	3	toilet
+mirror	house	3	mirror
+garden	house	3	garden, yard
+fork	house	3	fork
+knife	house	3	knife
+spoon	house	3	spoon
+bottle	house	3	bottle
+towel	house	3	towel
+box	house	3	box
+paper	house	3	paper
+pen	house	3	pen
+rubbish	house	3	rubbish, trash
+street	town	1	street
+car	town	1	car
+bus	town	1	bus
+shop	town	1	shop, store
+city	town	1	city
+road	town	2	road
+square	town	2	square (in a town)
+corner	town	2	corner (of a street)
+traffic_light	town	2	traffic light
+train	town	2	train
+station	town	2	station
+building	town	2	building
+bank	town	2	bank
+school	town	2	school
+town	town	2	town, village
+way	town	2	way, path
+place	town	2	place
+country	town	2	country
+bike	town	3	bicycle, bike
+stop	town	3	stop (bus, tram)
+bridge	town	3	bridge
+park	town	3	park
+market	town	3	market
+pharmacy	town	3	pharmacy, chemist's
+church	town	3	church
+neighbourhood	town	3	neighbourhood
+pavement	town	3	pavement, sidewalk
+ticket	town	3	ticket
+map	town	3	map
+police	town	3	police
+person	family	1	person
+man	family	1	man
+woman	family	1	woman
+child	family	1	child; boy, girl
+friend	family	1	friend
+family	family	1	family
+mother	family	1	mother
+father	family	1	father
+name	family	1	name
+people	family	2	people
+son	family	2	son, daughter
+brother	family	2	brother, sister
+doctor	family	2	doctor
+husband	family	3	husband
+grandparent	family	3	grandfather, grandmother
+baby	family	3	baby
+teacher	family	3	teacher
+neighbour	family	3	neighbour
+partner	family	3	boyfriend, girlfriend
+head	body	2	head
+hand	body	2	hand
+foot	body	2	foot
+eye	body	2	eye
+body	body	3	body
+face	body	3	face
+mouth	body	3	mouth
+hair	body	3	hair
+arm	body	3	arm
+leg	body	3	leg
+back	body	3	back
+tooth	body	3	tooth
+food	food	1	food
+water	food	1	water
+bread	food	1	bread
+coffee	food	1	coffee
+milk	food	2	milk
+wine	food	2	wine
+beer	food	2	beer
+meat	food	2	meat
+fish	food	2	fish (as food)
+chicken	food	2	chicken
+egg	food	2	egg
+fruit	food	2	fruit
+breakfast	food	2	breakfast
+dinner	food	2	dinner
+tea	food	3	tea
+rice	food	3	rice
+apple	food	3	apple
+vegetables	food	3	vegetables
+cheese	food	3	cheese
+salt	food	3	salt
+sugar	food	3	sugar
+lunch	food	3	lunch
+thing	things	1	thing
+time	things	1	time
+hour	things	1	hour; time (of day)
+day	things	1	day
+week	things	1	week
+year	things	1	year
+night	things	1	night
+money	things	1	money
+work_n	things	1	work; job
+month	things	2	month
+morning	things	2	morning
+afternoon	things	2	afternoon, evening
+problem	things	2	problem
+question	things	2	question
+word	things	2	word
+life	things	2	life
+answer	things	3	answer
+language	things	3	language
+world	things	3	world
+sun	things	3	sun
+rain	things	3	rain

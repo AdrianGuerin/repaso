@@ -2,6 +2,7 @@
   "format": "repaso-library",
   "version": 1,
   "decks": [
+    {"id": "spanish-essentials", "file": "decks/spanish-essentials.json", "language": "Spanish", "level": "Essentials", "label": "Essentials: 377 everyday words by topic", "name": "Spanish: Essentials", "description": "Everyday words that frequency lists miss: pronouns, core verbs, where things are, around the house, in town, food and more. Most important first.", "cards": 377},
     {"id": "spanish-top-500", "file": "decks/spanish-top-500.json", "language": "Spanish", "level": "Beginner", "label": "Beginner: 500 most common words", "name": "Spanish: 500 most common words", "description": "The 500 most frequent Spanish words with English meanings, most frequent first.", "cards": 500},
     {"id": "spanish-501-1500", "file": "decks/spanish-501-1500.json", "language": "Spanish", "level": "Intermediate", "label": "Intermediate: next 1,000 most common words", "name": "Spanish: next 1,000 words (501–1,500)", "description": "Intermediate Spanish vocabulary: frequency ranks 501 to 1,500, with English meanings. Nouns come with their article.", "cards": 1000},
     {"id": "french-top-500", "file": "decks/french-top-500.json", "language": "French", "level": "Beginner", "label": "Beginner: 500 most common words", "name": "French: 500 most common words", "description": "The 500 most frequent French words with English meanings, most frequent first. Nouns come with their article.", "cards": 500},

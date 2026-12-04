@@ -14,7 +14,7 @@ const SEED_DECKS = ['decks/spanish-top-500.json'];
 // ---- settings ----------------------------------------------------------------
 
 const settings = Object.assign(
-  { gradeMode: 2, newPerDay: 20, deckId: null },
+  { gradeMode: 2, newPerDay: 20, deckId: null, shareProgress: false },
   JSON.parse(localStorage.getItem('settings') || '{}'),
 );
 function saveSettings() {
@@ -23,17 +23,51 @@ function saveSettings() {
 
 // ---- scheduling state ---------------------------------------------------------
 
-const cardState = new Map(); // cardId -> FSRS card (absent = never reviewed)
+// Progress is tracked per "state key". Normally that is the card id, so every
+// deck keeps its own progress. With "Share progress" on, cards that name the
+// same word (library cards carry a `key` such as "es-mesa-n"; frequency-deck
+// cards use that as their id) pool their reviews: grading la mesa in one deck
+// counts for every deck that has it. Reviews are still logged per card, so
+// turning the setting off gives each deck its own history back.
+const cardState = new Map(); // state key -> FSRS card (absent = never reviewed)
+const keyReviews = new Map(); // state key -> its reviews, oldest first
+
+function stateKey(c) {
+  return settings.shareProgress ? c.key || c.id : c.id;
+}
+
+const byTs = (a, b) => a.ts - b.ts || (a.id < b.id ? -1 : 1);
 
 function recomputeAll() {
   cardState.clear();
-  for (const [id, revs] of store.reviewIndex) cardState.set(id, S.replay(revs));
+  keyReviews.clear();
+  for (const [id, revs] of store.reviewIndex) {
+    const c = store.data.cards.get(id);
+    const k = c ? stateKey(c) : id;
+    if (keyReviews.has(k)) keyReviews.set(k, [...keyReviews.get(k), ...revs].sort(byTs));
+    else keyReviews.set(k, revs);
+  }
+  for (const [k, revs] of keyReviews) cardState.set(k, S.replay(revs));
 }
 
 function recompute(cardId) {
-  const revs = store.reviewIndex.get(cardId);
-  if (revs) cardState.set(cardId, S.replay(revs));
-  else cardState.delete(cardId);
+  const card = store.data.cards.get(cardId);
+  const k = card ? stateKey(card) : cardId;
+  let revs = store.reviewIndex.get(cardId) || [];
+  if (k !== cardId) {
+    revs = [];
+    for (const c of store.data.cards.values()) {
+      if (stateKey(c) === k) revs.push(...(store.reviewIndex.get(c.id) || []));
+    }
+    revs.sort(byTs);
+  }
+  if (revs.length) {
+    keyReviews.set(k, revs);
+    cardState.set(k, S.replay(revs));
+  } else {
+    keyReviews.delete(k);
+    cardState.delete(k);
+  }
 }
 
 function dayStart(now = Date.now()) {
@@ -61,14 +95,24 @@ function summarize(now = Date.now(), deckId) {
   let nextDue = Infinity;
   let seen = 0;
 
-  for (const c of studyCards(deckId)) {
-    const st = cardState.get(c.id);
+  let cards = studyCards(deckId);
+  if (settings.shareProgress) {
+    // A word in two of the decks being studied is shown once.
+    const keys = new Set();
+    cards = cards
+      .sort((a, b) => deckOrder.get(a.deckId) - deckOrder.get(b.deckId) || a.order - b.order)
+      .filter((c) => !keys.has(stateKey(c)) && keys.add(stateKey(c)));
+  }
+
+  for (const c of cards) {
+    const k = stateKey(c);
+    const st = cardState.get(k);
     if (!st) {
       unseen.push(c);
       continue;
     }
     seen++;
-    if (store.reviewIndex.get(c.id)[0].ts >= start) introducedToday++;
+    if (keyReviews.get(k)[0].ts >= start) introducedToday++;
     const due = S.dueTime(st);
     const isReview = st.state === S.State.Review;
     if (due <= now) (isReview ? review : learning).push({ c, due });
@@ -249,7 +293,7 @@ function renderControls() {
     : 'Space flips · arrow keys grade';
 
   if (studying) {
-    const preview = S.previewDue(cardState.get(current.id));
+    const preview = S.previewDue(cardState.get(stateKey(current)));
     const now = Date.now();
     $('.grade.forgot small').textContent = fmtGap(preview[S.GRADES.forgot] - now);
     $('.grade.struggled small').textContent = fmtGap(preview[S.GRADES.struggled] - now);
@@ -632,6 +676,7 @@ function openSettings() {
   renderTheme();
   for (const r of document.querySelectorAll('input[name=gradeMode]')) r.checked = Number(r.value) === settings.gradeMode;
   $('#newPerDay').value = settings.newPerDay;
+  $('#shareProgress').checked = settings.shareProgress;
   const c = sync.getConfig();
   $('#syncOwner').value = c ? c.owner : '';
   $('#syncRepo').value = c ? c.repo : '';
@@ -645,6 +690,12 @@ function applySettings() {
   if (mode) settings.gradeMode = Number(mode.value);
   const n = parseInt($('#newPerDay').value, 10);
   if (Number.isFinite(n) && n >= 0) settings.newPerDay = n;
+  const share = $('#shareProgress').checked;
+  if (share !== settings.shareProgress) {
+    settings.shareProgress = share;
+    recomputeAll();
+    if (view === 'decks') renderDeckList();
+  }
   saveSettings();
   renderControls();
   renderCounts();
@@ -803,6 +854,7 @@ function wire() {
 
   $('#settingsDialog').addEventListener('close', applySettings);
   for (const r of document.querySelectorAll('input[name=gradeMode]')) r.onchange = applySettings;
+  $('#shareProgress').onchange = applySettings;
   $('#syncSaveBtn').onclick = connectSync;
   $('#syncNowBtn').onclick = () => sync.syncNow();
   $('#syncOffBtn').onclick = () => {
