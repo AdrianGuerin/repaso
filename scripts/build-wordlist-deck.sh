@@ -38,7 +38,7 @@ BEGIN {
   if (CODE == "fr") LANG = "French"; else if (CODE == "it") LANG = "Italian"; else LANG = CODE
   printf "{\n  \"format\": \"repaso-deck\",\n  \"version\": 1,\n  \"deck\": {\n"
   printf "    \"id\": \"%s\",\n    \"name\": \"%s\",\n    \"description\": \"%s\",\n", jesc(ID), jesc(NAME), jesc(DESC)
-  printf "    \"source\": \"Built with scripts/build-wiktionary-wordlist.sh and scripts/build-wordlist-deck.sh: word frequencies from hermitdave/FrequencyWords (CC BY-SA 3.0) and definitions from English Wiktionary via kaikki.org (CC BY-SA), trimmed and with hand fixes (scripts/overrides/%s.tsv). This deck is shared under CC BY-SA 4.0.\",\n", CODE
+  printf "    \"source\": \"Built with scripts/build-wiktionary-wordlist.sh and scripts/build-wordlist-deck.sh: word frequencies from hermitdave/FrequencyWords (CC BY-SA 4.0) and definitions from English Wiktionary via kaikki.org (CC BY-SA), trimmed and with hand fixes (scripts/overrides/%s.tsv). This deck is shared under CC BY-SA 4.0.\",\n", CODE
   printf "    \"updatedAt\": %s\n  },\n  \"cards\": [\n", UPDATED
 }
 $1 < FROM || $1 > TO { next }

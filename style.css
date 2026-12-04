@@ -110,7 +110,7 @@ select.pill { max-width: 46vw; text-overflow: ellipsis; }
    never shifts the buttons next to them. */
 a.pill { text-decoration: none; display: inline-flex; align-items: center; }
 
-#themeBtn, #settingsBtn, #coffeeBtn {
+#themeBtn, #settingsBtn {
   width: 2.1rem;
   height: 1.9rem;
   padding: 0;
@@ -580,11 +580,11 @@ footer { text-align: center; padding: 0.75rem 1rem 1rem; }
 footer p { margin: 0; }
 
 /* Phones: the top bar becomes two rows so it never runs wider than the screen.
-   Row 1: title, Decks, theme, coffee, settings.  Row 2: deck picker, full width. */
+   Row 1: title, Decks, theme, settings.  Row 2: deck picker, full width. */
 @media (max-width: 520px) {
   .topbar {
     display: grid;
-    grid-template-columns: 1fr auto auto auto auto;
+    grid-template-columns: 1fr auto auto auto;
     gap: 0.6rem 0.4rem;
     align-items: center;
   }
@@ -592,8 +592,7 @@ footer p { margin: 0; }
   .topbar h1 { grid-column: 1; grid-row: 1; }
   #decksBtn { grid-column: 2; grid-row: 1; }
   #themeBtn { grid-column: 3; grid-row: 1; }
-  #settingsBtn { grid-column: 5; grid-row: 1; }
-  #coffeeBtn { grid-column: 4; grid-row: 1; }
+  #settingsBtn { grid-column: 4; grid-row: 1; }
   #deckSelect { grid-column: 1 / -1; grid-row: 2; width: 100%; max-width: none; min-width: 0; }
 }
 

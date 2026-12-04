@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repaso — Data &amp; credits (planned)</title>
+<!--
+  Each phone is an iframe that loads Repaso's own style.css and the real markup
+  of its top bar, study view, footer, Settings dialog, What's new sheet and Library.
+  Open it from the local server (scripts/serve.ps1) at /mockups/credits-plan.html.
+-->
+<style>
+  body { margin: 0; padding: 20px; font-family: system-ui, sans-serif; background: #e9e3d9; color: #2a2420; }
+  h1 { font-size: 20px; margin: 0 0 4px; text-align: center; }
+  .intro { max-width: 760px; margin: 0 auto 20px; font-size: 13.5px; color: #6f665c; text-align: center; line-height: 1.45; }
+  .row { display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; }
+  figure { margin: 0; width: 375px; }
+  figcaption { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: #8a8076; margin: 0 0 5px; }
+  iframe { width: 375px; height: 720px; border: 1px solid #d9d0c4; border-radius: 18px; background: #fff; display: block; }
+  .note { font-size: 12px; color: #6f665c; margin: 6px 0 0; line-height: 1.4; }
+</style>
+</head>
+<body>
+<h1>Repaso · Data &amp; credits</h1>
+<p class="intro">The planned version, in Repaso's own style. A dashed outline marks what's new.</p>
+<div class="row" id="row"></div>
+
+<script>
+const HL = 'style="outline:2px dashed #c1502e;outline-offset:3px;border-radius:6px"';
+
+const header = `<header class="topbar"><h1>Repaso</h1><div class="topbar-controls">
+  <select class="pill" aria-label="Deck"><option>All decks</option></select>
+  <button type="button" class="pill">Decks</button>
+  <button type="button" class="pill">☾</button>
+  <a class="pill" href="#">☕</a>
+  <button type="button" class="pill">⚙</button></div></header>`;
+
+const study = `<main id="app"><section class="stage">
+  <div class="counts"><span class="new">20 new</span><span class="zero">0 learning</span><span class="zero">0 due</span></div>
+  <div class="stack"><div class="ghost-card" aria-hidden="true"></div>
+    <div class="flashcard"><div class="inner"><div class="face front">
+      <p class="eyebrow">Spanish: 500 most common words</p><div class="term">de</div><div class="tap-hint">Tap to reveal</div>
+    </div></div></div></div>
+  <div class="controls"><div class="grades">
+    <button class="grade forgot"><span>← Again</span><small>1 min</small></button>
+    <button class="grade gotit"><span>Got it →</span><small>10 min</small></button></div>
+    <div class="under"><span class="muted small">Tap to flip · swipe to grade</span><button class="link small" disabled>Undo</button></div></div>
+</section></main>`;
+
+const footer = (hl) => `<footer><p class="muted small"><span>Progress saved in this browser</span> · <a href="#" ${hl ? HL : ''}>Data &amp; credits</a> · <a href="#">☕ Buy me a coffee</a></p></footer>`;
+
+const settings = `<dialog data-open data-scroll="bottom"><form method="dialog">
+  <div class="dialog-head"><h2>Settings</h2><button type="button" class="close-x">✕</button></div>
+  <fieldset><legend>Grading</legend><label class="check"><input type="radio" name="g" checked> 2 options — ← Again · Got it →</label><label class="check"><input type="radio" name="g"> 3 options — adds ↑ Struggled</label></fieldset>
+  <fieldset><legend>Appearance</legend><label class="check"><input type="radio" name="t" checked> Match device</label><label class="check"><input type="radio" name="t"> Light</label><label class="check"><input type="radio" name="t"> Dark</label></fieldset>
+  <fieldset><legend>Daily limit</legend><label class="field inline">New cards per day <input type="number" value="20"></label></fieldset>
+  <fieldset><legend>Words in more than one deck</legend><label class="check"><input type="checkbox" checked> Share progress between decks</label></fieldset>
+  <fieldset><legend>Sync between devices</legend><p class="muted small">Sync is off. Progress is saved in this browser only.</p><div class="row"><button type="button" class="pill">Connect</button><button type="button" class="pill" disabled>Sync now</button><button type="button" class="pill" disabled>Disconnect</button></div></fieldset>
+  <fieldset><legend>Support Repaso</legend><p class="muted small">Repaso is free. If it helps you study, you can leave a tip of any amount. Payment is handled by Stripe.</p><div class="row"><a class="pill" href="#">☕ Buy me a coffee</a></div></fieldset>
+  <fieldset><legend>Help</legend><div class="row">
+    <button type="button" class="pill">Show tutorial</button><button type="button" class="pill">What's new</button>
+    <button type="button" class="pill" ${HL}>Data &amp; credits</button></div>
+    <p class="muted small">Version 1.17</p></fieldset>
+  <fieldset><legend>Backup file</legend><div class="row"><button type="button" class="pill">Download backup</button><span class="pill">Restore from file</span></div></fieldset>
+  <div class="dialog-actions"><button type="button" class="primary">Done</button></div>
+</form></dialog>`;
+
+// Would live in index.html next to #newsDialog, written the same way.
+const sheet = `<dialog class="sheet" data-open><form method="dialog">
+  <div class="grab" aria-hidden="true"></div><h2>Data &amp; credits</h2>
+  <div class="news">
+    <h3>Built-in decks</h3><ul>
+      <li>Word frequencies: <a href="#">FrequencyWords</a> by Hermit Dave, from OpenSubtitles (CC BY-SA 4.0). The Spanish list comes via <a href="#">doozan/spanish_data</a>, which labels it CC BY-SA 3.0.</li>
+      <li>Meanings: <a href="#">English Wiktionary</a> (CC BY-SA), via <a href="#">kaikki.org</a> for French and Italian and doozan/spanish_data for Spanish. Trimmed and hand-fixed.</li>
+      <li>Essentials decks: hand-picked words.</li>
+      <li>All built-in decks are shared under CC BY-SA 4.0. Each deck's own source is shown in the Library.</li></ul>
+    <h3>Scheduling</h3><ul><li><a href="#">ts-fsrs</a>, the FSRS spaced-repetition algorithm (MIT).</li></ul>
+    <h3>Your data</h3><ul><li>Progress is saved in this browser. If you turn on Sync, it's also stored in your own private GitHub repo.</li></ul>
+  </div>
+  <button type="submit" class="primary">Close</button>
+</form></dialog>`;
+
+const own = (name, line) => `<li><div class="info"><div class="name">${name}</div><div class="muted small">${line}</div></div>
+  <div class="actions"><button class="pill">Study</button><button class="pill more-btn">⋯</button></div></li>`;
+const lib = (name, cards, added, credit) => `<li><div class="info"><div class="name">${name}</div>
+  <div class="muted small">${cards} cards</div><div class="muted small" ${HL}>${credit}</div></div>
+  <div class="actions"><button class="pill">${added ? 'Added ✓' : 'Add'}</button></div></li>`;
+const ES = 'FrequencyWords + Wiktionary, via doozan/spanish_data · CC BY-SA 4.0';
+const FRIT = 'FrequencyWords + Wiktionary via kaikki.org · CC BY-SA 4.0';
+const ESS = 'Hand-picked words · CC BY-SA 4.0';
+const decks = `<main id="app"><section class="panel">
+  <div class="panel-head"><h2>Decks</h2><button class="primary small-btn">+ Import cards</button></div>
+  <ul class="deck-list">${own('Spanish: 500 most common words', '500 cards · 0 due · 480 not started')}</ul>
+  <div class="panel-head library-head"><h2>Library</h2></div>
+  <ul class="deck-list">
+    <li class="lang">Spanish</li>
+    ${lib('Essentials: everyday words by topic', '545', false, ESS)}
+    ${lib('Beginner: 500 most common words', '500', true, ES)}
+    ${lib('Intermediate: next 1,000 most common words', '1,000', false, ES)}
+    <li class="lang">French</li>
+    ${lib('Essentials: everyday words by topic', '545', false, ESS)}
+    ${lib('Beginner: 500 most common words', '500', false, FRIT)}
+  </ul></section></main>`;
+
+function frame(body) {
+  const doc = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../style.css"><style>html,body{overflow-x:hidden}</style></head>
+    <body>${body}<script>
+      document.querySelectorAll('dialog[data-open]').forEach(function (d) {
+        d.showModal();
+        if (d.dataset.scroll === 'bottom') { d.scrollTop = 1e6; var f = d.querySelector('form'); if (f) f.scrollTop = 1e6; }
+      });
+      document.addEventListener('click', function (e) { e.preventDefault(); }, true);
+    <\/script></body></html>`;
+  const f = document.createElement('iframe');
+  f.srcdoc = doc;
+  return f;
+}
+
+function add(caption, body, note) {
+  const fig = document.createElement('figure');
+  const cap = document.createElement('figcaption');
+  cap.textContent = caption;
+  fig.append(cap, frame(body));
+  if (note) { const p = document.createElement('p'); p.className = 'note'; p.textContent = note; fig.append(p); }
+  document.getElementById('row').append(fig);
+}
+
+add('1 · Study page', header + study + footer(true),
+  'The footer gains a Data & credits link.');
+add('2 · Settings → Help', header + study + footer(false) + settings,
+  "A third button next to Show tutorial and What's new. Version goes to 1.17.");
+add('3 · Data & credits sheet', header + study + footer(false) + sheet,
+  "Built like the What's new sheet.");
+add('4 · Decks → Library', header + decks + footer(false),
+  'Each Library deck shows its source. The line comes from a short "credit" field in decks/index.json. Decks you import show nothing extra.');
+</script>
+</body>
+</html>

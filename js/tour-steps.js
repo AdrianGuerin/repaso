@@ -73,16 +73,11 @@ function buildSteps({ gradeMode }) {
       text: 'Switch between light and dark mode. It follows your device until you change it.',
     },
     {
-      target: '#coffeeBtn',
-      title: 'Enjoying it?',
-      text: 'If Repaso is useful to you, you can buy me a coffee. Totally optional!',
-    },
-    {
       target: '#settingsBtn',
       title: 'Settings',
       text:
         'Turn on a third grade (Struggled), set how many new cards you get a day, sync between ' +
-        'devices, or download a backup. You can replay this tutorial from here too.',
+        'devices, or download a backup. You can replay this tutorial and see where the words come from here too.',
     },
     {
       title: "You're all set",

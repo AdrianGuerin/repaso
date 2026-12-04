@@ -5,7 +5,7 @@
     "id": "french-top-500",
     "name": "French: 500 most common words",
     "description": "The 500 most frequent French words with English meanings, most frequent first. Nouns come with their article.",
-    "source": "Built with scripts/build-wiktionary-wordlist.sh and scripts/build-wordlist-deck.sh: word frequencies from hermitdave/FrequencyWords (CC BY-SA 3.0) and definitions from English Wiktionary via kaikki.org (CC BY-SA), trimmed and with hand fixes (scripts/overrides/fr.tsv). This deck is shared under CC BY-SA 4.0.",
+    "source": "Built with scripts/build-wiktionary-wordlist.sh and scripts/build-wordlist-deck.sh: word frequencies from hermitdave/FrequencyWords (CC BY-SA 4.0) and definitions from English Wiktionary via kaikki.org (CC BY-SA), trimmed and with hand fixes (scripts/overrides/fr.tsv). This deck is shared under CC BY-SA 4.0.",
     "updatedAt": 1764763200000
   },
   "cards": [

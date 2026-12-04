@@ -25,7 +25,6 @@
       <select id="deckSelect" class="pill" aria-label="Deck"></select>
       <button type="button" id="decksBtn" class="pill">Decks</button>
       <button type="button" id="themeBtn" class="pill" aria-label="Switch light/dark mode"></button>
-      <a id="coffeeBtn" class="pill" href="https://buy.stripe.com/28E00j9VYgBF2rCgTpgA800" target="_blank" rel="noopener" title="Buy me a coffee" aria-label="Buy me a coffee (opens Stripe)">☕</a>
       <button type="button" id="settingsBtn" class="pill" aria-label="Settings">⚙</button>
     </div>
   </header>
@@ -82,7 +81,7 @@
   </div>
 
   <footer>
-    <p class="muted small"><span id="footerText">Progress saved in this browser</span> · <a href="https://buy.stripe.com/28E00j9VYgBF2rCgTpgA800" target="_blank" rel="noopener">☕ Buy me a coffee</a></p>
+    <p class="muted small"><span id="footerText">Progress saved in this browser</span> · <a href="#" id="creditsLink">Data &amp; credits</a></p>
   </footer>
 
   <!-- Import dialog -->
@@ -160,6 +159,7 @@
       <div class="news">
         <h3>4 December 2026</h3>
         <ul>
+          <li><strong>Data &amp; credits</strong>: where the words and meanings come from, with their licences. Open it from Settings → Help or the link at the bottom of the page.</li>
           <li>Decks with topics (Essentials) show a one-time tip the first time you open them, and the tutorial now covers topics.</li>
           <li>In the Library, tap <strong>Added ✓</strong> to remove a deck. Your progress comes back if you add it again.</li>
           <li>Removing or deleting a deck now asks in the app's own style.</li>
@@ -174,6 +174,33 @@
           <li><strong>Share progress between decks</strong> (Settings), for words that are in more than one deck.</li>
           <li><strong>Tutorial</strong>, replayable from Settings → Help.</li>
           <li><strong>Deck library</strong>: Spanish, French and Italian, beginner and intermediate.</li>
+        </ul>
+      </div>
+      <button type="submit" class="primary">Close</button>
+    </form>
+  </dialog>
+
+  <!-- Data & credits (Settings → Help, and the footer link). When a source changes,
+       update this, the deck's "source" field and the README's Credits together. -->
+  <dialog id="creditsDialog" class="sheet" aria-labelledby="creditsTitle">
+    <form method="dialog">
+      <div class="grab" aria-hidden="true"></div>
+      <h2 id="creditsTitle">Data &amp; credits</h2>
+      <div class="news">
+        <h3>Built-in decks</h3>
+        <ul>
+          <li>Word frequencies: <a href="https://github.com/hermitdave/FrequencyWords" target="_blank" rel="noopener">FrequencyWords</a> by Hermit Dave, from OpenSubtitles (CC BY-SA 4.0). The Spanish list comes via <a href="https://github.com/doozan/spanish_data" target="_blank" rel="noopener">doozan/spanish_data</a>, which labels it CC BY-SA 3.0.</li>
+          <li>Meanings: <a href="https://en.wiktionary.org" target="_blank" rel="noopener">English Wiktionary</a> (CC BY-SA), via <a href="https://kaikki.org" target="_blank" rel="noopener">kaikki.org</a> for French and Italian and doozan/spanish_data for Spanish. Trimmed and hand-fixed.</li>
+          <li>Essentials decks: hand-picked words.</li>
+          <li>All built-in decks are shared under CC BY-SA 4.0.</li>
+        </ul>
+        <h3>Scheduling</h3>
+        <ul>
+          <li><a href="https://github.com/open-spaced-repetition/ts-fsrs" target="_blank" rel="noopener">ts-fsrs</a>, the FSRS spaced-repetition algorithm (MIT).</li>
+        </ul>
+        <h3>Your data</h3>
+        <ul>
+          <li>Progress is saved in this browser. If you turn on Sync, it's also stored in your own private GitHub repo.</li>
         </ul>
       </div>
       <button type="submit" class="primary">Close</button>
@@ -231,18 +258,11 @@
       </fieldset>
 
       <fieldset>
-        <legend>Support Repaso</legend>
-        <p class="muted small">Repaso is free. If it helps you study, you can leave a tip of any amount. Payment is handled by Stripe.</p>
-        <div class="row">
-          <a class="pill" href="https://buy.stripe.com/28E00j9VYgBF2rCgTpgA800" target="_blank" rel="noopener">☕ Buy me a coffee</a>
-        </div>
-      </fieldset>
-
-      <fieldset>
         <legend>Help</legend>
         <div class="row">
           <button type="button" id="tourBtn" class="pill">Show tutorial</button>
           <button type="button" id="newsBtn" class="pill">What's new</button>
+          <button type="button" id="creditsBtn" class="pill">Data &amp; credits</button>
         </div>
         <p class="muted small" id="appVersion"></p>
       </fieldset>

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Builds a frequency-ranked word list (word -> short English meaning) for one
 # language from:
-#   - a FrequencyWords list (hermitdave/FrequencyWords, CC BY-SA 3.0):
+#   - a FrequencyWords list (hermitdave/FrequencyWords, CC BY-SA 4.0):
 #     "<word> <count>" per line, from film/TV subtitles
 #   - the kaikki.org extract of English Wiktionary for that language (JSONL,
 #     CC BY-SA): https://kaikki.org/dictionary/<Language>/

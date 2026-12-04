@@ -71,12 +71,10 @@ The repo gets `decks/<id>.json` (one per deck) and `reviews/<device>.json` (one 
 | `decks/` | Library decks and `index.json` |
 | `scripts/` | Local server, icon and deck build scripts |
 
-## Support
-
-Repaso is free. If it helps you, you can [buy me a coffee ☕](https://buy.stripe.com/28E00j9VYgBF2rCgTpgA800).
-
 ## Credits
 
 - **Scheduler**: [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs), MIT (`vendor/ts-fsrs.LICENSE.txt`).
-- **Spanish starter deck** (`decks/spanish-top-500.json`): built with `scripts/build-spanish-deck.sh` from [doozan/spanish_data](https://github.com/doozan/spanish_data). The word frequencies come from [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 3.0) and the definitions from [English Wiktionary](https://en.wiktionary.org) (CC BY-SA), trimmed and with a few hand fixes (`scripts/spanish-overrides.tsv`). The deck is shared under CC BY-SA 4.0.
-- **French and Italian decks**: word frequencies from [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 3.0) and definitions from [English Wiktionary](https://en.wiktionary.org) via [kaikki.org](https://kaikki.org) (CC BY-SA), trimmed and with hand fixes (`scripts/overrides/`). Shared under CC BY-SA 4.0.
+- **Spanish starter deck** (`decks/spanish-top-500.json`): built with `scripts/build-spanish-deck.sh` from [doozan/spanish_data](https://github.com/doozan/spanish_data). The word frequencies come from [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 3.0, as labelled in doozan/spanish_data; FrequencyWords itself is now CC BY-SA 4.0) and the definitions from [English Wiktionary](https://en.wiktionary.org) (CC BY-SA), trimmed and with a few hand fixes (`scripts/spanish-overrides.tsv`). The deck is shared under CC BY-SA 4.0.
+- **French and Italian decks**: word frequencies from [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 4.0) and definitions from [English Wiktionary](https://en.wiktionary.org) via [kaikki.org](https://kaikki.org) (CC BY-SA), trimmed and with hand fixes (`scripts/overrides/`). Shared under CC BY-SA 4.0.
+
+The same list is in the app under **Settings → Help → Data & credits** (`#creditsDialog` in `index.html`). When a source changes, update that sheet, the deck's `source` field (set by its build script) and this section together.

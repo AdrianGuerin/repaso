@@ -5,7 +5,7 @@
     "id": "italian-501-1500",
     "name": "Italian: next 1,000 words (501–1,500)",
     "description": "Intermediate Italian vocabulary: frequency ranks 501 to 1,500, with English meanings. Nouns come with their article.",
-    "source": "Built with scripts/build-wiktionary-wordlist.sh and scripts/build-wordlist-deck.sh: word frequencies from hermitdave/FrequencyWords (CC BY-SA 3.0) and definitions from English Wiktionary via kaikki.org (CC BY-SA), trimmed and with hand fixes (scripts/overrides/it.tsv). This deck is shared under CC BY-SA 4.0.",
+    "source": "Built with scripts/build-wiktionary-wordlist.sh and scripts/build-wordlist-deck.sh: word frequencies from hermitdave/FrequencyWords (CC BY-SA 4.0) and definitions from English Wiktionary via kaikki.org (CC BY-SA), trimmed and with hand fixes (scripts/overrides/it.tsv). This deck is shared under CC BY-SA 4.0.",
     "updatedAt": 1764763200000
   },
   "cards": [
