@@ -377,3 +377,171 @@ language	el idioma	n	language (masculine)
 world	el mundo	n
 sun	el sol	n
 rain	la lluvia	n
+good_morning	buenos días	phrase	
+good_afternoon	buenas tardes	phrase	
+good_night	buenas noches	phrase	
+how_are_you	¿cómo estás?	phrase	how are you? (formal: ¿cómo está?)
+whats_up	¿qué tal?	phrase	
+fine_thanks	bien, gracias	phrase	
+nice_to_meet	mucho gusto	phrase	
+my_name_is	me llamo…	phrase	
+whats_your_name	¿cómo te llamas?	phrase	what's your name? (formal: ¿cómo se llama?)
+see_you	hasta luego	phrase	
+see_you_tomorrow	hasta mañana	phrase	
+welcome	bienvenido	adj	welcome (to a woman: bienvenida)
+youre_welcome	de nada	phrase	
+excuse_me	disculpe	phrase	
+dont_understand	no entiendo	phrase	
+repeat	¿puede repetir?	phrase	
+slowly	más despacio, por favor	phrase	
+speak_english	¿habla inglés?	phrase	
+dont_know	no sé	phrase	
+of_course	claro	interj	
+help_excl	¡socorro!	interj	
+cheers	¡salud!	interj	
+congrats	¡felicidades!	interj	
+zero	cero	num	
+one	uno	num	one (1); before a noun: un, una
+two	dos	num	
+three	tres	num	
+four	cuatro	num	
+five	cinco	num	
+six	seis	num	
+seven	siete	num	
+eight	ocho	num	
+nine	nueve	num	
+ten	diez	num	
+eleven	once	num	
+twelve	doce	num	
+thirteen	trece	num	
+fourteen	catorce	num	
+fifteen	quince	num	
+sixteen	dieciséis	num	
+seventeen	diecisiete	num	
+eighteen	dieciocho	num	
+nineteen	diecinueve	num	
+twenty	veinte	num	
+twenty_one	veintiuno	num	
+thirty	treinta	num	thirty (30); 31 = treinta y uno
+forty	cuarenta	num	
+fifty	cincuenta	num	
+sixty	sesenta	num	
+seventy	setenta	num	
+eighty	ochenta	num	
+ninety	noventa	num	
+hundred	cien	num	a hundred (100); 101–199: ciento uno…
+two_hundred	doscientos	num	
+five_hundred	quinientos	num	
+thousand	mil	num	
+million	un millón	num	
+second_ord	segundo	adj	
+third	tercero	adj	
+half	la mitad	n	
+number	el número	n	
+monday	el lunes	n	
+tuesday	el martes	n	
+wednesday	el miércoles	n	
+thursday	el jueves	n	
+friday	el viernes	n	
+saturday	el sábado	n	
+sunday	el domingo	n	
+weekend	el fin de semana	n	
+january	enero	n	
+february	febrero	n	
+march	marzo	n	
+april	abril	n	
+may	mayo	n	
+june	junio	n	
+july	julio	n	
+august	agosto	n	
+september	septiembre	n	
+october	octubre	n	
+november	noviembre	n	
+december	diciembre	n	
+spring	la primavera	n	
+summer	el verano	n	
+autumn	el otoño	n	
+winter	el invierno	n	
+what_time	¿qué hora es?	phrase	
+oclock	son las dos	phrase	it's two o'clock (1:00 = es la una)
+half_past	y media	phrase	half past (las tres y media = 3:30)
+quarter_past	y cuarto	phrase	quarter past (las tres y cuarto = 3:15)
+quarter_to	menos cuarto	phrase	quarter to (las tres menos cuarto = 2:45)
+minute	el minuto	n	
+early	temprano	adv	
+late	tarde	adv	late (la tarde = the afternoon)
+its_hot	hace calor	phrase	
+its_cold	hace frío	phrase	
+its_sunny	hace sol	phrase	
+its_raining	llueve	v	it's raining (from llover)
+snow	la nieve	n	
+wind	el viento	n	
+airport	el aeropuerto	n	
+flight	el vuelo	n	
+passport	el pasaporte	n	
+suitcase	la maleta	n	
+luggage	el equipaje	n	
+hotel	el hotel	n	
+booking	la reserva	n	
+book_v	reservar	v	
+trip	el viaje	n	
+arrival	la llegada	n	
+departure	la salida	n	
+entrance	la entrada	n	
+platform	el andén	n	
+underground	el metro	n	
+boat	el barco	n	
+timetable	el horario	n	
+delay	el retraso	n	
+queue	la cola	n	
+return_ticket	ida y vuelta	phrase	
+one_way	solo ida	phrase	
+where_is	¿dónde está…?	phrase	
+how_much_cost	¿cuánto cuesta?	phrase	
+id_like	quisiera…	phrase	
+card	la tarjeta	n	
+cash	el efectivo	n	
+rent	alquilar	v	
+beach	la playa	n	
+mountain	la montaña	n	
+sea	el mar	n	
+museum	el museo	n	
+centre	el centro	n	
+photo	la foto	n	photo (feminine: la foto)
+souvenir	el recuerdo	n	
+menu	la carta	n	menu (also el menú)
+bill	la cuenta	n	the bill, the check; account
+waiter	el camarero, la camarera	n	waiter, waitress (Latin America: el mesero)
+tip	la propina	n	
+orange	la naranja	n	
+juice	el zumo	n	juice (Latin America: el jugo)
+potato	la patata	n	potato (Latin America: la papa)
+salad	la ensalada	n	
+soup	la sopa	n	
+dessert	el postre	n	
+ice_cream	el helado	n	
+oil	el aceite	n	
+butter	la mantequilla	n	
+ham	el jamón	n	
+pork	el cerdo	n	
+beef	la ternera	n	beef, veal (Latin America also: la carne de res)
+cake	el pastel	n	
+sandwich	el bocadillo	n	sandwich (on a baguette; also el sándwich)
+tasty	rico	adj	
+enjoy_meal	¡que aproveche!	phrase	
+takeaway	para llevar	phrase	
+vegetarian	vegetariano	adj	
+it_hurts	me duele…	phrase	it hurts (me duele la cabeza = I have a headache)
+pain	el dolor	n	
+fever	la fiebre	n	
+cold_illness	el resfriado	n	
+medicine	la medicina	n	
+pill	la pastilla	n	
+hospital	el hospital	n	
+appointment	la cita	n	
+health	la salud	n	
+blood	la sangre	n	
+heart	el corazón	n	
+nose	la nariz	n	
+ear	la oreja	n	
+finger	el dedo	n	

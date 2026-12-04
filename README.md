@@ -22,7 +22,11 @@ Then open http://localhost:8080/. On GitHub Pages it works as-is, and on Android
 
 ## Deck library
 
-**Decks → Library** lists ready-made decks (`decks/index.json`): Spanish, French and Italian, each as *Beginner* (the 500 most common words) and *Intermediate* (ranks 501–1,500), plus a hand-picked *Essentials* deck for Spanish (pronouns, core verbs, where things are, the house, the street; see [`scripts/essentials/README.md`](scripts/essentials/README.md) for how it is chosen). Nouns include their article. Removing a library deck and adding it back restores your progress on it.
+**Decks → Library** lists ready-made decks (`decks/index.json`): Spanish, French and Italian, each as *Beginner* (the 500 most common words) and *Intermediate* (ranks 501–1,500), plus a hand-picked *Essentials* deck for Spanish (545 everyday words in 13 topics; see [`scripts/essentials/README.md`](scripts/essentials/README.md) for how it is chosen). Nouns include their article. Removing a library deck and adding it back restores your progress on it.
+
+**Topics.** In a deck that has topics (Essentials), tap the label at the top of the card to pick which topics to study, one or several; *All* resets it. The choice is remembered per deck.
+
+**Updates.** When a library deck you added has a newer version, its Library row says what changed (new words, corrected meanings, removed words) and offers **Update**. A summary sheet comes first; updating keeps your progress on every word that stays. Each `index.json` entry carries the deck's `version` (its `updatedAt`), so set `UPDATED=<ms>` when rebuilding a deck.
 
 Decks keep separate progress by default. **Settings → Share progress between decks** makes a word that is in two decks (say *la mesa* in Essentials and Beginner) count as one: reviewing it in either deck counts for both, and with *All decks* it shows once. Turning it off gives each deck its own history back.
 

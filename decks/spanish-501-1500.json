@@ -6,7 +6,7 @@
     "name": "Spanish: next 1,000 words (501–1,500)",
     "description": "Intermediate Spanish vocabulary: frequency ranks 501 to 1,500, with English meanings. Nouns come with their article.",
     "source": "Built with scripts/build-spanish-deck.sh from github.com/doozan/spanish_data: word frequencies (CC BY-SA 3.0, hermitdave/FrequencyWords) and definitions from English Wiktionary (CC BY-SA). This deck is shared under CC BY-SA 4.0.",
-    "updatedAt": 1764763200000
+    "updatedAt": 1796342400000
   },
   "cards": [
   {"id": "es-acción-n", "front": "la acción", "back": "action, act, deed; action; combat, action", "pos": "n"},

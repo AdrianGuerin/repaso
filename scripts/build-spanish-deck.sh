@@ -98,7 +98,7 @@ END { printf "\n" }
     "name": "$NAME",
     "description": "$DESC",
     "source": "Built with scripts/build-spanish-deck.sh from github.com/doozan/spanish_data: word frequencies (CC BY-SA 3.0, hermitdave/FrequencyWords) and definitions from English Wiktionary (CC BY-SA). This deck is shared under CC BY-SA 4.0.",
-    "updatedAt": 1764763200000
+    "updatedAt": ${UPDATED:-1764763200000}
   },
   "cards": [
 HEAD

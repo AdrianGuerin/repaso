@@ -1,8 +1,9 @@
 // In-memory copy of everything in IndexedDB, plus the merge rules sync uses.
 //
 // Data model:
-//   deck   { id, name, description, updatedAt, deleted?, dirty? }
-//   card   { id, deckId, front, back, key?, order, updatedAt, deleted? }
+//   deck   { id, name, description, updatedAt, deleted?, dirty?,
+//            topics?, sourceVersion? }   (library decks: topic list, file version)
+//   card   { id, deckId, front, back, key?, topic?, order, updatedAt, deleted? }
 //   review { id, cardId, rating, ts, device, void? }
 //
 // Progress is never stored as "card X is due Friday". It is an append-only log
@@ -189,17 +190,83 @@ export async function addLibraryDeck(payload) {
   const local = data.decks.get(src.id);
   if (local && !local.deleted) return false;
   const updatedAt = local ? Math.max(Date.now(), local.updatedAt + 1) : src.updatedAt;
-  const cards = payload.cards.map((c, i) => ({
+  await putCards(payload.cards.map((c, i) => libraryCard(c, src.id, i, updatedAt)));
+  await putDeck({ ...src, sourceVersion: src.updatedAt, updatedAt, dirty: true });
+  return true;
+}
+
+function libraryCard(c, deckId, order, updatedAt) {
+  return {
     id: c.id,
-    deckId: src.id,
+    deckId,
     front: c.front,
     back: c.back,
     ...(c.key ? { key: c.key } : {}), // names the word across decks, for "Share progress"
-    order: i,
+    ...(c.topic ? { topic: c.topic } : {}), // for the topic picker
+    order,
     updatedAt,
-  }));
-  await putCards(cards);
-  await putDeck({ ...src, updatedAt, dirty: true });
+  };
+}
+
+// Library decks added before versions were tracked all came from files dated this.
+const FIRST_LIBRARY_VERSION = 1764763200000;
+
+// Which version of a library deck this device has (the deck file's updatedAt).
+export function libraryVersion(deckId) {
+  const d = data.decks.get(deckId);
+  if (!d || d.deleted) return null;
+  return d.sourceVersion || FIRST_LIBRARY_VERSION;
+}
+
+// What updating a library deck to `payload` would change. Cards are matched by
+// id, so reviews (and so progress) carry over to the new version.
+export function libraryDiff(payload) {
+  const deckId = payload.deck.id;
+  const inNew = new Set(payload.cards.map((c) => c.id));
+  const added = [];
+  const changed = [];
+  let kept = 0;
+  for (const c of payload.cards) {
+    const lc = data.cards.get(c.id);
+    if (!lc || lc.deleted || lc.deckId !== deckId) added.push(c);
+    else {
+      kept++;
+      if (lc.front !== c.front || lc.back !== c.back) changed.push(c);
+    }
+  }
+  const removed = [...data.cards.values()].filter((c) => c.deckId === deckId && !c.deleted && !inNew.has(c.id));
+  // A topic is new if none of its words were in the deck before.
+  const oldTopics = new Set(((data.decks.get(deckId) || {}).topics || []).map((t) => t.id));
+  const addedIds = new Set(added.map((c) => c.id));
+  for (const c of payload.cards) if (!addedIds.has(c.id)) oldTopics.add(c.topic);
+  const addedTopics = new Set(added.map((c) => c.topic));
+  const newTopics = (payload.deck.topics || []).filter((t) => !oldTopics.has(t.id) && addedTopics.has(t.id));
+  return { added, changed, removed, kept, newTopics };
+}
+
+// Brings an added library deck up to the version in `payload`: new cards are
+// added, changed ones rewritten, dropped ones deleted. The deck keeps its name
+// if it was renamed.
+export async function updateLibraryDeck(payload) {
+  const src = payload.deck;
+  const local = data.decks.get(src.id);
+  if (!local || local.deleted) return false;
+  const now = Math.max(Date.now(), local.updatedAt + 1);
+  const puts = [];
+  payload.cards.forEach((c, i) => {
+    const next = libraryCard(c, src.id, i, now);
+    const lc = data.cards.get(c.id);
+    const same = lc && !lc.deleted && lc.deckId === src.id &&
+      ['front', 'back', 'key', 'topic', 'order'].every((k) => lc[k] === next[k]);
+    if (!same) puts.push(next);
+  });
+  const inNew = new Set(payload.cards.map((c) => c.id));
+  for (const c of data.cards.values()) {
+    if (c.deckId === src.id && !c.deleted && !inNew.has(c.id)) puts.push({ ...c, deleted: true, updatedAt: now });
+  }
+  await putCards(puts);
+  const { name, ...rest } = src;
+  await putDeck({ ...local, ...rest, name: local.name, sourceVersion: src.updatedAt, updatedAt: now, dirty: true });
   return true;
 }
 

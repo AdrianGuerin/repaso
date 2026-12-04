@@ -1,13 +1,13 @@
 # Essentials: the language-neutral concept list. See scripts/essentials/README.md.
-# id	domain	tier	english
+# id	topic	tier	english   (topics and their order: topics.tsv; tier 4 = theme words, after the core)
 yes	basics	1	yes
 no	basics	1	no; not
-please	basics	1	please
-thanks	basics	1	thank you, thanks
-hello	basics	1	hello, hi
-goodbye	basics	1	goodbye, bye
-sorry	basics	1	sorry; excuse me
-okay	basics	2	okay, agreed
+please	greetings	1	please
+thanks	greetings	1	thank you, thanks
+hello	greetings	1	hello, hi
+goodbye	greetings	1	goodbye, bye
+sorry	greetings	1	sorry; excuse me
+okay	greetings	2	okay, agreed
 i	people	1	I
 you_inf	people	1	you (informal)
 you_formal	people	1	you (formal)
@@ -32,14 +32,14 @@ nobody	people	2	nobody, no one
 other	people	2	other, another
 you_pl_inf	people	3	you (plural, informal)
 each	people	3	each, every
-what	questions	1	what?
-who	questions	1	who?
-where	questions	1	where?
-when_q	questions	1	when?
-why	questions	1	why?
-how	questions	1	how?
-how_much	questions	1	how much? how many?
-which	questions	2	which? which one?
+what	basics	1	what?
+who	basics	1	who?
+where	basics	1	where?
+when_q	basics	1	when?
+why	basics	1	why?
+how	basics	1	how?
+how_much	basics	1	how much? how many?
+which	basics	2	which? which one?
 be_identity	verbs	1	to be (what something is: identity, origin, time)
 be_state	verbs	1	to be (where and how: location, states)
 have	verbs	1	to have
@@ -112,72 +112,72 @@ study	verbs	3	to study
 remember	verbs	3	to remember
 forget	verbs	3	to forget
 lose	verbs	3	to lose
-in	position	1	in, on, at
-on_top	position	1	on top of, on
-under	position	1	under, below
-in_front	position	1	in front of
-behind	position	1	behind
-next_to	position	1	next to, beside
-near	position	1	near, close (to)
-far	position	1	far (from)
-here	position	1	here
-there	position	1	there
-left	position	1	left
-right	position	1	right (direction)
-to	position	1	to (a place); at
-between	position	2	between, among
-inside	position	2	inside
-outside	position	2	outside
-up	position	2	up, upstairs, above
-down	position	2	down, downstairs, below
-straight	position	2	straight ahead
-turn	position	2	to turn
-from	position	2	from; since
-until	position	2	until; as far as
-opposite	position	3	opposite, across from
-around	position	3	around
-toward	position	3	toward
-cross	position	3	to cross
-follow	position	3	to follow; to keep going
-and	connectors	1	and
-or	connectors	1	or
-but	connectors	1	but
-because	connectors	1	because
-if	connectors	1	if
-with	connectors	1	with
-without	connectors	1	without
-for	connectors	1	for, in order to
-of	connectors	1	of, from
-also	connectors	1	also, too
-very	connectors	1	very
-much	connectors	1	a lot; much, many
-little	connectors	1	little, not much
-more	connectors	1	more
-always	connectors	1	always
-never	connectors	1	never
-now	connectors	1	now
-today	connectors	1	today
-tomorrow	connectors	1	tomorrow
-yesterday	connectors	1	yesterday
-well	connectors	1	well, fine
-when_conj	connectors	2	when (not a question)
-that_conj	connectors	2	that (I think that…)
-by	connectors	2	for; by; through; per
-like_as	connectors	2	like, as
-neither	connectors	2	not either, neither
-less	connectors	2	less, fewer
-only	connectors	2	only
-already	connectors	2	already
-still	connectors	2	still, yet
-sometimes	connectors	2	sometimes
-then	connectors	2	then, so
-after	connectors	2	after, afterwards, later
-before	connectors	2	before
-badly	connectors	2	badly; wrong
-again	connectors	2	again
-too_much	connectors	3	too, too much
-enough	connectors	3	enough; quite
-soon	connectors	3	soon
+in	around	1	in, on, at
+on_top	around	1	on top of, on
+under	around	1	under, below
+in_front	around	1	in front of
+behind	around	1	behind
+next_to	around	1	next to, beside
+near	around	1	near, close (to)
+far	around	1	far (from)
+here	around	1	here
+there	around	1	there
+left	around	1	left
+right	around	1	right (direction)
+to	around	1	to (a place); at
+between	around	2	between, among
+inside	around	2	inside
+outside	around	2	outside
+up	around	2	up, upstairs, above
+down	around	2	down, downstairs, below
+straight	around	2	straight ahead
+turn	around	2	to turn
+from	around	2	from; since
+until	around	2	until; as far as
+opposite	around	3	opposite, across from
+around	around	3	around
+toward	around	3	toward
+cross	around	3	to cross
+follow	around	3	to follow; to keep going
+and	linking	1	and
+or	linking	1	or
+but	linking	1	but
+because	linking	1	because
+if	linking	1	if
+with	linking	1	with
+without	linking	1	without
+for	linking	1	for, in order to
+of	linking	1	of, from
+also	linking	1	also, too
+very	linking	1	very
+much	linking	1	a lot; much, many
+little	linking	1	little, not much
+more	linking	1	more
+always	linking	1	always
+never	linking	1	never
+now	linking	1	now
+today	time	1	today
+tomorrow	time	1	tomorrow
+yesterday	time	1	yesterday
+well	linking	1	well, fine
+when_conj	linking	2	when (not a question)
+that_conj	linking	2	that (I think that…)
+by	linking	2	for; by; through; per
+like_as	linking	2	like, as
+neither	linking	2	not either, neither
+less	linking	2	less, fewer
+only	linking	2	only
+already	linking	2	already
+still	linking	2	still, yet
+sometimes	linking	2	sometimes
+then	linking	2	then, so
+after	linking	2	after, afterwards, later
+before	linking	2	before
+badly	linking	2	badly; wrong
+again	linking	2	again
+too_much	linking	3	too, too much
+enough	linking	3	enough; quite
+soon	linking	3	soon
 big	describing	1	big, large
 small	describing	1	small, little
 good	describing	1	good
@@ -205,7 +205,7 @@ open_adj	describing	2	open
 closed	describing	2	closed
 pretty	describing	2	pretty, nice
 same	describing	2	same
-first	describing	2	first
+first	numbers	2	first
 white	describing	2	white
 black	describing	2	black
 red	describing	2	red
@@ -227,101 +227,101 @@ yellow	describing	3	yellow
 grey	describing	3	grey
 brown	describing	3	brown
 colour	describing	3	colour
-house	house	1	house, home
-room	house	1	room
-kitchen	house	1	kitchen
-bathroom	house	1	bathroom
-wall	house	1	wall
-floor	house	1	floor; ground
-door	house	1	door
-window	house	1	window
-table	house	1	table
-chair	house	1	chair
-bed	house	1	bed
-key	house	1	key
-phone	house	1	telephone, phone
-book	house	1	book
-apartment	house	2	apartment, flat
-living_room	house	2	living room
-ceiling	house	2	ceiling; roof
-stairs	house	2	stairs
-light	house	2	light
-fridge	house	2	fridge
-shower	house	2	shower
-tv	house	2	television, TV
-computer	house	2	computer
-cup	house	2	cup, mug
-glass	house	2	glass (for drinking)
-plate	house	2	plate; dish
-clothes	house	2	clothes
-bag	house	2	bag
-dog	house	2	dog
-cat	house	2	cat
-bedroom	house	3	bedroom
-sofa	house	3	sofa, couch
-wardrobe	house	3	wardrobe, cupboard
-lamp	house	3	lamp
-toilet	house	3	toilet
-mirror	house	3	mirror
-garden	house	3	garden, yard
-fork	house	3	fork
-knife	house	3	knife
-spoon	house	3	spoon
-bottle	house	3	bottle
-towel	house	3	towel
-box	house	3	box
-paper	house	3	paper
-pen	house	3	pen
-rubbish	house	3	rubbish, trash
-street	town	1	street
-car	town	1	car
-bus	town	1	bus
-shop	town	1	shop, store
-city	town	1	city
-road	town	2	road
-square	town	2	square (in a town)
-corner	town	2	corner (of a street)
-traffic_light	town	2	traffic light
-train	town	2	train
-station	town	2	station
-building	town	2	building
-bank	town	2	bank
-school	town	2	school
-town	town	2	town, village
-way	town	2	way, path
-place	town	2	place
-country	town	2	country
-bike	town	3	bicycle, bike
-stop	town	3	stop (bus, tram)
-bridge	town	3	bridge
-park	town	3	park
-market	town	3	market
-pharmacy	town	3	pharmacy, chemist's
-church	town	3	church
-neighbourhood	town	3	neighbourhood
-pavement	town	3	pavement, sidewalk
-ticket	town	3	ticket
-map	town	3	map
-police	town	3	police
-person	family	1	person
-man	family	1	man
-woman	family	1	woman
-child	family	1	child; boy, girl
-friend	family	1	friend
-family	family	1	family
-mother	family	1	mother
-father	family	1	father
-name	family	1	name
-people	family	2	people
-son	family	2	son, daughter
-brother	family	2	brother, sister
-doctor	family	2	doctor
-husband	family	3	husband
-grandparent	family	3	grandfather, grandmother
-baby	family	3	baby
-teacher	family	3	teacher
-neighbour	family	3	neighbour
-partner	family	3	boyfriend, girlfriend
+house	home	1	house, home
+room	home	1	room
+kitchen	home	1	kitchen
+bathroom	home	1	bathroom
+wall	home	1	wall
+floor	home	1	floor; ground
+door	home	1	door
+window	home	1	window
+table	home	1	table
+chair	home	1	chair
+bed	home	1	bed
+key	home	1	key
+phone	home	1	telephone, phone
+book	home	1	book
+apartment	home	2	apartment, flat
+living_room	home	2	living room
+ceiling	home	2	ceiling; roof
+stairs	home	2	stairs
+light	home	2	light
+fridge	home	2	fridge
+shower	home	2	shower
+tv	home	2	television, TV
+computer	home	2	computer
+cup	home	2	cup, mug
+glass	home	2	glass (for drinking)
+plate	home	2	plate; dish
+clothes	home	2	clothes
+bag	home	2	bag
+dog	home	2	dog
+cat	home	2	cat
+bedroom	home	3	bedroom
+sofa	home	3	sofa, couch
+wardrobe	home	3	wardrobe, cupboard
+lamp	home	3	lamp
+toilet	home	3	toilet
+mirror	home	3	mirror
+garden	home	3	garden, yard
+fork	home	3	fork
+knife	home	3	knife
+spoon	home	3	spoon
+bottle	home	3	bottle
+towel	home	3	towel
+box	home	3	box
+paper	home	3	paper
+pen	home	3	pen
+rubbish	home	3	rubbish, trash
+street	around	1	street
+car	around	1	car
+bus	around	1	bus
+shop	around	1	shop, store
+city	around	1	city
+road	around	2	road
+square	around	2	square (in a town)
+corner	around	2	corner (of a street)
+traffic_light	around	2	traffic light
+train	around	2	train
+station	around	2	station
+building	around	2	building
+bank	around	2	bank
+school	around	2	school
+town	around	2	town, village
+way	around	2	way, path
+place	around	2	place
+country	around	2	country
+bike	around	3	bicycle, bike
+stop	around	3	stop (bus, tram)
+bridge	around	3	bridge
+park	around	3	park
+market	around	3	market
+pharmacy	around	3	pharmacy, chemist's
+church	around	3	church
+neighbourhood	around	3	neighbourhood
+pavement	around	3	pavement, sidewalk
+ticket	around	3	ticket
+map	around	3	map
+police	around	3	police
+person	people	1	person
+man	people	1	man
+woman	people	1	woman
+child	people	1	child; boy, girl
+friend	people	1	friend
+family	people	1	family
+mother	people	1	mother
+father	people	1	father
+name	people	1	name
+people	people	2	people
+son	people	2	son, daughter
+brother	people	2	brother, sister
+doctor	people	2	doctor
+husband	people	3	husband
+grandparent	people	3	grandfather, grandmother
+baby	people	3	baby
+teacher	people	3	teacher
+neighbour	people	3	neighbour
+partner	people	3	boyfriend, girlfriend
 head	body	2	head
 hand	body	2	hand
 foot	body	2	foot
@@ -356,24 +356,192 @@ cheese	food	3	cheese
 salt	food	3	salt
 sugar	food	3	sugar
 lunch	food	3	lunch
-thing	things	1	thing
-time	things	1	time
-hour	things	1	hour; time (of day)
-day	things	1	day
-week	things	1	week
-year	things	1	year
-night	things	1	night
-money	things	1	money
-work_n	things	1	work; job
-month	things	2	month
-morning	things	2	morning
-afternoon	things	2	afternoon, evening
-problem	things	2	problem
-question	things	2	question
-word	things	2	word
-life	things	2	life
-answer	things	3	answer
-language	things	3	language
-world	things	3	world
-sun	things	3	sun
-rain	things	3	rain
+thing	basics	1	thing
+time	time	1	time
+hour	time	1	hour; time (of day)
+day	time	1	day
+week	time	1	week
+year	time	1	year
+night	time	1	night
+money	basics	1	money
+work_n	basics	1	work; job
+month	time	2	month
+morning	time	2	morning
+afternoon	time	2	afternoon, evening
+problem	basics	2	problem
+question	basics	2	question
+word	basics	2	word
+life	basics	2	life
+answer	basics	3	answer
+language	basics	3	language
+world	basics	3	world
+sun	time	3	sun
+rain	time	3	rain
+good_morning	greetings	4	good morning
+good_afternoon	greetings	4	good afternoon, good evening
+good_night	greetings	4	good evening, good night
+how_are_you	greetings	4	how are you?
+whats_up	greetings	4	how's it going?
+fine_thanks	greetings	4	fine, thanks
+nice_to_meet	greetings	4	nice to meet you
+my_name_is	greetings	4	my name is…
+whats_your_name	greetings	4	what's your name?
+see_you	greetings	4	see you later
+see_you_tomorrow	greetings	4	see you tomorrow
+welcome	greetings	4	welcome
+youre_welcome	greetings	4	you're welcome
+excuse_me	greetings	4	excuse me (to get someone's attention)
+dont_understand	greetings	4	I don't understand
+repeat	greetings	4	could you repeat that?
+slowly	greetings	4	more slowly, please
+speak_english	greetings	4	do you speak English?
+dont_know	greetings	4	I don't know
+of_course	greetings	4	of course, sure
+help_excl	greetings	4	help!
+cheers	greetings	4	cheers!; bless you!
+congrats	greetings	4	congratulations!; happy birthday!
+zero	numbers	4	zero (0)
+one	numbers	4	one (1)
+two	numbers	4	two (2)
+three	numbers	4	three (3)
+four	numbers	4	four (4)
+five	numbers	4	five (5)
+six	numbers	4	six (6)
+seven	numbers	4	seven (7)
+eight	numbers	4	eight (8)
+nine	numbers	4	nine (9)
+ten	numbers	4	ten (10)
+eleven	numbers	4	eleven (11)
+twelve	numbers	4	twelve (12)
+thirteen	numbers	4	thirteen (13)
+fourteen	numbers	4	fourteen (14)
+fifteen	numbers	4	fifteen (15)
+sixteen	numbers	4	sixteen (16)
+seventeen	numbers	4	seventeen (17)
+eighteen	numbers	4	eighteen (18)
+nineteen	numbers	4	nineteen (19)
+twenty	numbers	4	twenty (20)
+twenty_one	numbers	4	twenty-one (21)
+thirty	numbers	4	thirty (30)
+forty	numbers	4	forty (40)
+fifty	numbers	4	fifty (50)
+sixty	numbers	4	sixty (60)
+seventy	numbers	4	seventy (70)
+eighty	numbers	4	eighty (80)
+ninety	numbers	4	ninety (90)
+hundred	numbers	4	a hundred (100)
+two_hundred	numbers	4	two hundred (200)
+five_hundred	numbers	4	five hundred (500)
+thousand	numbers	4	a thousand (1,000)
+million	numbers	4	a million
+second_ord	numbers	4	second
+third	numbers	4	third
+half	numbers	4	half
+number	numbers	4	number
+monday	time	4	Monday
+tuesday	time	4	Tuesday
+wednesday	time	4	Wednesday
+thursday	time	4	Thursday
+friday	time	4	Friday
+saturday	time	4	Saturday
+sunday	time	4	Sunday
+weekend	time	4	weekend
+january	time	4	January
+february	time	4	February
+march	time	4	March
+april	time	4	April
+may	time	4	May
+june	time	4	June
+july	time	4	July
+august	time	4	August
+september	time	4	September
+october	time	4	October
+november	time	4	November
+december	time	4	December
+spring	time	4	spring
+summer	time	4	summer
+autumn	time	4	autumn, fall
+winter	time	4	winter
+what_time	time	4	what time is it?
+oclock	time	4	it's two o'clock
+half_past	time	4	half past
+quarter_past	time	4	quarter past
+quarter_to	time	4	quarter to
+minute	time	4	minute
+early	time	4	early
+late	time	4	late
+its_hot	time	4	it's hot (weather)
+its_cold	time	4	it's cold (weather)
+its_sunny	time	4	it's sunny
+its_raining	time	4	it's raining
+snow	time	4	snow
+wind	time	4	wind
+airport	travel	4	airport
+flight	travel	4	flight
+passport	travel	4	passport
+suitcase	travel	4	suitcase
+luggage	travel	4	luggage
+hotel	travel	4	hotel
+booking	travel	4	booking, reservation
+book_v	travel	4	to book, to reserve
+trip	travel	4	trip, journey
+arrival	travel	4	arrival
+departure	travel	4	departure; exit
+entrance	travel	4	entrance; ticket (for a show)
+platform	travel	4	platform (train)
+underground	travel	4	underground, subway
+boat	travel	4	boat
+timetable	travel	4	timetable, schedule
+delay	travel	4	delay
+queue	travel	4	queue, line
+return_ticket	travel	4	return (ticket)
+one_way	travel	4	one way (ticket)
+where_is	travel	4	where is…?
+how_much_cost	travel	4	how much is it?
+id_like	travel	4	I would like…
+card	travel	4	card (bank card)
+cash	travel	4	cash
+rent	travel	4	to rent, to hire
+beach	travel	4	beach
+mountain	travel	4	mountain
+sea	travel	4	sea
+museum	travel	4	museum
+centre	travel	4	centre, town centre
+photo	travel	4	photo
+souvenir	travel	4	souvenir; memory
+menu	food	4	menu
+bill	food	4	the bill, the check
+waiter	food	4	waiter, waitress
+tip	food	4	tip (money)
+orange	food	4	orange
+juice	food	4	juice
+potato	food	4	potato
+salad	food	4	salad
+soup	food	4	soup
+dessert	food	4	dessert
+ice_cream	food	4	ice cream
+oil	food	4	oil
+butter	food	4	butter
+ham	food	4	ham
+pork	food	4	pork; pig
+beef	food	4	beef
+cake	food	4	cake
+sandwich	food	4	sandwich
+tasty	food	4	tasty, delicious; rich
+enjoy_meal	food	4	enjoy your meal
+takeaway	food	4	to take away, to go
+vegetarian	food	4	vegetarian
+it_hurts	body	4	it hurts
+pain	body	4	pain, ache
+fever	body	4	fever, temperature
+cold_illness	body	4	cold (illness)
+medicine	body	4	medicine
+pill	body	4	pill, tablet
+hospital	body	4	hospital
+appointment	body	4	appointment; date
+health	body	4	health
+blood	body	4	blood
+heart	body	4	heart
+nose	body	4	nose
+ear	body	4	ear
+finger	body	4	finger; toe

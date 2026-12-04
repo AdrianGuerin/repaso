@@ -6,7 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 LIBRARY="
-spanish-essentials|Spanish|Essentials|Essentials: 377 everyday words by topic
+spanish-essentials|Spanish|Essentials|Essentials: everyday words by topic
 spanish-top-500|Spanish|Beginner|Beginner: 500 most common words
 spanish-501-1500|Spanish|Intermediate|Intermediate: next 1,000 most common words
 french-top-500|French|Beginner|Beginner: 500 most common words
@@ -26,8 +26,10 @@ jget() { grep -m1 -o "\"$1\": \"[^\"]*\"" "$2" | sed 's/^"[^"]*": "//; s/"$//'; 
     n=$(grep -c "^ *{\"id\": " "$f")
     [ $first = 1 ] || printf ',\n'
     first=0
-    printf '    {"id": "%s", "file": "%s", "language": "%s", "level": "%s", "label": "%s", "name": "%s", "description": "%s", "cards": %d}' \
-      "$id" "$f" "$lang" "$level" "$label" "$(jget name "$f")" "$(jget description "$f")" "$n"
+    # version = the deck file's updatedAt; the app offers an update when it changes
+    v=$(grep -m1 -o '"updatedAt": [0-9]*' "$f" | grep -o '[0-9]*$')
+    printf '    {"id": "%s", "file": "%s", "language": "%s", "level": "%s", "label": "%s", "name": "%s", "description": "%s", "cards": %d, "version": %s}' \
+      "$id" "$f" "$lang" "$level" "$label" "$(jget name "$f")" "$(jget description "$f")" "$n" "$v"
   done <<< "$LIBRARY"
   printf '\n  ]\n}\n'
 } > decks/index.json

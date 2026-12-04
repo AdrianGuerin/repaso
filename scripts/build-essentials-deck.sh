@@ -7,7 +7,8 @@
 #   e.g. scripts/build-essentials-deck.sh es spanish-essentials "Spanish: Essentials" "..." \
 #          decks/spanish-top-500.json decks/spanish-501-1500.json > decks/spanish-essentials.json
 #
-# Card order: all tier 1 concepts, then tier 2, then tier 3. Within a tier the
+# Card order: all tier 1 concepts, then tier 2, then tier 3, then tier 4 (the theme
+# words: numbers, travel, restaurant...). Within a tier the
 # topics take turns (a pronoun, a verb, a position word, a house word, ...), so
 # any day's new cards are a mix rather than 20 kitchen words in a row.
 #
@@ -26,17 +27,19 @@ LC_ALL=C.UTF-8 gawk -F'\t' -v CODE="$CODE" -v ID="$ID" -v NAME="$NAME" -v DESC="
 function jesc(x) { gsub(/\\/, "\\\\", x); gsub(/"/, "\\\"", x); return x }
 # "el agua (f.)" -> agua, "¿por qué?" -> por_qué, "el niño, la niña" -> niño
 function keyword(f) {
-  gsub(/[¿?]/, "", f)
+  gsub(/[¿?¡!…]/, "", f)
   sub(/^(el|la|los|las) /, "", f)
   sub(/(,| \(| \/).*$/, "", f)
   gsub(/ /, "_", f)
   return tolower(f)
 }
 /^#/ || NF == 0 { next }
+FILENAME ~ /topics\.tsv$/ { topicOrder[$1] = ++ntopics; topicLabel[$1] = $2; topicIds[ntopics] = $1; next }
 FILENAME ~ /concepts\.tsv$/ {
-  if (!($2 in domOrder)) domOrder[$2] = ++ndom
+  if (!($2 in topicOrder)) { print "unknown topic " $2 " for " $1 > "/dev/stderr"; bad = 1 }
+  topic[$1] = $2; used[$2] = 1
   k = ++seen[$3, $2]
-  sk = sprintf("%d %04d %02d", $3, k, domOrder[$2])
+  sk = sprintf("%d %04d %02d", $3, k, topicOrder[$2])
   order[sk] = $1; english[$1] = $4; tier[$1] = $3; nconcepts++
   next
 }
@@ -56,22 +59,25 @@ END {
   printf "{\n  \"format\": \"repaso-deck\",\n  \"version\": 1,\n  \"deck\": {\n"
   printf "    \"id\": \"%s\",\n    \"name\": \"%s\",\n    \"description\": \"%s\",\n", jesc(ID), jesc(NAME), jesc(DESC)
   printf "    \"source\": \"Hand-picked everyday words (scripts/essentials/). Shared under CC BY-SA 4.0.\",\n"
-  printf "    \"updatedAt\": %s\n  },\n  \"cards\": [\n", UPDATED
+  printf "    \"updatedAt\": %s,\n    \"topics\": [", UPDATED
+  for (i = 1; i <= ntopics; i++) if (topicIds[i] in used) \
+    printf "%s{\"id\": \"%s\", \"label\": \"%s\"}", (nt++ ? ", " : ""), topicIds[i], jesc(topicLabel[topicIds[i]])
+  printf "]\n  },\n  \"cards\": [\n"
   PROCINFO["sorted_in"] = "@ind_str_asc"
   for (sk in order) {
     c = order[sk]
-    printf "%s    {\"id\": \"%s-ess-%s\", \"front\": \"%s\", \"back\": \"%s\", \"pos\": \"%s\"%s}", \
-      (made++ ? ",\n" : ""), CODE, c, jesc(front[c]), jesc(back[c]), pos[c], \
+    printf "%s    {\"id\": \"%s-ess-%s\", \"front\": \"%s\", \"back\": \"%s\", \"pos\": \"%s\", \"topic\": \"%s\"%s}", \
+      (made++ ? ",\n" : ""), CODE, c, jesc(front[c]), jesc(back[c]), pos[c], topic[c], \
       key[c] != "" ? ", \"key\": \"" jesc(key[c]) "\"" : ""
     t = tier[c]; perTier[t]++
     if (key[c] in inFreq) { hit[inFreq[key[c]]]++; hitTier[t]++ } else if (NFREQ) notIn = notIn " " front[c]
   }
   printf "\n  ]\n}\n"
-  printf "%d cards (tier 1: %d, tier 2: %d, tier 3: %d)\n", made, perTier[1], perTier[2], perTier[3] > "/dev/stderr"
+  printf "%d cards (tier 1: %d, tier 2: %d, tier 3: %d, themes: %d)\n", made, perTier[1], perTier[2], perTier[3], perTier[4] > "/dev/stderr"
   if (NFREQ) {
     for (f in hit) printf "  also in %s: %d\n", f, hit[f] > "/dev/stderr"
     printf "  also in a frequency deck, by tier: %d / %d / %d\n", hitTier[1], hitTier[2], hitTier[3] > "/dev/stderr"
     printf "  only in Essentials:%s\n", notIn > "/dev/stderr"
   }
 }
-' scripts/essentials/concepts.tsv "$LANGFILE" "$@"
+' scripts/essentials/topics.tsv scripts/essentials/concepts.tsv "$LANGFILE" "$@"

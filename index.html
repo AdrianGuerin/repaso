@@ -45,6 +45,7 @@
         <p id="doneText" class="muted"></p>
         <button id="moreNewBtn" class="primary hidden">Learn 10 more new cards</button>
         <button id="emptyImportBtn" class="primary hidden">Import cards</button>
+        <button id="doneTopicsBtn" class="link small hidden">Change topics</button>
       </div>
 
       <div class="controls">
@@ -108,6 +109,30 @@
         <button type="button" class="link" data-close>Cancel</button>
         <button type="submit" id="importGo" class="primary">Import</button>
       </div>
+    </form>
+  </dialog>
+
+  <!-- Topic picker (bottom sheet), opened from the card's label -->
+  <dialog id="topicDialog" class="sheet" aria-labelledby="topicTitle">
+    <form method="dialog" id="topicForm">
+      <div class="grab" aria-hidden="true"></div>
+      <div class="sheet-head">
+        <h2 id="topicTitle">Study these topics</h2>
+        <button type="button" id="topicAllBtn" class="chip">All</button>
+      </div>
+      <div id="topicChips" class="chips"></div>
+      <button type="submit" id="topicGo" class="primary">Study</button>
+    </form>
+  </dialog>
+
+  <!-- Library deck update (bottom sheet) -->
+  <dialog id="updateDialog" class="sheet" aria-labelledby="updateTitle">
+    <form method="dialog" id="updateForm">
+      <div class="grab" aria-hidden="true"></div>
+      <h2 id="updateTitle">Update deck</h2>
+      <ul id="updateList" class="update-list"></ul>
+      <button type="submit" id="updateGo" class="primary">Update deck</button>
+      <button type="button" class="link" data-close>Not now</button>
     </form>
   </dialog>
 

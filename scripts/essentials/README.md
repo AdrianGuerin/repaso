@@ -21,36 +21,37 @@ way for every language, so French and Italian get the same coverage.
    covers the same ground and gaps are easy to spot (the build fails if a
    concept has no word).
 
-2. **Topics**, roughly the "specific notions" of CEFR A1–A2 syllabuses (the
-   Instituto Cervantes *Plan curricular* and the Council of Europe's *Waystage*
-   list), trimmed to what you need to get around:
+2. **Topics** (`topics.tsv`), roughly the "specific notions" of CEFR A1–A2
+   syllabuses (the Instituto Cervantes *Plan curricular* and the Council of
+   Europe's *Waystage* list). There are 13, and while studying you can pick
+   any mix of them from the card's label:
 
    | Topic | What's in it |
    |---|---|
-   | basics | yes, no, please, thank you, hello, sorry |
-   | people | subject pronouns, my/your/his, this/that, something/nothing |
-   | questions | what, who, where, when, why, how, how much, which |
+   | basics | yes, no, pronouns, my/your, this/that, question words |
+   | greetings | hello, goodbye, please, thank you, sorry, okay, set phrases |
+   | people | person, man, woman, child, friend, family |
    | verbs | about 70 verbs for everyday actions (be ×2, have, go, want, eat…) |
-   | position | in, on, under, next to, near, left, right, straight ahead, turn |
-   | connectors | and, but, because, with, for, very, more, always, now, today |
-   | describing | big/small, good/bad, hot/cold, cheap/expensive, tired, colours |
-   | house | rooms, wall, floor, door, table, bed, key, fridge, cup |
-   | town | street, car, bus, shop, corner, traffic light, station, bank |
-   | family | person, man, woman, child, friend, mother, father, name |
-   | body | head, hand, foot, eye… |
-   | food | water, bread, coffee, meat, egg, breakfast, dinner |
-   | things | time, day, week, year, night, money, work, problem |
-
-   Numbers, days and months, greetings and travel phrases are left out on
-   purpose: they belong in their own themed decks.
+   | describing | big/small, good/bad, hot/cold, cheap/expensive, colours |
+   | linking | and, but, because, with, very, more, always, now |
+   | home | rooms, wall, floor, door, table, bed, key, fridge, cup |
+   | around | in, on, under, left, right, street, car, shop, traffic light |
+   | food | water, bread, coffee, meat, egg, meals, at the restaurant |
+   | body | head, hand, foot, eye, ill, doctor, medicine |
+   | numbers | 0–20, tens, hundred, thousand, first, half |
+   | time | days, months, seasons, today/tomorrow, hour, weather |
+   | travel | airport, ticket, hotel, passport, luggage, map |
 
 3. **Tiers.** Each concept gets a tier:
    - **1**: can't get by without it (pronouns, *to be*, *where?*, *left/right*,
      *table*, *water*).
    - **2**: needed in everyday situations within the first weeks.
    - **3**: useful, but can wait.
+   - **4**: theme words (numbers, days, months, travel, more food and body).
+     They come last in the default order, and are there for when you pick a
+     topic.
 
-4. **Card order.** Tier 1, then tier 2, then tier 3. Within a tier the topics
+4. **Card order.** Tier 1, then tier 2, then tier 3, then tier 4. Within a tier the topics
    take turns: a pronoun, a verb, a position word, a house word, and so on. So
    each day's new cards are a mix rather than twenty kitchen words in a row.
 
@@ -69,6 +70,7 @@ way for every language, so French and Italian get the same coverage.
 
 ## Files
 
+- `topics.tsv`: `id  label`, in the order the topic sheet shows them.
 - `concepts.tsv`: `id  topic  tier  english`
 - `<lang>.tsv`: `id  front  pos  back  key`. A blank back uses the English
   from `concepts.tsv`; a blank key is derived from the front. `pos` uses the

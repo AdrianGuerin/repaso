@@ -14,7 +14,8 @@ const SEED_DECKS = ['decks/spanish-top-500.json'];
 // ---- settings ----------------------------------------------------------------
 
 const settings = Object.assign(
-  { gradeMode: 2, newPerDay: 20, deckId: null, shareProgress: false },
+  // topics: { [deckId]: [topic ids] } chosen in the topic sheet; none = all topics
+  { gradeMode: 2, newPerDay: 20, deckId: null, shareProgress: false, topics: {} },
   JSON.parse(localStorage.getItem('settings') || '{}'),
 );
 function saveSettings() {
@@ -79,9 +80,81 @@ function dayStart(now = Date.now()) {
 
 let extraNew = { day: 0, n: 0 };
 
+// No deckId = what you're studying now: the chosen deck, narrowed to the
+// topics picked for it. With a deckId (deck list stats) = the whole deck.
 function studyCards(deckId) {
   if (settings.deckId && !store.liveDecks().some((d) => d.id === settings.deckId)) settings.deckId = null;
-  return store.deckCards(deckId === undefined ? settings.deckId : deckId);
+  if (deckId !== undefined) return store.deckCards(deckId);
+  const cards = store.deckCards(settings.deckId);
+  const picked = activeTopics();
+  return picked ? cards.filter((c) => picked.has(c.topic)) : cards;
+}
+
+// ---- topics (decks such as Essentials group their cards by topic) -------------
+
+function deckTopics(deckId) {
+  const d = deckId && store.data.decks.get(deckId);
+  return d && d.topics && d.topics.length ? d.topics : null;
+}
+
+// The topics picked for the deck being studied, or null for all of them.
+function activeTopics() {
+  const all = deckTopics(settings.deckId);
+  if (!all) return null;
+  const picked = (settings.topics[settings.deckId] || []).filter((id) => all.some((t) => t.id === id));
+  return picked.length ? new Set(picked) : null;
+}
+
+function topicSummary() {
+  const picked = activeTopics();
+  if (!picked) return 'All topics';
+  const names = deckTopics(settings.deckId).filter((t) => picked.has(t.id)).map((t) => t.label);
+  return names.length <= 2 ? names.join(' + ') : `${names[0]} + ${names.length - 1} more`;
+}
+
+let topicDraft = new Set();
+
+function openTopics() {
+  const all = deckTopics(settings.deckId);
+  if (!all) return;
+  topicDraft = new Set(activeTopics() || []);
+  const box = $('#topicChips');
+  box.innerHTML = '';
+  for (const t of all) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'chip';
+    b.dataset.id = t.id;
+    b.textContent = t.label;
+    b.onclick = () => {
+      if (topicDraft.has(t.id)) topicDraft.delete(t.id);
+      else topicDraft.add(t.id);
+      renderTopicDraft();
+    };
+    box.append(b);
+  }
+  renderTopicDraft();
+  $('#topicDialog').showModal();
+}
+
+function renderTopicDraft() {
+  for (const b of $('#topicChips').children) {
+    const on = topicDraft.has(b.dataset.id);
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on);
+  }
+  $('#topicAllBtn').classList.toggle('on', !topicDraft.size);
+  const cards = store.deckCards(settings.deckId);
+  const n = topicDraft.size ? cards.filter((c) => topicDraft.has(c.topic)).length : cards.length;
+  $('#topicGo').textContent = `Study ${topicDraft.size ? '' : 'all '}${n.toLocaleString()} words`;
+}
+
+function applyTopics() {
+  settings.topics = { ...settings.topics, [settings.deckId]: [...topicDraft] };
+  saveSettings();
+  current = null;
+  lastId = null;
+  showNext();
 }
 
 function summarize(now = Date.now(), deckId) {
@@ -204,7 +277,25 @@ function renderCard(card, { animate = true } = {}) {
     <div class="stamp up">Struggled</div>
     <div class="stamp right">Got it</div>`;
   // textContent, never innerHTML, for card text: imported cards are untrusted.
-  cardEl.querySelectorAll('.eyebrow').forEach((e) => (e.textContent = deckName));
+  // Studying a deck with topics: the label names the topics and opens the picker.
+  const topical = card.deckId === settings.deckId && deckTopics(settings.deckId);
+  cardEl.querySelectorAll('.eyebrow').forEach((e) => (e.textContent = topical ? topicSummary() : deckName));
+  if (topical) {
+    const label = cardEl.querySelector('.front .eyebrow');
+    label.textContent = '';
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'topic-btn';
+    b.textContent = `${topicSummary()} ▾`;
+    b.setAttribute('aria-label', `Topics: ${topicSummary()}. Change topics`);
+    // Keep the press from reaching the card, which would flip or drag it.
+    for (const ev of ['pointerdown', 'pointerup']) b.addEventListener(ev, (e) => e.stopPropagation());
+    b.onclick = (e) => {
+      e.stopPropagation();
+      openTopics();
+    };
+    label.append(b);
+  }
   const frontTerm = cardEl.querySelector('.front .term');
   frontTerm.textContent = card.front;
   sizeClass(frontTerm, card.front);
@@ -326,6 +417,8 @@ function renderDone() {
 
   $('#moreNewBtn').classList.add('hidden');
   $('#emptyImportBtn').classList.add('hidden');
+  $('#doneTopicsBtn').classList.toggle('hidden', !deckTopics(settings.deckId));
+  $('#doneTopicsBtn').textContent = `Topics: ${topicSummary()} ▾`;
   if (!s.total) {
     $('#doneEyebrow').textContent = store.liveDecks().length ? 'Empty deck' : 'No decks yet';
     $('#doneTitle').textContent = 'Add some cards';
@@ -336,7 +429,7 @@ function renderDone() {
     $('#doneTitle').textContent = 'Nice work.';
     const parts = [];
     if (s.nextDue < Infinity) parts.push(`Next card due ${fmtWhen(s.nextDue)}.`);
-    if (s.unseenTotal) parts.push(`${s.unseenTotal} new card${s.unseenTotal === 1 ? '' : 's'} left in ${settings.deckId ? 'this deck' : 'your decks'}.`);
+    if (s.unseenTotal) parts.push(`${s.unseenTotal} new card${s.unseenTotal === 1 ? '' : 's'} left in ${activeTopics() ? 'these topics' : settings.deckId ? 'this deck' : 'your decks'}.`);
     $('#doneText').textContent = parts.join(' ');
     if (s.unseenTotal) $('#moreNewBtn').classList.remove('hidden');
   }
@@ -481,7 +574,8 @@ async function renderLibrary() {
       h.textContent = lang;
       list.append(h);
     }
-    const added = store.liveDecks().some((d) => d.id === entry.id);
+    const have = store.libraryVersion(entry.id);
+    const added = have !== null;
     const li = document.createElement('li');
     li.innerHTML = `
       <div class="info">
@@ -493,6 +587,11 @@ async function renderLibrary() {
     li.querySelector('.small').textContent = `${entry.cards.toLocaleString()} cards`;
     li.title = entry.description;
     const btn = li.querySelector('button');
+    if (added && entry.version > have) {
+      showUpdateAvailable(entry, li, btn);
+      list.append(li);
+      continue;
+    }
     btn.textContent = added ? 'Added ✓' : 'Add';
     btn.disabled = added;
     btn.onclick = async () => {
@@ -512,6 +611,99 @@ async function renderLibrary() {
       }
     };
     list.append(li);
+  }
+}
+
+// ---- library deck updates ------------------------------------------------------
+
+const plural = (n, word) => `${n.toLocaleString()} ${word}${n === 1 ? '' : 's'}`;
+
+// The library has a newer version of a deck you added: say what's new on the
+// row and turn its button into Update, which shows a summary first.
+async function showUpdateAvailable(entry, li, btn) {
+  const note = li.querySelector('.small');
+  note.textContent = 'New version available';
+  note.classList.add('update-note');
+  btn.textContent = 'Update';
+  btn.classList.add('update');
+  let payload = null;
+  try {
+    payload = await (await fetch(entry.file)).json();
+    const d = store.libraryDiff(payload);
+    const parts = [];
+    if (d.added.length) parts.push(`+${plural(d.added.length, 'word')}`);
+    if (d.changed.length) parts.push(plural(d.changed.length, 'fix').replace('fixs', 'fixes'));
+    if (d.removed.length) parts.push(`${d.removed.length} removed`);
+    note.textContent = parts.length ? `New version: ${parts.join(', ')}` : 'New version available';
+  } catch (e) {
+    console.warn('Could not load deck update', entry.file, e);
+  }
+  btn.onclick = async () => {
+    try {
+      payload = payload || (await (await fetch(entry.file)).json());
+      openUpdate(payload);
+    } catch (e) {
+      alert('Couldn\'t download the update. Check your connection and try again.');
+    }
+  };
+}
+
+let pendingUpdate = null;
+
+function openUpdate(payload) {
+  pendingUpdate = payload;
+  const local = store.data.decks.get(payload.deck.id);
+  const d = store.libraryDiff(payload);
+  $('#updateTitle').textContent = `Update ${local ? local.name : payload.deck.name}`;
+  const list = $('#updateList');
+  list.innerHTML = '';
+  const item = (build) => {
+    const li = document.createElement('li');
+    build(li);
+    list.append(li);
+  };
+  if (d.added.length) {
+    item((li) => {
+      const b = document.createElement('strong');
+      b.textContent = plural(d.added.length, 'new word');
+      li.append(b);
+      if (d.newTopics.length) {
+        li.append(` in ${plural(d.newTopics.length, 'new topic')}:`);
+        const chips = document.createElement('div');
+        chips.className = 'chips';
+        for (const t of d.newTopics) {
+          const c = document.createElement('span');
+          c.className = 'chip on';
+          c.textContent = t.label;
+          chips.append(c);
+        }
+        li.append(chips);
+      }
+    });
+  }
+  if (d.changed.length) item((li) => (li.textContent = plural(d.changed.length, 'corrected meaning')));
+  if (d.removed.length) item((li) => (li.textContent = `${plural(d.removed.length, 'word')} removed`));
+  item((li) => (li.textContent = d.removed.length
+    ? `Your progress on the ${plural(d.kept, 'word')} that stay is kept`
+    : `Your progress on all ${plural(d.kept, 'current word')} is kept`));
+  $('#updateDialog').showModal();
+}
+
+async function applyUpdate() {
+  const payload = pendingUpdate;
+  pendingUpdate = null;
+  if (!payload) return;
+  await store.updateLibraryDeck(payload);
+  recomputeAll();
+  sync.schedule(2000);
+  renderDeckSelect();
+  renderDeckList();
+  if (current) {
+    const c = store.data.cards.get(current.id);
+    if (!c || c.deleted) {
+      current = null;
+      showNext();
+    }
   }
 }
 
@@ -827,6 +1019,17 @@ function wire() {
   darkQuery.addEventListener('change', renderTheme);
   $('#importOpenBtn').onclick = openImport;
   $('#emptyImportBtn').onclick = openImport;
+  $('#doneTopicsBtn').onclick = openTopics;
+  $('#topicAllBtn').onclick = () => {
+    topicDraft.clear();
+    renderTopicDraft();
+  };
+  $('#topicForm').onsubmit = applyTopics;
+  $('#updateForm').onsubmit = applyUpdate;
+  // Bottom sheets close when you tap the dimmed page around them.
+  for (const sheet of document.querySelectorAll('dialog.sheet')) {
+    sheet.addEventListener('click', (e) => e.target === sheet && sheet.close());
+  }
   $('#moreNewBtn').onclick = () => {
     const start = dayStart();
     extraNew = { day: start, n: (extraNew.day === start ? extraNew.n : 0) + 10 };
