@@ -3,12 +3,12 @@ import * as S from './scheduler.js';
 import { attachSwipe, flyOut } from './swipe.js';
 import { parseRows, rowsToCards, looksLikeHeader, columnCount, columnLabels } from './importer.js';
 import * as sync from './sync.js';
-import { startTour, autoStartTour, tourOpen } from './tour-steps.js';
+import { startTour, autoStartTour, tourOpen, topicsHint } from './tour-steps.js';
 
 // The release this code belongs to. With each release bump it together with
 // version.json and the cache name in sw.js (the app compares itself with
 // version.json to offer "New version ready"), and add an entry to What's new.
-const APP_VERSION = 15; // shown as "1.15"
+const APP_VERSION = 16; // shown as "1.16"
 const $ = (sel) => document.querySelector(sel);
 
 const LEARN_AHEAD_MS = 20 * 60 * 1000; // show learning cards up to 20 min early if nothing else is due
@@ -306,6 +306,7 @@ function renderCard(card, { animate = true } = {}) {
       openTopics();
     };
     label.append(b);
+    topicsHint();
   }
   const frontTerm = cardEl.querySelector('.front .term');
   frontTerm.textContent = card.front;

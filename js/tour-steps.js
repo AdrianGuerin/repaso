@@ -3,10 +3,15 @@
 // steps, with wording that adapts to touch vs keyboard and to the grading mode.
 
 const KEY = 'repaso_tour_v1';
+const HINT_KEY = 'repaso_topics_hint_v1';
+
+// The topic label on the card in front (the stack can briefly hold two cards).
+const topicButton = () => [...document.querySelectorAll('#stack .topic-btn')].pop() || null;
 
 const isTouch = () => window.matchMedia('(pointer: coarse)').matches;
 
 function buildSteps({ gradeMode }) {
+  const topics = !!topicButton();
   const touch = isTouch();
   const three = gradeMode === 3;
   return [
@@ -22,6 +27,12 @@ function buildSteps({ gradeMode }) {
       text: touch
         ? 'Tap the card to flip it and see the answer. Then swipe right if you got it, or left to see it again soon.'
         : 'Click the card or press Space to flip it. Then drag it right if you got it, or left to see it again soon.',
+    },
+    // Only when the deck on screen has topics (Essentials).
+    topics && {
+      target: topicButton,
+      title: "Topics",
+      text: "This deck is split into topics. Tap the label to study just the ones you want, or all of them.",
     },
     {
       target: '#grades',
@@ -77,16 +88,50 @@ function buildSteps({ gradeMode }) {
       title: "You're all set",
       text: touch ? 'Tap the card to begin.' : 'Flip the first card to begin.',
     },
-  ];
+  ].filter(Boolean);
+}
+
+// A tutorial that shows the Topics step makes the one-off topics hint unneeded.
+function coverTopics(steps) {
+  if (steps.some((s) => s.target === topicButton)) {
+    try { localStorage.setItem(HINT_KEY, '1'); } catch (e) { /* ignore */ }
+  }
+  return steps;
 }
 
 export function startTour(opts) {
-  window.Tour.start(buildSteps(opts));
+  window.Tour.start(coverTopics(buildSteps(opts)));
 }
 
 // Once per browser.
 export function autoStartTour(opts) {
-  window.Tour.autoStart(KEY, buildSteps(opts), 600);
+  let seen = true;
+  try { seen = !!localStorage.getItem(KEY); } catch (e) { /* ignore */ }
+  const steps = buildSteps(opts);
+  window.Tour.autoStart(KEY, seen ? steps : coverTopics(steps), 600);
 }
 
 export const tourOpen = () => !!document.querySelector('.tour-root');
+
+// First time a deck with topics is on screen: one callout on the topic label.
+// Waits for the tutorial on a first visit (its own Topics step covers it then).
+export function topicsHint() {
+  try {
+    // Already seen, or the first-visit tutorial hasn't run yet (it covers topics).
+    if (localStorage.getItem(HINT_KEY) || !localStorage.getItem(KEY)) return;
+  } catch (e) {
+    return;
+  }
+  setTimeout(async () => {
+    // Let the card finish sliding in, so the spotlight lands on the label.
+    const moving = document.getAnimations().filter((a) => a.effect?.getTiming().iterations !== Infinity);
+    await Promise.all(moving.map((a) => a.finished.catch(() => {})));
+    if (tourOpen() || !topicButton() || document.querySelector('dialog[open]')) return;
+    localStorage.setItem(HINT_KEY, '1');
+    window.Tour.start([{
+      target: topicButton,
+      title: 'Pick your topics',
+      text: 'This deck is split into topics. Tap here to study just the ones you want.',
+    }]);
+  }, 700);
+}
