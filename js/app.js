@@ -5,9 +5,10 @@ import { parseRows, rowsToCards, looksLikeHeader, columnCount, columnLabels } fr
 import * as sync from './sync.js';
 import { startTour, autoStartTour, tourOpen } from './tour-steps.js';
 
-// Shown in Settings so you can tell which release is running. Bump with the
-// cache name in sw.js and add an entry to What's new in index.html.
-const APP_VERSION = '11 · 4 Dec 2026';
+// The release this code belongs to. With each release bump it together with
+// version.json and the cache name in sw.js (the app compares itself with
+// version.json to offer "New version ready"), and add an entry to What's new.
+const APP_VERSION = 12;
 const $ = (sel) => document.querySelector(sel);
 
 const LEARN_AHEAD_MS = 20 * 60 * 1000; // show learning cards up to 20 min early if nothing else is due
@@ -1127,8 +1128,27 @@ function wire() {
   });
 }
 
+// ---------- New release check ----------
+// version.json on the server names the latest release. When it is newer than
+// this code, a banner offers a reload. Checked at start, whenever the app comes
+// back to the front, and every 5 minutes while it is open.
+let releaseChecked = 0;
+async function checkForRelease() {
+  if (Date.now() - releaseChecked < 60 * 1000) return;
+  releaseChecked = Date.now();
+  try {
+    const res = await fetch('version.json', { cache: 'no-store' });
+    const { version } = await res.json();
+    if (version > APP_VERSION) $('#releaseBanner').classList.remove('hidden');
+  } catch { /* offline: try again later */ }
+}
+
 async function main() {
   wire();
+  $('#releaseReload').onclick = () => location.reload();
+  checkForRelease();
+  document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && checkForRelease());
+  setInterval(checkForRelease, 5 * 60 * 1000);
   renderTheme();
   await S.initScheduler();
   await store.loadAll();

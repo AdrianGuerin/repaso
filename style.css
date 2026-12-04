@@ -601,3 +601,13 @@ footer p { margin: 0; }
   .topbar h1 { font-size: 1.1rem; }
   .term { font-size: 1.75rem; }
 }
+
+/* "New version ready" banner, shown when version.json is newer than the running code. */
+.release-banner {
+  position: fixed; left: 50%; bottom: calc(1rem + env(safe-area-inset-bottom)); transform: translateX(-50%);
+  z-index: 50; display: flex; align-items: center; gap: 0.9rem;
+  padding: 0.55rem 0.6rem 0.55rem 1.1rem; border-radius: 999px;
+  background: var(--card); color: var(--ink); border: 1px solid var(--accent); box-shadow: var(--shadow);
+  white-space: nowrap;
+}
+.release-banner .primary { padding: 0.4rem 1rem; }
