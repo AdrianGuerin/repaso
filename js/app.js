@@ -8,7 +8,7 @@ import { startTour, autoStartTour, tourOpen } from './tour-steps.js';
 // The release this code belongs to. With each release bump it together with
 // version.json and the cache name in sw.js (the app compares itself with
 // version.json to offer "New version ready"), and add an entry to What's new.
-const APP_VERSION = 12;
+const APP_VERSION = 13; // shown as "1.13"
 const $ = (sel) => document.querySelector(sel);
 
 const LEARN_AHEAD_MS = 20 * 60 * 1000; // show learning cards up to 20 min early if nothing else is due
@@ -1074,7 +1074,7 @@ function wire() {
     const outside = e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
     if (e.target === e.currentTarget && outside) e.currentTarget.close();
   });
-  $('#appVersion').textContent = `Version ${APP_VERSION}`;
+  $('#appVersion').textContent = `Version 1.${APP_VERSION}`;
   for (const r of document.querySelectorAll('input[name=gradeMode]')) r.onchange = applySettings;
   $('#shareProgress').onchange = applySettings;
   $('#syncSaveBtn').onclick = connectSync;

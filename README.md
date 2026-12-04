@@ -10,7 +10,7 @@ Spaced repetition is handled by [FSRS](https://github.com/open-spaced-repetition
 
 A short tutorial runs on the first visit and can be replayed from **Settings → Help**. The engine (`js/tour.js`, `tour.css`) is shared with Conjuga; the steps are in `js/tour-steps.js`.
 
-**Settings → Help → What's new** lists recent changes. It is plain HTML in `index.html` (`#newsDialog`). **Each release:** bump `APP_VERSION` in `js/app.js`, `version.json` and the cache name in `sw.js` to the same number, and add a dated What's new entry. Open copies of the app check `version.json` (at start, on returning to the app, and every 5 minutes) and show a *New version ready · Reload* banner.
+**Settings → Help → What's new** lists recent changes. It is plain HTML in `index.html` (`#newsDialog`). **Each release:** bump `APP_VERSION` in `js/app.js`, `version.json` and the cache name in `sw.js` to the same number (shown as 1.<number>), and add a dated What's new entry. Open copies of the app check `version.json` (at start, on returning to the app, and every 5 minutes) and show a *New version ready · Reload* banner.
 
 ## Running it
 
