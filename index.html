@@ -13,6 +13,7 @@
   })();
 </script>
 <link rel="manifest" href="manifest.webmanifest">
+<script src="js/install.js"></script>
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="style.css">
@@ -152,7 +153,7 @@
     </form>
   </dialog>
 
-  <!-- What's new (Settings → Help). Newest first; add a dated entry with each release. -->
+  <!-- What's new (Settings → About). Newest first; add a dated entry with each release. -->
   <dialog id="newsDialog" class="sheet" aria-labelledby="newsTitle">
     <form method="dialog">
       <div class="grab" aria-hidden="true"></div>
@@ -160,21 +161,22 @@
       <div class="news">
         <h3>4 December 2026</h3>
         <ul>
+          <li><strong>Install app</strong> in Settings → About puts Repaso on your home screen, and a one-time tip offers it too, instead of the browser's own popup.</li>
           <li>The ☕ tip link is back, now that every data source allows it.</li>
-          <li><strong>Data &amp; credits</strong>: where the words and meanings come from, with their licences. Open it from Settings → Help or the link at the bottom of the page.</li>
+          <li><strong>Data &amp; credits</strong>: where the words and meanings come from, with their licences. Open it from Settings → About or the link at the bottom of the page.</li>
           <li>Decks with topics (Essentials) show a one-time tip the first time you open them, and the tutorial now covers topics.</li>
           <li>In the Library, tap <strong>Added ✓</strong> to remove a deck. Your progress comes back if you add it again.</li>
           <li>Removing or deleting a deck now asks in the app's own style.</li>
           <li>French and Italian Essentials: fixed a few cards that were hidden when progress is shared between decks.</li>
           <li><strong>Settings</strong> has an ✕ in the corner, and tapping outside it closes it too.</li>
-          <li>When a new version is out, a <strong>New version ready</strong> banner offers a reload. The version number is under Settings → Help.</li>
+          <li>When a new version is out, a <strong>New version ready</strong> banner offers a reload. The version number is under Settings → About.</li>
         </ul>
         <h3>3 December 2026</h3>
         <ul>
           <li><strong>Essentials decks</strong> for Spanish, French and Italian: 545 everyday words in 13 topics. Tap the label on a card to study just the topics you pick.</li>
           <li><strong>Deck updates.</strong> When a library deck gets new words or fixes, the Library shows an Update button. Your progress is kept.</li>
           <li><strong>Share progress between decks</strong> (Settings), for words that are in more than one deck.</li>
-          <li><strong>Tutorial</strong>, replayable from Settings → Help.</li>
+          <li><strong>Tutorial</strong>, replayable from Settings → About.</li>
           <li><strong>Deck library</strong>: Spanish, French and Italian, beginner and intermediate.</li>
         </ul>
       </div>
@@ -182,7 +184,7 @@
     </form>
   </dialog>
 
-  <!-- Data & credits (Settings → Help, and the footer link). When a source changes,
+  <!-- Data & credits (Settings → About, and the footer link). When a source changes,
        update this, the deck's "source" field and the README's Credits together. -->
   <dialog id="creditsDialog" class="sheet" aria-labelledby="creditsTitle">
     <form method="dialog">
@@ -268,8 +270,9 @@
       </fieldset>
 
       <fieldset>
-        <legend>Help</legend>
+        <legend>About Repaso</legend>
         <div class="row">
+          <button type="button" id="installBtn" class="pill" hidden>📲 Install app</button>
           <button type="button" id="tourBtn" class="pill">Show tutorial</button>
           <button type="button" id="newsBtn" class="pill">What's new</button>
           <button type="button" id="creditsBtn" class="pill">Data &amp; credits</button>

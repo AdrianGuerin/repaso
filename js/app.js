@@ -8,7 +8,7 @@ import { startTour, autoStartTour, tourOpen, topicsHint } from './tour-steps.js'
 // The release this code belongs to. With each release bump it together with
 // version.json and the cache name in sw.js (the app compares itself with
 // version.json to offer "New version ready"), and add an entry to What's new.
-const APP_VERSION = 18; // shown as "1.18"
+const APP_VERSION = 19; // shown as "1.19"
 const $ = (sel) => document.querySelector(sel);
 
 const LEARN_AHEAD_MS = 20 * 60 * 1000; // show learning cards up to 20 min early if nothing else is due
@@ -1129,11 +1129,20 @@ function wire() {
     showView('study');
     startTour({ gradeMode: settings.gradeMode });
   };
+  // Install as an app (js/install.js): only shown when this browser can install it.
+  const showInstall = () => { $('#installBtn').hidden = !(window.Install && window.Install.available()); };
+  showInstall();
+  if (window.Install) window.Install.onChange(showInstall);
+  $('#installBtn').onclick = () => {
+    $('#settingsDialog').close();
+    window.Install.seen('repaso_install_tip_v1');
+    window.Install.prompt();
+  };
   $('#newsBtn').onclick = () => {
     $('#settingsDialog').close();
     $('#newsDialog').showModal();
   };
-  // Data & credits: from Settings → Help, and from the footer link.
+  // Data & credits: from Settings → About, and from the footer link.
   $('#creditsBtn').onclick = () => {
     $('#settingsDialog').close();
     $('#creditsDialog').showModal();
@@ -1208,6 +1217,8 @@ async function main() {
   showView('study');
   if (sync.getConfig()) sync.syncNow();
   autoStartTour({ gradeMode: settings.gradeMode });
+  // The one-time "Install Repaso" tip (js/install.js), from the second day used.
+  if (window.Install) { window.Install.appName('Repaso'); window.Install.tip({ key: 'repaso_install_tip_v1', appName: 'Repaso' }); }
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
     navigator.serviceWorker.register('sw.js').catch((e) => console.warn('Service worker not registered', e));
   }

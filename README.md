@@ -8,9 +8,9 @@ Tap a card to flip it, then swipe:
 
 Spaced repetition is handled by [FSRS](https://github.com/open-spaced-repetition/ts-fsrs). Buttons and keyboard work too: Space flips, arrow keys grade, `U` or Ctrl+Z undoes.
 
-A short tutorial runs on the first visit and can be replayed from **Settings → Help**. The engine (`js/tour.js`, `tour.css`) is shared with Conjuga; the steps are in `js/tour-steps.js`.
+A short tutorial runs on the first visit and can be replayed from **Settings → About**. The engine (`js/tour.js`, `tour.css`) is shared with Conjuga; the steps are in `js/tour-steps.js`.
 
-**Settings → Help → What's new** lists recent changes. It is plain HTML in `index.html` (`#newsDialog`). **Each release:** bump `APP_VERSION` in `js/app.js`, `version.json` and the cache name in `sw.js` to the same number (shown as 1.<number>), and add a dated What's new entry. Open copies of the app check `version.json` (at start, on returning to the app, and every 5 minutes) and show a *New version ready · Reload* banner.
+**Settings → About → What's new** lists recent changes. It is plain HTML in `index.html` (`#newsDialog`). **Each release:** bump `APP_VERSION` in `js/app.js`, `version.json` and the cache name in `sw.js` to the same number (shown as 1.<number>), and add a dated What's new entry. Open copies of the app check `version.json` (at start, on returning to the app, and every 5 minutes) and show a *New version ready · Reload* banner.
 
 ## Running it
 
@@ -81,4 +81,4 @@ Repaso is free. If it helps you, you can [buy me a coffee ☕](https://buy.strip
 - **Spanish starter deck** (`decks/spanish-top-500.json`): built with `scripts/build-spanish-deck.sh` from [doozan/spanish_data](https://github.com/doozan/spanish_data). The word frequencies come from [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 3.0, as labelled in doozan/spanish_data; FrequencyWords itself is now CC BY-SA 4.0) and the definitions from [English Wiktionary](https://en.wiktionary.org) (CC BY-SA), trimmed and with a few hand fixes (`scripts/spanish-overrides.tsv`). The deck is shared under CC BY-SA 4.0.
 - **French and Italian decks**: word frequencies from [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 4.0) and definitions from [English Wiktionary](https://en.wiktionary.org) via [kaikki.org](https://kaikki.org) (CC BY-SA), trimmed and with hand fixes (`scripts/overrides/`). Shared under CC BY-SA 4.0.
 
-The same list is in the app under **Settings → Help → Data & credits** (`#creditsDialog` in `index.html`). When a source changes, update that sheet, the deck's `source` field (set by its build script) and this section together.
+The same list is in the app under **Settings → About → Data & credits** (`#creditsDialog` in `index.html`). When a source changes, update that sheet, the deck's `source` field (set by its build script) and this section together.
