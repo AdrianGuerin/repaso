@@ -73,6 +73,11 @@ function buildSteps({ gradeMode }) {
       text: 'Switch between light and dark mode. It follows your device until you change it.',
     },
     {
+      target: '#coffeeBtn',
+      title: 'Enjoying it?',
+      text: 'If Repaso is useful to you, you can buy me a coffee. Totally optional!',
+    },
+    {
       target: '#settingsBtn',
       title: 'Settings',
       text:

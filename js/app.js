@@ -8,7 +8,7 @@ import { startTour, autoStartTour, tourOpen, topicsHint } from './tour-steps.js'
 // The release this code belongs to. With each release bump it together with
 // version.json and the cache name in sw.js (the app compares itself with
 // version.json to offer "New version ready"), and add an entry to What's new.
-const APP_VERSION = 17; // shown as "1.17"
+const APP_VERSION = 18; // shown as "1.18"
 const $ = (sel) => document.querySelector(sel);
 
 const LEARN_AHEAD_MS = 20 * 60 * 1000; // show learning cards up to 20 min early if nothing else is due

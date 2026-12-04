@@ -25,6 +25,7 @@
       <select id="deckSelect" class="pill" aria-label="Deck"></select>
       <button type="button" id="decksBtn" class="pill">Decks</button>
       <button type="button" id="themeBtn" class="pill" aria-label="Switch light/dark mode"></button>
+      <a id="coffeeBtn" class="pill" href="https://buy.stripe.com/28E00j9VYgBF2rCgTpgA800" target="_blank" rel="noopener" title="Buy me a coffee" aria-label="Buy me a coffee (opens Stripe)">☕</a>
       <button type="button" id="settingsBtn" class="pill" aria-label="Settings">⚙</button>
     </div>
   </header>
@@ -81,7 +82,7 @@
   </div>
 
   <footer>
-    <p class="muted small"><span id="footerText">Progress saved in this browser</span> · <a href="#" id="creditsLink">Data &amp; credits</a></p>
+    <p class="muted small"><span id="footerText">Progress saved in this browser</span> · <a href="#" id="creditsLink">Data &amp; credits</a> · <a href="https://buy.stripe.com/28E00j9VYgBF2rCgTpgA800" target="_blank" rel="noopener">☕ Buy me a coffee</a></p>
   </footer>
 
   <!-- Import dialog -->
@@ -159,6 +160,7 @@
       <div class="news">
         <h3>4 December 2026</h3>
         <ul>
+          <li>The ☕ tip link is back, now that every data source allows it.</li>
           <li><strong>Data &amp; credits</strong>: where the words and meanings come from, with their licences. Open it from Settings → Help or the link at the bottom of the page.</li>
           <li>Decks with topics (Essentials) show a one-time tip the first time you open them, and the tutorial now covers topics.</li>
           <li>In the Library, tap <strong>Added ✓</strong> to remove a deck. Your progress comes back if you add it again.</li>
@@ -254,6 +256,14 @@
           <button type="button" id="syncSaveBtn" class="pill">Connect</button>
           <button type="button" id="syncNowBtn" class="pill">Sync now</button>
           <button type="button" id="syncOffBtn" class="pill">Disconnect</button>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Support Repaso</legend>
+        <p class="muted small">Repaso is free. If it helps you study, you can leave a tip of any amount. Payment is handled by Stripe.</p>
+        <div class="row">
+          <a class="pill" href="https://buy.stripe.com/28E00j9VYgBF2rCgTpgA800" target="_blank" rel="noopener">☕ Buy me a coffee</a>
         </div>
       </fieldset>
 

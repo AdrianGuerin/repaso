@@ -71,6 +71,10 @@ The repo gets `decks/<id>.json` (one per deck) and `reviews/<device>.json` (one 
 | `decks/` | Library decks and `index.json` |
 | `scripts/` | Local server, icon and deck build scripts |
 
+## Support
+
+Repaso is free. If it helps you, you can [buy me a coffee ☕](https://buy.stripe.com/28E00j9VYgBF2rCgTpgA800).
+
 ## Credits
 
 - **Scheduler**: [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs), MIT (`vendor/ts-fsrs.LICENSE.txt`).
