@@ -8,7 +8,7 @@ import { startTour, autoStartTour, tourOpen } from './tour-steps.js';
 // The release this code belongs to. With each release bump it together with
 // version.json and the cache name in sw.js (the app compares itself with
 // version.json to offer "New version ready"), and add an entry to What's new.
-const APP_VERSION = 13; // shown as "1.13"
+const APP_VERSION = 14; // shown as "1.14"
 const $ = (sel) => document.querySelector(sel);
 
 const LEARN_AHEAD_MS = 20 * 60 * 1000; // show learning cards up to 20 min early if nothing else is due
@@ -542,15 +542,19 @@ function renderDeckList() {
     };
     li.querySelector('[data-act=delete]').onclick = async () => {
       if (!confirm(`Delete "${d.name}" and its ${s.total} cards? This also removes it from your other devices when they sync.`)) return;
-      await store.deleteDeck(d.id);
-      sync.schedule(2000);
-      if (current && current.deckId === d.id) current = null;
-      renderDeckSelect();
-      renderDeckList();
+      await removeDeck(d.id);
     };
     list.append(li);
   }
   renderLibrary();
+}
+
+async function removeDeck(deckId) {
+  await store.deleteDeck(deckId);
+  sync.schedule(2000);
+  if (current && current.deckId === deckId) current = null;
+  renderDeckSelect();
+  renderDeckList();
 }
 
 function closeDeckMenus() {
@@ -604,7 +608,18 @@ async function renderLibrary() {
       continue;
     }
     btn.textContent = added ? 'Added ✓' : 'Add';
-    btn.disabled = added;
+    if (added) {
+      // Tapping Added removes the deck, after asking. Card ids are fixed, so
+      // adding it back later brings the progress back.
+      btn.title = 'Remove from your decks';
+      btn.onclick = async () => {
+        const name = store.liveDecks().find((d) => d.id === entry.id)?.name || entry.name;
+        if (!confirm(`Remove "${name}" from your decks?\n\nYour progress is kept if you add it back later.`)) return;
+        await removeDeck(entry.id);
+      };
+      list.append(li);
+      continue;
+    }
     btn.onclick = async () => {
       btn.disabled = true;
       btn.textContent = 'Adding…';

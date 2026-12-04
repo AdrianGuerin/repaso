@@ -49,7 +49,11 @@ FILENAME ~ /concepts\.tsv$/ {
 FILENAME ~ /\.tsv$/ {
   if (!($1 in english)) { print "unknown concept id in " FILENAME ": " $1 > "/dev/stderr"; bad = 1; next }
   front[$1] = $2; pos[$1] = $3; back[$1] = $4 != "" ? $4 : english[$1]
-  key[$1] = $5 != "" ? $5 : ($3 == "phrase" ? "" : CODE "-" keyword($2) "-" $3)
+  # A key of "-" means "no key": a homograph that must not link to the frequency decks.
+  key[$1] = $5 == "-" ? "" : $5 != "" ? $5 : ($3 == "phrase" ? "" : CODE "-" keyword($2) "-" $3)
+  # Two cards with one key would merge into one when progress is shared.
+  if (key[$1] != "" && (key[$1] in keyOwner)) { print "duplicate key " key[$1] ": " keyOwner[key[$1]] " and " $1 > "/dev/stderr"; bad = 1 }
+  if (key[$1] != "") keyOwner[key[$1]] = $1
   next
 }
 # frequency decks: collect their card ids

@@ -10,7 +10,7 @@ sorry	scusa	intj	sorry (formal: scusi; also: mi dispiace = I'm sorry)	-
 okay	va bene	phrase	okay, agreed (also: d'accordo)
 i	io	pron
 you_inf	tu	pron	you (informal, one person: friends, family, children)
-you_formal	Lei	pron	you (formal, one person; always capital L; same as lei = she)
+you_formal	Lei	pron	you (formal, one person; always capital L; same as lei = she)	-
 he	lui	pron
 she	lei	pron
 we	noi	pron
@@ -18,8 +18,8 @@ they	loro	pron
 my	mio	det	my (m.; f. mia; usually with the article: il mio libro, la mia casa)
 your_inf	tuo	det	your (informal; m.; f. tua: il tuo libro, la tua casa)
 his_her	suo	det	his, her, its; your (formal); (m.; f. sua; their = loro, invariable)
-this	questo	det	this (m.; f. questa)	it-questo-pron
-that	quello	det	that (m.; f. quella)	it-quello-pron
+this	questo	det	this (m.; f. questa)	-
+that	quello	det	that (m.; f. quella)	-
 all	tutto	det	all, every; everything	it-tutto-pron
 you_pl	voi	pron	you (plural)
 our	nostro	det	our (m.; f. nostra)

@@ -66,7 +66,7 @@ way for every language, so French and Italian get the same coverage.
    those decks (`es-mesa-n`). The app's "Share progress" setting uses it to
    review a word once even when two of your decks contain it. A key is linked
    only when the meaning really is the same: *bueno* "good" is not linked to
-   *bueno* "well…". The 5th column of `<lang>.tsv` overrides a key.
+   *bueno* "well…". The 5th column of `<lang>.tsv` overrides a key; `-` means no key (a homograph). Keys must be unique within a deck, or two cards would merge when progress is shared; the build stops on a duplicate.
 
 ## Files
 
