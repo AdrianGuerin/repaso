@@ -20,11 +20,60 @@
 //
 // The browser's final "Install app?" confirmation can't be replaced; this only
 // decides when it is offered. Firefox on Android has no install event, so there
-// people use the browser menu. Style reads the host app's CSS variables
+// people use the browser menu. Opened as an installed app, it also holds the
+// launch logo a moment longer (see Launch logo below). Style reads the host app's CSS variables
 // (--card, --ink, --muted, --accent, --accent-ink, --border, --shadow).
 (function () {
   var deferred = null;
   var listeners = [];
+
+  // --- Launch logo ---------------------------------------------------------
+  // Opened as an installed app, Android shows its own splash (the manifest's
+  // icon on background_color) only until the page first paints, which can be
+  // a blink. This carries it on: the same icon on the same background, held
+  // until SPLASH_MS after launch (and the page has loaded), then faded out.
+  // Once per launch (sessionStorage), so moving between pages doesn't repeat
+  // it; a redirect during launch (Conjuga's last-language jump) keeps the
+  // same clock. Icon: the page's apple-touch-icon; colour: its first
+  // theme-color meta, which both apps set to the manifest's background.
+  var SPLASH_MS = 900;
+  (function splash() {
+    var standaloneNow = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+    if (!standaloneNow) return;
+    var start;
+    try {
+      if (sessionStorage.getItem('splash_done')) return;
+      start = +sessionStorage.getItem('splash_start') || Date.now();
+      sessionStorage.setItem('splash_start', String(start));
+    } catch (e) { start = Date.now(); }
+    if (Date.now() - start > SPLASH_MS + 3000) return; // stale: not a launch
+
+    var iconLink = document.querySelector('link[rel="apple-touch-icon"]');
+    var meta = document.querySelector('meta[name="theme-color"]');
+    var icon = iconLink ? iconLink.getAttribute('href') : '';
+    var bg = meta ? meta.getAttribute('content') : '#ffffff';
+    var root = document.documentElement;
+    var s = document.createElement('style');
+    s.textContent =
+      'html.app-splash::before{content:"";position:fixed;inset:0;z-index:2147483647;' +
+      'background:' + bg + ' url("' + icon + '") center/128px 128px no-repeat;' +
+      'transition:opacity .3s ease;pointer-events:none}' +
+      'html.app-splash.app-splash-out::before{opacity:0}' +
+      '@media (prefers-reduced-motion:reduce){html.app-splash::before{transition:none}}';
+    (document.head || root).appendChild(s);
+    root.classList.add('app-splash');
+
+    function finish() {
+      var wait = Math.max(0, SPLASH_MS - (Date.now() - start));
+      setTimeout(function () {
+        try { sessionStorage.setItem('splash_done', '1'); } catch (e) { /* ignore */ }
+        root.classList.add('app-splash-out');
+        setTimeout(function () { root.classList.remove('app-splash', 'app-splash-out'); }, 350);
+      }, wait);
+    }
+    if (document.readyState === 'complete') finish();
+    else window.addEventListener('load', finish);
+  })();
 
   function changed() {
     listeners.forEach(function (fn) { try { fn(); } catch (e) { /* ignore */ } });
