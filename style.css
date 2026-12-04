@@ -566,6 +566,7 @@ dialog.sheet h2 { margin: 0; font-size: 1.1rem; }
 .sheet-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
 dialog.sheet button.primary { width: 100%; }
 dialog.sheet button.link { align-self: center; }
+#confirmText { margin: 0; line-height: 1.45; }
 
 .update-list { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.5rem; line-height: 1.45; }
 .update-list .chips { margin-top: 0.4rem; }

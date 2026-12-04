@@ -8,7 +8,7 @@ import { startTour, autoStartTour, tourOpen } from './tour-steps.js';
 // The release this code belongs to. With each release bump it together with
 // version.json and the cache name in sw.js (the app compares itself with
 // version.json to offer "New version ready"), and add an entry to What's new.
-const APP_VERSION = 14; // shown as "1.14"
+const APP_VERSION = 15; // shown as "1.15"
 const $ = (sel) => document.querySelector(sel);
 
 const LEARN_AHEAD_MS = 20 * 60 * 1000; // show learning cards up to 20 min early if nothing else is due
@@ -541,12 +541,30 @@ function renderDeckList() {
       }
     };
     li.querySelector('[data-act=delete]').onclick = async () => {
-      if (!confirm(`Delete "${d.name}" and its ${s.total} cards? This also removes it from your other devices when they sync.`)) return;
+      if (!await askConfirm({
+        title: `Delete ${d.name}?`,
+        text: `Its ${plural(s.total, 'card')} go too, here and on your other devices once they sync.`,
+        ok: 'Delete deck',
+      })) return;
       await removeDeck(d.id);
     };
     list.append(li);
   }
   renderLibrary();
+}
+
+// In-app yes/no as a bottom sheet. Resolves true only for the OK button;
+// Cancel, Escape and tapping outside all resolve false.
+function askConfirm({ title, text, ok }) {
+  const dlg = $('#confirmDialog');
+  $('#confirmTitle').textContent = title;
+  $('#confirmText').textContent = text;
+  $('#confirmOk').textContent = ok;
+  dlg.returnValue = '';
+  dlg.showModal();
+  return new Promise((resolve) => {
+    dlg.addEventListener('close', () => resolve(dlg.returnValue === 'ok'), { once: true });
+  });
 }
 
 async function removeDeck(deckId) {
@@ -614,7 +632,13 @@ async function renderLibrary() {
       btn.title = 'Remove from your decks';
       btn.onclick = async () => {
         const name = store.liveDecks().find((d) => d.id === entry.id)?.name || entry.name;
-        if (!confirm(`Remove "${name}" from your decks?\n\nYour progress is kept if you add it back later.`)) return;
+        if (!await askConfirm({
+          title: `Remove ${name}?`,
+          text: 'It leaves your deck list. Your progress is saved, so adding it back picks up where you left off.',
+          ok: 'Remove deck',
+        })) return;
+        btn.disabled = true;
+        btn.textContent = 'Removing…';
         await removeDeck(entry.id);
       };
       list.append(li);

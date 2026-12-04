@@ -141,6 +141,17 @@
     </form>
   </dialog>
 
+  <!-- In-app confirmation (bottom sheet), used instead of the browser's confirm() -->
+  <dialog id="confirmDialog" class="sheet" aria-labelledby="confirmTitle">
+    <form method="dialog">
+      <div class="grab" aria-hidden="true"></div>
+      <h2 id="confirmTitle"></h2>
+      <p id="confirmText" class="muted"></p>
+      <button type="submit" value="ok" id="confirmOk" class="primary"></button>
+      <button type="submit" value="cancel" class="link">Cancel</button>
+    </form>
+  </dialog>
+
   <!-- What's new (Settings → Help). Newest first; add a dated entry with each release. -->
   <dialog id="newsDialog" class="sheet" aria-labelledby="newsTitle">
     <form method="dialog">
@@ -150,6 +161,7 @@
         <h3>4 December 2026</h3>
         <ul>
           <li>In the Library, tap <strong>Added ✓</strong> to remove a deck. Your progress comes back if you add it again.</li>
+          <li>Removing or deleting a deck now asks in the app's own style.</li>
           <li>French and Italian Essentials: fixed a few cards that were hidden when progress is shared between decks.</li>
           <li><strong>Settings</strong> has an ✕ in the corner, and tapping outside it closes it too.</li>
           <li>When a new version is out, a <strong>New version ready</strong> banner offers a reload. The version number is under Settings → Help.</li>
