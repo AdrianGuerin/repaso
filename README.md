@@ -10,6 +10,8 @@ Spaced repetition is handled by [FSRS](https://github.com/open-spaced-repetition
 
 A short tutorial runs on the first visit and can be replayed from **Settings → Help**. The engine (`js/tour.js`, `tour.css`) is shared with Conjuga; the steps are in `js/tour-steps.js`.
 
+**Settings → Help → What's new** lists recent changes. It is plain HTML in `index.html` (`#newsDialog`): add a dated entry, newest first, with each release.
+
 ## Running it
 
 It's plain HTML/CSS/JS with no build step, but it has to be served over HTTP (ES modules don't load from `file://`):
@@ -22,7 +24,7 @@ Then open http://localhost:8080/. On GitHub Pages it works as-is, and on Android
 
 ## Deck library
 
-**Decks → Library** lists ready-made decks (`decks/index.json`): Spanish, French and Italian, each as *Beginner* (the 500 most common words) and *Intermediate* (ranks 501–1,500), plus a hand-picked *Essentials* deck for Spanish (545 everyday words in 13 topics; see [`scripts/essentials/README.md`](scripts/essentials/README.md) for how it is chosen). Nouns include their article. Removing a library deck and adding it back restores your progress on it.
+**Decks → Library** lists ready-made decks (`decks/index.json`): Spanish, French and Italian, each as *Beginner* (the 500 most common words) and *Intermediate* (ranks 501–1,500), plus a hand-picked *Essentials* deck for each (545 everyday words in 13 topics; see [`scripts/essentials/README.md`](scripts/essentials/README.md) for how it is chosen). Nouns include their article. Removing a library deck and adding it back restores your progress on it.
 
 **Topics.** In a deck that has topics (Essentials), tap the label at the top of the card to pick which topics to study, one or several; *All* resets it. The choice is remembered per deck.
 

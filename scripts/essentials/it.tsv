@@ -1,0 +1,547 @@
+# Italian words for scripts/essentials/concepts.tsv. See scripts/essentials/README.md.
+# id	front	pos	back (blank = the concept's English)	key (blank = derived from front)
+yes	sì	adv
+no	no	adv
+please	per favore	phrase
+thanks	grazie	intj
+hello	ciao	intj	hello, hi (formal: buongiorno)
+goodbye	arrivederci	intj		it-arrivederci-noun
+sorry	scusa	intj	sorry (formal: scusi; also: mi dispiace = I'm sorry)	-
+okay	va bene	phrase	okay, agreed (also: d'accordo)
+i	io	pron
+you_inf	tu	pron	you (informal, one person: friends, family, children)
+you_formal	Lei	pron	you (formal, one person; always capital L; same as lei = she)
+he	lui	pron
+she	lei	pron
+we	noi	pron
+they	loro	pron
+my	mio	det	my (m.; f. mia; usually with the article: il mio libro, la mia casa)
+your_inf	tuo	det	your (informal; m.; f. tua: il tuo libro, la tua casa)
+his_her	suo	det	his, her, its; your (formal); (m.; f. sua; their = loro, invariable)
+this	questo	det	this (m.; f. questa)	it-questo-pron
+that	quello	det	that (m.; f. quella)	it-quello-pron
+all	tutto	det	all, every; everything	it-tutto-pron
+you_pl	voi	pron	you (plural)
+our	nostro	det	our (m.; f. nostra)
+this_thing	questo	pron	this (thing), this one
+that_thing	quello	pron	that (thing), that one
+something	qualcosa	pron
+nothing	niente	pron	nothing (also: nulla; used with non: non voglio niente)
+someone	qualcuno	pron
+nobody	nessuno	pron	nobody, no one (used with non: non c'è nessuno)
+other	altro	det	other, another	it-altro-pron
+you_pl_inf	voi	pron	you (plural; Italian has no separate informal plural)	-
+each	ogni	det	each, every (never changes)
+what	che cosa?	pron	what? (also: cosa?, che?)
+who	chi?	pron
+where	dove?	adv		it-dove-conj
+when_q	quando?	adv
+why	perché?	adv	why? (perché also means because)
+how	come?	adv
+how_much	quanto?	det	how much? (quanti? = how many?)
+which	quale?	pron	which? which one?
+be_identity	essere	verb	to be (identity, origin, time)
+be_state	stare	verb	to be (how you are: sto bene); to stay. For where something is, use essere
+have	avere	verb
+there_is	c'è	phrase	there is (c'è), there are (ci sono)
+go	andare	verb
+come	venire	verb
+do	fare	verb
+want	volere	verb	to want; to love (a person: voler bene)
+can	potere	verb
+need	avere bisogno di	phrase	to need
+like	piacere	verb	to please; mi piace = I like (it)
+know_fact	sapere	verb	to know (a fact, how to)
+say	dire	verb
+speak	parlare	verb
+see	vedere	verb
+give	dare	verb
+take	prendere	verb	to take; to have (food, drink)
+leave	uscire	verb	to leave, to go out
+eat	mangiare	verb
+drink	bere	verb
+sleep	dormire	verb
+live	vivere	verb	to live (be alive); to live (reside) is abitare
+work_v	lavorare	verb
+buy	comprare	verb
+understand	capire	verb
+think	pensare	verb
+call	chiamare	verb	to call; chiamarsi = to be called (mi chiamo… = my name is…)
+have_to	dovere	verb	to have to, must
+know_person	conoscere	verb	to know (a person, a place), to meet
+look	guardare	verb	to look (at), to watch
+hear	sentire	verb	to hear (also: to feel, to smell)
+listen	ascoltare	verb
+carry	portare	verb	to carry, to take; to wear
+put	mettere	verb
+bring	portare qui	phrase	to bring (portare = to bring, carry, take)
+enter	entrare	verb
+arrive	arrivare	verb
+return	tornare	verb	to come back, to go back
+pay	pagare	verb
+open_v	aprire	verb
+close_v	chiudere	verb
+read	leggere	verb
+write	scrivere	verb
+learn	imparare	verb
+believe	credere	verb
+wait	aspettare	verb	to wait (for); to hope
+look_for	cercare	verb
+find	trovare	verb
+help	aiutare	verb
+start	cominciare	verb	to start, to begin (also: iniziare)
+finish	finire	verb
+walk	camminare	verb
+play	giocare	verb	to play (a game, a sport); music: suonare
+feel	sentirsi	verb	to feel (sto bene = I feel fine; mi sento male = I feel ill)
+ask_q	domandare	verb	to ask (a question)
+ask_for	chiedere	verb	to ask for, to ask; to order food: ordinare
+stay	restare	verb	to stay (also: rimanere)
+sell	vendere	verb
+use	usare	verb
+run	correre	verb
+sit	sedersi	verb
+get_up	alzarsi	verb
+wash	lavare	verb
+cook	cucinare	verb
+clean_v	pulire	verb
+answer_v	rispondere	verb
+change_v	cambiare	verb
+travel	viaggiare	verb
+study	studiare	verb
+remember	ricordare	verb
+forget	dimenticare	verb
+lose	perdere	verb
+in	in	prep	in, on, at (in + a country or region; a + a city)
+on_top	sopra	prep	on top of, on, above (also: su)
+under	sotto	prep
+in_front	davanti a	prep
+behind	dietro (a)	prep
+next_to	accanto a	prep
+near	vicino (a)	adv		it-vicino-adv
+far	lontano (da)	adv
+here	qui	adv
+there	lì	adv
+left	la sinistra	n	the left (a sinistra = on/to the left)
+right	la destra	n	the right (a destra = on/to the right)
+to	a	prep	to (a place); at (a + city: a Roma)
+between	tra	prep	between, among (also: fra)
+inside	dentro	adv		it-dentro-prep
+outside	fuori	adv
+up	su	adv		it-su-prep
+down	giù	adv
+straight	dritto	adv	straight ahead (sempre dritto = keep going straight)
+turn	girare	verb
+from	da	prep	from; since
+until	fino a	prep
+opposite	di fronte (a)	adv
+around	intorno (a)	adv
+toward	verso	prep
+cross	attraversare	verb
+follow	seguire	verb	to follow; to keep going
+and	e	conj
+or	o	conj
+but	ma	conj
+because	perché	conj	because (perché? = why?)
+if	se	conj
+with	con	prep
+without	senza	prep
+for	per	prep
+of	di	prep
+also	anche	adv
+very	molto	adv
+much	tanto	adv	a lot; much, many (also: molto)
+little	poco	adv	little, not much (un po' = a little)
+more	più	adv
+always	sempre	adv
+never	mai	adv	never (non… mai: non vado mai = I never go)
+now	adesso	adv	now (also: ora)
+today	oggi	adv
+tomorrow	domani	adv
+yesterday	ieri	adv
+well	bene	adv
+when_conj	quando	conj
+that_conj	che	conj
+by	attraverso	prep	through, across; by means of (also: tramite)
+like_as	come	conj
+neither	neanche	adv	not either, neither (also: nemmeno)	it-neanche-conj
+less	meno	adv
+only	solo	adv	only (also: soltanto)
+already	già	adv
+still	ancora	adv	still, yet; also again, more
+sometimes	a volte	adv	sometimes (also: qualche volta)
+then	allora	adv	then, so	it-allora-conj
+after	dopo	adv		it-dopo-prep
+before	prima	adv
+badly	male	adv	badly; wrong
+again	di nuovo	adv
+too_much	troppo	adv
+enough	abbastanza	adv	enough; quite
+soon	tra poco	adv	soon, in a little while
+big	grande	adj
+small	piccolo	adj
+good	buono	adj
+bad	cattivo	adj	bad (also: brutto = ugly; bad weather)
+new	nuovo	adj
+old	vecchio	adj
+hot	caldo	adj	hot (food, water, weather: fa caldo)
+cold	freddo	adj
+young	giovane	adj
+long	lungo	adj	long (not "large")
+short_len	corto	adj
+tall	alto	adj	tall, high; loud
+short_ht	basso	adj	short, low; quiet	it-basso-adv
+easy	facile	adj
+hard	difficile	adj
+cheap	economico	adj	cheap (also: a buon mercato)
+expensive	caro	adj
+fast	veloce	adj
+happy	contento	adj	happy, pleased (also: felice)
+sad	triste	adj
+tired	stanco	adj
+sick	malato	adj
+hungry	avere fame	phrase	to be hungry
+open_adj	aperto	adj
+closed	chiuso	adj
+pretty	bello	adj	pretty, nice; beautiful
+same	stesso	adj		it-stesso-pron
+first	primo	adj
+white	bianco	adj
+black	nero	adj
+red	rosso	adj
+blue	blu	adj	blue (never changes; light blue: azzurro)
+green	verde	adj
+slow	lento	adj
+thirsty	avere sete	phrase	to be thirsty
+full	pieno	adj
+empty	vuoto	adj
+clean	pulito	adj		-
+dirty	sporco	adj
+ugly	brutto	adj
+different	diverso	adj
+free	gratis	adj	free (no charge; also: gratuito)	it-gratis-adv
+busy	occupato	adj
+ready	pronto	adj	ready (also: pronto? = hello? on the phone)
+last	ultimo	adj
+yellow	giallo	adj
+grey	grigio	adj
+brown	marrone	adj	brown (never changes)
+colour	il colore	n
+house	la casa	n
+room	la stanza	n	room (also: la camera = bedroom, hotel room)
+kitchen	la cucina	n	kitchen; cooking
+bathroom	il bagno	n	bathroom; bath
+wall	il muro	n	wall (la parete = inside wall)
+floor	il pavimento	n	floor; ground (also: il suolo; storey of a building: il piano)
+door	la porta	n
+window	la finestra	n
+table	il tavolo	n	table (also: la tavola = the dinner table)
+chair	la sedia	n
+bed	il letto	n
+key	la chiave	n
+phone	il telefono	n	phone (mobile: il cellulare)
+book	il libro	n
+apartment	l'appartamento	n	apartment, flat
+living_room	il soggiorno	n	living room (also: il salotto)
+ceiling	il soffitto	n	ceiling (roof: il tetto)
+stairs	le scale	n	stairs (always plural: la scala = ladder; staircase)
+light	la luce	n	light; electricity
+fridge	il frigorifero	n	fridge (also: il frigo)
+shower	la doccia	n
+tv	la televisione	n	television, TV (also: la tv)
+computer	il computer	n
+cup	la tazza	n
+glass	il bicchiere	n
+plate	il piatto	n	plate; dish	-
+clothes	i vestiti	n		-
+bag	la borsa	n
+dog	il cane	n		-
+cat	il gatto	n
+bedroom	la camera da letto	n
+sofa	il divano	n
+wardrobe	l'armadio	n	wardrobe, closet, cupboard
+lamp	la lampada	n
+toilet	il water	n	toilet (the fixture; the room is il bagno; also: il gabinetto)
+mirror	lo specchio	n
+garden	il giardino	n
+fork	la forchetta	n
+knife	il coltello	n
+spoon	il cucchiaio	n
+bottle	la bottiglia	n
+towel	l'asciugamano	n	towel (masculine)
+box	la scatola	n
+paper	la carta	n	paper (also: card, map; menu)
+pen	la penna	n
+rubbish	la spazzatura	n
+street	la via	n	street (in addresses: via Roma; also: la strada)
+car	la macchina	n	car (also: l'auto, f.)
+bus	l'autobus	n	bus (masculine)
+shop	il negozio	n
+city	la città	n
+road	la strada	n	road (also: street)
+square	la piazza	n
+corner	l'angolo	n	corner (of a street)
+traffic_light	il semaforo	n
+train	il treno	n
+station	la stazione	n	station; season
+building	l'edificio	n
+bank	la banca	n
+school	la scuola	n
+town	il paese	n	town, village (also: country)
+way	il percorso	n	way, route, path
+place	il posto	n	place; seat (also: il luogo)
+country	la nazione	n	country, nation (also: il paese)
+bike	la bicicletta	n	bicycle, bike (also: la bici)
+stop	la fermata	n	stop (bus, tram)
+bridge	il ponte	n		-
+park	il parco	n
+market	il mercato	n
+pharmacy	la farmacia	n
+church	la chiesa	n
+neighbourhood	il quartiere	n
+pavement	il marciapiede	n
+ticket	il biglietto	n
+map	la mappa	n	map (also: la cartina; la carta)
+police	la polizia	n
+person	la persona	n
+man	l'uomo	n	man (plural: gli uomini)
+woman	la donna	n
+child	il bambino, la bambina	n	child; boy, girl
+friend	l'amico, l'amica	n	friend (m. / f.)
+family	la famiglia	n
+mother	la madre	n
+father	il padre	n	father (i genitori = parents)
+name	il nome	n
+people	la gente	n	people (singular in Italian: la gente è…)
+son	il figlio, la figlia	n	son, daughter (i figli = children)
+brother	il fratello, la sorella	n	brother, sister
+doctor	il dottore, la dottoressa	n	doctor (also: il medico)
+husband	il marito	n
+grandparent	il nonno, la nonna	n
+baby	il bebè	n	baby (also: il neonato = newborn)
+teacher	l'insegnante	n	teacher (m. or f.; also: il professore, la professoressa)
+neighbour	il vicino, la vicina	n		-
+partner	il ragazzo, la ragazza	n	boyfriend, girlfriend; boy, girl
+head	la testa	n
+hand	la mano	n	hand (feminine despite -o; plural: le mani)
+foot	il piede	n
+eye	l'occhio	n
+body	il corpo	n
+face	la faccia	n	face (also: il viso)
+mouth	la bocca	n
+hair	i capelli	n	hair (plural in Italian)
+arm	il braccio	n	arm (plural: le braccia)
+leg	la gamba	n
+back	la schiena	n
+tooth	il dente	n
+food	il cibo	n	food (also: il mangiare)
+water	l'acqua	n
+bread	il pane	n
+coffee	il caffè	n	coffee (usually an espresso); café
+milk	il latte	n
+wine	il vino	n
+beer	la birra	n
+meat	la carne	n
+fish	il pesce	n	fish (both food and the animal)
+chicken	il pollo	n
+egg	l'uovo	n	egg (plural: le uova)
+fruit	la frutta	n
+breakfast	la colazione	n
+dinner	la cena	n
+tea	il tè	n
+rice	il riso	n
+apple	la mela	n
+vegetables	la verdura	n	vegetables, greens (also: le verdure)
+cheese	il formaggio	n
+salt	il sale	n
+sugar	lo zucchero	n
+lunch	il pranzo	n
+thing	la cosa	n
+time	il tempo	n	time; weather
+hour	l'ora	n	hour; time (che ora è? = what time is it?)	it-ora-adv
+day	il giorno	n
+week	la settimana	n
+year	l'anno	n	year (masculine)
+night	la notte	n
+money	i soldi	n	money (plural in Italian; also: il denaro)
+work_n	il lavoro	n
+month	il mese	n
+morning	la mattina	n
+afternoon	il pomeriggio	n	afternoon (evening: la sera)
+problem	il problema	n	problem (masculine)
+question	la domanda	n
+word	la parola	n
+life	la vita	n
+answer	la risposta	n
+language	la lingua	n	language; tongue
+world	il mondo	n
+sun	il sole	n
+rain	la pioggia	n
+good_morning	buongiorno	phrase	good morning (also used all afternoon until buonasera)
+good_afternoon	buonasera	phrase	good afternoon, good evening (from about 3 pm)
+good_night	buonanotte	phrase	good night (when going to bed)
+how_are_you	come stai?	phrase	how are you? (formal: come sta?)
+whats_up	come va?	phrase
+fine_thanks	bene, grazie	phrase
+nice_to_meet	piacere	phrase	nice to meet you (formal: molto piacere)
+my_name_is	mi chiamo…	phrase
+whats_your_name	come ti chiami?	phrase	what's your name? (formal: come si chiama?)
+see_you	a dopo	phrase	see you later (also: ci vediamo)
+see_you_tomorrow	a domani	phrase
+welcome	benvenuto	adj	welcome (to a woman: benvenuta; plural: benvenuti)
+youre_welcome	prego	intj	you're welcome (also: please, go ahead)
+excuse_me	mi scusi	phrase	excuse me (formal; informal: scusa)
+dont_understand	non capisco	phrase
+repeat	può ripetere?	phrase	could you repeat that? (informal: puoi ripetere?)
+slowly	più piano, per favore	phrase	more slowly, please
+speak_english	parla inglese?	phrase	do you speak English? (informal: parli inglese?)
+dont_know	non lo so	phrase
+of_course	certo	intj	of course, sure (also: certamente)	it-certo-adv
+help_excl	aiuto!	intj
+cheers	salute!	intj	cheers!; bless you! (also: cin cin! for a toast)
+congrats	auguri!	intj	congratulations!; happy birthday! (best wishes)
+zero	zero	num		it-zero-noun
+one	uno	num	one (1); before a noun: un, una
+two	due	num
+three	tre	num
+four	quattro	num
+five	cinque	num
+six	sei	num	six (sei also means you are)
+seven	sette	num
+eight	otto	num
+nine	nove	num
+ten	dieci	num
+eleven	undici	num
+twelve	dodici	num
+thirteen	tredici	num
+fourteen	quattordici	num
+fifteen	quindici	num
+sixteen	sedici	num
+seventeen	diciassette	num
+eighteen	diciotto	num
+nineteen	diciannove	num
+twenty	venti	num
+twenty_one	ventuno	num
+thirty	trenta	num	thirty (30); 31 = trentuno
+forty	quaranta	num
+fifty	cinquanta	num
+sixty	sessanta	num
+seventy	settanta	num
+eighty	ottanta	num
+ninety	novanta	num
+hundred	cento	num	a hundred (100); 101 = centouno
+two_hundred	duecento	num
+five_hundred	cinquecento	num
+thousand	mille	num	a thousand (2,000 = duemila)
+million	un milione	num
+second_ord	secondo	adj
+third	terzo	adj
+half	la metà	n
+number	il numero	n
+monday	il lunedì	n
+tuesday	il martedì	n
+wednesday	il mercoledì	n
+thursday	il giovedì	n
+friday	il venerdì	n
+saturday	il sabato	n
+sunday	la domenica	n	Sunday (feminine; the other days are masculine)
+weekend	il fine settimana	n	weekend (also: il weekend)
+january	gennaio	n
+february	febbraio	n
+march	marzo	n
+april	aprile	n
+may	maggio	n
+june	giugno	n
+july	luglio	n
+august	agosto	n
+september	settembre	n
+october	ottobre	n
+november	novembre	n
+december	dicembre	n
+spring	la primavera	n
+summer	l'estate	n	summer (feminine)
+autumn	l'autunno	n	autumn, fall
+winter	l'inverno	n
+what_time	che ore sono?	phrase	what time is it? (also: che ora è?)
+oclock	sono le due	phrase	it's two o'clock (1:00 = è l'una)
+half_past	e mezza	phrase	half past (sono le tre e mezza = 3:30)
+quarter_past	e un quarto	phrase	quarter past (sono le tre e un quarto = 3:15)
+quarter_to	meno un quarto	phrase	quarter to (sono le tre meno un quarto = 2:45)
+minute	il minuto	n
+early	presto	adv
+late	tardi	adv
+its_hot	fa caldo	phrase
+its_cold	fa freddo	phrase
+its_sunny	c'è il sole	phrase
+its_raining	piove	verb	it's raining (from piovere)
+snow	la neve	n
+wind	il vento	n
+airport	l'aeroporto	n
+flight	il volo	n
+passport	il passaporto	n
+suitcase	la valigia	n
+luggage	il bagaglio	n	luggage (usually plural: i bagagli)
+hotel	l'albergo	n	hotel (also: l'hotel)
+booking	la prenotazione	n
+book_v	prenotare	verb
+trip	il viaggio	n
+arrival	l'arrivo	n
+departure	la partenza	n	departure (exit: l'uscita)
+entrance	l'ingresso	n	entrance (also: l'entrata); ticket for a show: il biglietto
+platform	il binario	n	platform (train); track
+underground	la metropolitana	n	underground, subway (also: la metro)
+boat	la barca	n
+timetable	l'orario	n
+delay	il ritardo	n
+queue	la coda	n
+return_ticket	andata e ritorno	phrase
+one_way	solo andata	phrase
+where_is	dov'è…?	phrase	where is…? (dove sono…? = where are…?)
+how_much_cost	quanto costa?	phrase
+id_like	vorrei…	phrase
+card	la carta di credito	n	card (credit or bank card; also: il bancomat = debit card)
+cash	i contanti	n	cash (plural in Italian)
+rent	affittare	verb	to rent (a room, a flat); cars, bikes: noleggiare
+beach	la spiaggia	n
+mountain	la montagna	n
+sea	il mare	n
+museum	il museo	n
+centre	il centro	n
+photo	la foto	n	photo (feminine: la foto; short for la fotografia)
+souvenir	il ricordo	n	souvenir; memory (also: il souvenir)
+menu	il menù	n	menu (also: la carta)
+bill	il conto	n	the bill, the check; account
+waiter	il cameriere, la cameriera	n	waiter, waitress
+tip	la mancia	n
+orange	l'arancia	n
+juice	il succo	n	juice (il succo di frutta = fruit juice)
+potato	la patata	n
+salad	l'insalata	n
+soup	la zuppa	n	soup (also: la minestra)
+dessert	il dolce	n	dessert; sweet	-
+ice_cream	il gelato	n
+oil	l'olio	n
+butter	il burro	n
+ham	il prosciutto	n	ham (cooked: il prosciutto cotto; cured: il prosciutto crudo)
+pork	il maiale	n	pork; pig
+beef	il manzo	n	beef (also: il vitello = veal)
+cake	la torta	n
+sandwich	il panino	n
+tasty	delizioso	adj	tasty, delicious (buono also means tasty)
+enjoy_meal	buon appetito!	phrase
+takeaway	da portare via	phrase	to take away, to go (also: d'asporto)
+vegetarian	vegetariano	adj
+it_hurts	mi fa male…	phrase	it hurts (mi fa male la testa = I have a headache)
+pain	il dolore	n
+fever	la febbre	n
+cold_illness	il raffreddore	n
+medicine	la medicina	n	medicine (also: il farmaco)
+pill	la pastiglia	n	pill, tablet (also: la compressa)
+hospital	l'ospedale	n
+appointment	l'appuntamento	n	appointment; date
+health	la salute	n
+blood	il sangue	n
+heart	il cuore	n
+nose	il naso	n
+ear	l'orecchio	n
+finger	il dito	n	finger; toe (plural: le dita)

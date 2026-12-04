@@ -1,0 +1,547 @@
+# French words for scripts/essentials/concepts.tsv. See scripts/essentials/README.md.
+# id	front	pos	back (blank = the concept's English)	key (blank = derived from front)
+yes	oui	adv
+no	non	adv
+please	s'il vous plaît	phrase	please (informal: s'il te plaît)
+thanks	merci	intj
+hello	salut	intj	hello, hi (informal; bonjour is the standard greeting)
+goodbye	au revoir	phrase
+sorry	pardon	intj	sorry; excuse me	fr-pardon-noun
+okay	d'accord	phrase	okay, agreed
+i	je	pron	I (j' before a vowel)
+you_inf	tu	pron	you (informal: friends, family, children)
+you_formal	vous	pron	you (formal; vous is also the plural)
+he	il	pron
+she	elle	pron
+we	nous	pron
+they	ils, elles	pron	they (m. / f.)	fr-ils-pron
+my	mon, ma	det	my (m. / f.; plural: mes)	fr-mon-det
+your_inf	ton, ta	det	your (informal; m. / f.; plural: tes)	fr-ton-det
+his_her	son, sa	det	his, her, its (m. / f.; plural: ses)	fr-son-det
+this	ce, cette	det	this (m. / f.; cet before a vowel; also means "that")	fr-ce-pron
+that	ce … -là	phrase	that (cette … -là for f.; e.g. ce livre-là = that book)
+all	tout	pron	all, every; everything (tout le monde = everyone)
+you_pl	vous tous	phrase	you all (plain vous works for a group too)
+our	notre	det	our (plural: nos)
+this_thing	ceci	pron	this (thing); everyday French often just says ça
+that_thing	ça	pron	that, this, it (everyday word; formal: cela)
+something	quelque chose	pron
+nothing	rien	pron	nothing (ne … rien)
+someone	quelqu'un	pron
+nobody	personne	pron	nobody, no one (ne … personne)
+other	autre	pron	other, another	fr-autre-pron
+you_pl_inf	vous autres	phrase	you (plural; French uses vous for any group, formal or not)
+each	chaque	adj	each, every	fr-chaque-adj
+what	quoi ?	pron	what? (before a verb, que / qu'est-ce que)	fr-quoi-pron
+who	qui ?	pron		fr-qui-pron
+where	où ?	adv		fr-où-adv
+when_q	quand ?	adv		-
+why	pourquoi ?	adv		fr-pourquoi-adv
+how	comment ?	adv		fr-comment-adv
+how_much	combien ?	adv	how much? how many? (combien de + noun)	fr-combien-adv
+which	quel ?	pron	which? what? (quel / quelle; plural quels / quelles)	fr-quel-pron
+be_identity	être	verb	to be (French uses être for both identity and state)
+be_state	se trouver	verb	to be (located), to be situated; être also works	-
+have	avoir	verb
+there_is	il y a	phrase	there is, there are
+go	aller	verb
+come	venir	verb
+do	faire	verb	to do, to make
+want	vouloir	verb	to want (to love a person: aimer)
+can	pouvoir	verb	can, to be able to
+need	avoir besoin de	phrase	to need (j'ai besoin de… = I need…)
+like	aimer	verb	to like, to love (aimer bien = to like; aimer = to love)
+know_fact	savoir	verb	to know (a fact, how to); connaître is for people and places
+say	dire	verb	to say, to tell
+speak	parler	verb	to speak, to talk
+see	voir	verb
+give	donner	verb
+take	prendre	verb	to take; to have (food, drink)
+leave	sortir	verb	to leave, to go out (partir = to leave, to depart)
+eat	manger	verb
+drink	boire	verb
+sleep	dormir	verb
+live	habiter	verb	to live (reside); vivre = to be alive, to live one's life
+work_v	travailler	verb
+buy	acheter	verb
+understand	comprendre	verb
+think	penser	verb
+call	appeler	verb	to call; s'appeler = to be called (je m'appelle… = my name is…)
+have_to	devoir	verb	to have to, must (also: to owe)
+know_person	connaître	verb	to know (a person, a place), to meet
+look	regarder	verb
+hear	entendre	verb
+listen	écouter	verb
+carry	porter	verb	to carry; to wear
+put	mettre	verb	to put, to place (also: to put on)
+bring	apporter	verb	to bring (a thing); amener = to bring (a person)
+enter	entrer	verb
+arrive	arriver	verb
+return	revenir	verb	to come back (retourner = to go back)
+pay	payer	verb
+open_v	ouvrir	verb
+close_v	fermer	verb
+read	lire	verb
+write	écrire	verb
+learn	apprendre	verb
+believe	croire	verb
+wait	attendre	verb	to wait (for); to hope = espérer
+look_for	chercher	verb
+find	trouver	verb
+help	aider	verb
+start	commencer	verb
+finish	finir	verb	to finish, to end (also: terminer)
+walk	marcher	verb	to walk (also: to work, of a machine)
+play	jouer	verb	to play (jouer à + game or sport; jouer de + instrument)
+feel	sentir	verb	to feel; to smell (se sentir bien = to feel well)
+ask_q	demander	verb	to ask (a question)
+ask_for	commander	verb	to order (food); to ask for something: demander
+stay	rester	verb
+sell	vendre	verb
+use	utiliser	verb
+run	courir	verb
+sit	s'asseoir	verb	to sit down	fr-asseoir-verb
+get_up	se lever	verb	to get up	fr-lever-verb
+wash	laver	verb
+cook	cuisiner	verb	to cook (also: faire la cuisine)
+clean_v	nettoyer	verb
+answer_v	répondre	verb
+change_v	changer	verb
+travel	voyager	verb
+study	étudier	verb
+remember	se rappeler	verb	to remember (also: se souvenir de)	-
+forget	oublier	verb
+lose	perdre	verb
+in	dans	prep	in, inside (en + country or month; à + city)
+on_top	sur	prep	on, on top of
+under	sous	prep	under, below
+in_front	devant	prep
+behind	derrière	prep
+next_to	à côté de	prep
+near	près (de)	adv	near, close (to)	fr-près-adv
+far	loin (de)	adv	far (from)	fr-loin-adv
+here	ici	adv
+there	là	adv	there (là-bas = over there)
+left	la gauche	n	the left (à gauche = on/to the left)	fr-gauche-adj
+right	la droite	n	the right (à droite = on/to the right)
+to	à	prep	to, at (à + city; en + country)
+between	entre	prep
+inside	dedans	prep	inside (à l'intérieur de + noun)	fr-dedans-prep
+outside	dehors	prep	outside (à l'extérieur de + noun)	fr-dehors-prep
+up	en haut	adv	up, upstairs, above
+down	en bas	adv	down, downstairs, below
+straight	tout droit	adv
+turn	tourner	verb
+from	depuis	prep	since, from (time); from (a place): de
+until	jusqu'à	prep	until, as far as
+opposite	en face (de)	adv
+around	autour (de)	prep		fr-autour-prep
+toward	vers	prep
+cross	traverser	verb
+follow	suivre	verb	to follow; to keep going: continuer
+and	et	conj
+or	ou	conj
+but	mais	conj
+because	parce que	conj
+if	si	conj
+with	avec	prep
+without	sans	prep
+for	pour	prep	for, in order to
+of	de	prep	of, from
+also	aussi	adv
+very	très	adv
+much	beaucoup	adv	a lot; much, many (beaucoup de + noun)
+little	peu	adv	little, not much (un peu = a little)
+more	plus	adv	more (plus de + noun)
+always	toujours	adv
+never	jamais	adv	never (ne … jamais)
+now	maintenant	adv
+today	aujourd'hui	adv
+tomorrow	demain	adv
+yesterday	hier	adv
+well	bien	adv
+when_conj	quand	conj	when (not a question)
+that_conj	que	conj	that (I think that…)
+by	par	prep	by, through, per
+like_as	comme	conj	like, as
+neither	non plus	adv	not either, neither (moi non plus = me neither)
+less	moins	adv
+only	seulement	adv	only (also: ne … que)
+already	déjà	adv
+still	encore	adv	still, yet (also: again, more); toujours also means "still"
+sometimes	parfois	adv
+then	alors	adv	then, so
+after	après	prep	after, afterwards, later	fr-après-prep
+before	avant	prep		fr-avant-prep
+badly	mal	adv	badly; wrong
+again	de nouveau	adv	again (also: encore une fois = once more)
+too_much	trop	adv	too, too much
+enough	assez	adv	enough; quite
+soon	bientôt	adv
+big	grand	adj	big, large (also: tall, for people)
+small	petit	adj	small, little (also: short, for people)
+good	bon	adj	good (f. bonne)
+bad	mauvais	adj
+new	nouveau	adj	new (f. nouvelle; nouvel before a vowel)
+old	vieux	adj	old (f. vieille; vieil before a vowel)
+hot	chaud	adj	hot (weather: il fait chaud; you feel hot: j'ai chaud)
+cold	froid	adj	cold (weather: il fait froid; you feel cold: j'ai froid)
+young	jeune	adj
+long	long	adj	long (f. longue)
+short_len	court	adj	short (length)
+tall	haut	adj	tall, high (buildings, mountains; for a person say grand)	fr-haut-adv
+short_ht	bas	adj	short, low (for a person say petit)	fr-bas-adv
+easy	facile	adj
+hard	difficile	adj
+cheap	bon marché	adj	cheap (never changes: des chaussures bon marché)
+expensive	cher	adj	expensive (f. chère)	fr-cher-adv
+fast	rapide	adj		fr-rapide-adv
+happy	content	adj	happy, pleased (also: heureux)
+sad	triste	adj
+tired	fatigué	adj
+sick	malade	adj
+hungry	avoir faim	phrase
+open_adj	ouvert	adj
+closed	fermé	adj
+pretty	joli	adj	pretty, nice (f. jolie)
+same	même	adj		fr-même-adv
+first	premier	adj	first (f. première)
+white	blanc	adj	white (f. blanche)
+black	noir	adj
+red	rouge	adj
+blue	bleu	adj
+green	vert	adj
+slow	lent	adj
+thirsty	avoir soif	phrase
+full	plein	adj	full (hotel, train: complet)
+empty	vide	adj
+clean	propre	adj	clean (before a noun, propre means "own")
+dirty	sale	adj
+ugly	laid	adj
+different	différent	adj
+free	gratuit	adj	free (no charge); libre = free (not busy)
+busy	occupé	adj
+ready	prêt	adj
+last	dernier	adj
+yellow	jaune	adj
+grey	gris	adj
+brown	marron	adj	brown (never changes: des yeux marron)
+colour	la couleur	n
+house	la maison	n		-
+room	la pièce	n	room (a bedroom is la chambre)
+kitchen	la cuisine	n	kitchen; cooking
+bathroom	la salle de bains	n
+wall	le mur	n
+floor	le sol	n	floor, ground (a storey of a building: l'étage)
+door	la porte	n
+window	la fenêtre	n
+table	la table	n
+chair	la chaise	n
+bed	le lit	n
+key	la clé	n	key (also spelled clef)
+phone	le téléphone	n	phone (mobile: le portable)
+book	le livre	n
+apartment	l'appartement	n	apartment, flat (m.)
+living_room	le salon	n	living room (also: la salle de séjour)
+ceiling	le plafond	n
+stairs	l'escalier	n	stairs (m.; usually singular)
+light	la lumière	n	light
+fridge	le frigo	n	fridge (formal: le réfrigérateur)
+shower	la douche	n
+tv	la télévision	n	television, TV (la télé)
+computer	l'ordinateur	n	computer (m.)
+cup	la tasse	n
+glass	le verre	n
+plate	l'assiette	n	plate (f.)
+clothes	les vêtements	n	clothes (plural; one item: un vêtement)	fr-vêtement-n
+bag	le sac	n
+dog	le chien	n
+cat	le chat	n
+bedroom	la chambre	n
+sofa	le canapé	n	sofa, couch (also: le sofa)
+wardrobe	l'armoire	n	wardrobe, cupboard (f.)
+lamp	la lampe	n
+toilet	les toilettes	n	toilet (usually plural; also: les WC)	fr-toilette-n
+mirror	le miroir	n
+garden	le jardin	n
+fork	la fourchette	n
+knife	le couteau	n
+spoon	la cuillère	n
+bottle	la bouteille	n
+towel	la serviette	n	towel (also: napkin)
+box	la boîte	n	box, tin, can
+paper	le papier	n
+pen	le stylo	n
+rubbish	les ordures	n	rubbish, trash (plural; the bin: la poubelle)
+street	la rue	n
+car	la voiture	n
+bus	le bus	n	bus (a coach: l'autocar)
+shop	le magasin	n
+city	la ville	n
+road	la route	n	road (between towns)
+square	la place	n	square (in a town); also "seat, room"
+corner	le coin	n
+traffic_light	le feu rouge	n	traffic light (les feux)
+train	le train	n
+station	la gare	n	station (train)
+building	le bâtiment	n	building (an apartment block: l'immeuble)
+bank	la banque	n
+school	l'école	n	school (f.)
+town	le village	n	town, village
+way	le chemin	n	way, path
+place	l'endroit	n	place (m.; also: le lieu)
+country	le pays	n
+bike	le vélo	n	bicycle, bike
+stop	l'arrêt	n	stop (bus, tram) (m.)
+bridge	le pont	n
+park	le parc	n
+market	le marché	n
+pharmacy	la pharmacie	n
+church	l'église	n	church (f.)
+neighbourhood	le quartier	n
+pavement	le trottoir	n
+ticket	le billet	n	ticket; banknote
+map	la carte	n	map (a town map: le plan); also card
+police	la police	n
+person	la personne	n	person (always feminine, even for a man)	-
+man	l'homme	n	man (m.)
+woman	la femme	n	woman; wife
+child	l'enfant	n	child (m. or f.); boy: le garçon, girl: la fille
+friend	l'ami, l'amie	n	friend (m. / f.)	fr-ami-n
+family	la famille	n
+mother	la mère	n
+father	le père	n	father (les parents = parents)
+name	le nom	n	name (first name: le prénom)
+people	les gens	n	people (plural only)	fr-gens-n
+son	le fils, la fille	n	son, daughter (les enfants = children)	fr-fils-n
+brother	le frère, la sœur	n	brother, sister	fr-frère-n
+doctor	le médecin	n	doctor (m. or f.; informal: le docteur)
+husband	le mari	n	husband (wife: la femme)
+grandparent	le grand-père, la grand-mère	n		fr-grand-père-n
+baby	le bébé	n
+teacher	le professeur, la professeure	n	teacher (m. / f.; short and informal: le prof)	fr-professeur-n
+neighbour	le voisin, la voisine	n		fr-voisin-adj
+partner	le petit ami, la petite amie	n	boyfriend, girlfriend
+head	la tête	n
+hand	la main	n
+foot	le pied	n
+eye	l'œil	n	eye (m.; plural: les yeux)
+body	le corps	n
+face	le visage	n	face (also: la figure)
+mouth	la bouche	n
+hair	les cheveux	n	hair (plural in French)	fr-cheveu-n
+arm	le bras	n
+leg	la jambe	n
+back	le dos	n
+tooth	la dent	n
+food	la nourriture	n
+water	l'eau	n	water (f.)
+bread	le pain	n
+coffee	le café	n	coffee; café
+milk	le lait	n
+wine	le vin	n
+beer	la bière	n
+meat	la viande	n
+fish	le poisson	n	fish (as food and as an animal)
+chicken	le poulet	n
+egg	l'œuf	n	egg (m.; plural: les œufs)
+fruit	le fruit	n	fruit (often plural: les fruits)
+breakfast	le petit-déjeuner	n
+dinner	le dîner	n		fr-dîner-verb
+tea	le thé	n
+rice	le riz	n
+apple	la pomme	n
+vegetables	les légumes	n	vegetables (m.)
+cheese	le fromage	n
+salt	le sel	n
+sugar	le sucre	n
+lunch	le déjeuner	n		-
+thing	la chose	n
+time	le temps	n	time; weather
+hour	l'heure	n	hour; time of day (f.; quelle heure est-il ? = what time is it?)
+day	le jour	n	day (the whole day, as it passes: la journée)
+week	la semaine	n
+year	l'année	n	year (f.; with numbers: un an, deux ans)
+night	la nuit	n
+money	l'argent	n	money (m.; also: silver)
+work_n	le travail	n	work, job
+month	le mois	n
+morning	le matin	n
+afternoon	l'après-midi	n	afternoon (m. or f.; evening: le soir)
+problem	le problème	n
+question	la question	n
+word	le mot	n
+life	la vie	n
+answer	la réponse	n
+language	la langue	n	language; tongue
+world	le monde	n	world (tout le monde = everyone)
+sun	le soleil	n
+rain	la pluie	n
+good_morning	bonjour	intj	good morning, good afternoon, hello
+good_afternoon	bon après-midi	phrase	good afternoon (said when parting; when meeting say bonjour)
+good_night	bonne nuit	phrase	good night (going to bed); good evening: bonsoir
+how_are_you	comment vas-tu ?	phrase	how are you? (formal: comment allez-vous ?)
+whats_up	ça va ?	phrase	how's it going? (the answer is also ça va)
+fine_thanks	ça va bien, merci	phrase
+nice_to_meet	enchanté	intj	nice to meet you (f.: enchantée)
+my_name_is	je m'appelle…	phrase
+whats_your_name	comment tu t'appelles ?	phrase	what's your name? (formal: comment vous appelez-vous ?)
+see_you	à plus tard	phrase	see you later (also: à tout à l'heure, à bientôt)
+see_you_tomorrow	à demain	phrase
+welcome	bienvenue	intj		fr-bienvenue-noun
+youre_welcome	de rien	phrase	you're welcome (formal: je vous en prie)
+excuse_me	excusez-moi	phrase	excuse me (to get attention; informal: excuse-moi)
+dont_understand	je ne comprends pas	phrase
+repeat	pouvez-vous répéter ?	phrase	could you repeat that?
+slowly	plus lentement, s'il vous plaît	phrase
+speak_english	parlez-vous anglais ?	phrase	do you speak English?
+dont_know	je ne sais pas	phrase
+of_course	bien sûr	phrase	of course, sure
+help_excl	au secours !	phrase	help!
+cheers	santé !	intj	cheers!; bless you!	-
+congrats	félicitations !	intj	congratulations! (happy birthday!: bon anniversaire !)
+zero	zéro	num
+one	un	num	one (1); before a noun: un, une	-
+two	deux	num
+three	trois	num
+four	quatre	num
+five	cinq	num
+six	six	num
+seven	sept	num
+eight	huit	num
+nine	neuf	num		fr-neuf-adj
+ten	dix	num
+eleven	onze	num
+twelve	douze	num
+thirteen	treize	num
+fourteen	quatorze	num
+fifteen	quinze	num
+sixteen	seize	num
+seventeen	dix-sept	num
+eighteen	dix-huit	num
+nineteen	dix-neuf	num
+twenty	vingt	num
+twenty_one	vingt et un	num
+thirty	trente	num	thirty (30); 31 = trente et un
+forty	quarante	num
+fifty	cinquante	num
+sixty	soixante	num
+seventy	soixante-dix	num	seventy (literally "sixty-ten")
+eighty	quatre-vingts	num	eighty (literally "four twenties")
+ninety	quatre-vingt-dix	num	ninety (literally "four twenties ten")
+hundred	cent	num	a hundred (100); 200 = deux cents
+two_hundred	deux cents	num
+five_hundred	cinq cents	num
+thousand	mille	num	a thousand (never changes: deux mille)
+million	un million	num
+second_ord	deuxième	adj
+third	troisième	adj
+half	la moitié	n	half (as an adjective: demi)
+number	le numéro	n	number (house, phone…); a quantity: le nombre
+monday	lundi	n	Monday (le lundi = on Mondays; days are not capitalised)
+tuesday	mardi	n
+wednesday	mercredi	n
+thursday	jeudi	n
+friday	vendredi	n
+saturday	samedi	n
+sunday	dimanche	n
+weekend	le week-end	n
+january	janvier	n	January (months are not capitalised)
+february	février	n
+march	mars	n
+april	avril	n
+may	mai	n
+june	juin	n
+july	juillet	n
+august	août	n
+september	septembre	n
+october	octobre	n
+november	novembre	n
+december	décembre	n
+spring	le printemps	n
+summer	l'été	n	summer (m.)
+autumn	l'automne	n	autumn, fall (m.)
+winter	l'hiver	n	winter (m.)
+what_time	quelle heure est-il ?	phrase
+oclock	il est deux heures	phrase	it's two o'clock (1:00 = il est une heure)
+half_past	et demie	phrase	half past (il est trois heures et demie = 3:30)
+quarter_past	et quart	phrase	quarter past (il est trois heures et quart = 3:15)
+quarter_to	moins le quart	phrase	quarter to (il est trois heures moins le quart = 2:45)
+minute	la minute	n
+early	tôt	adv
+late	tard	adv	late (en retard = late, behind schedule)
+its_hot	il fait chaud	phrase
+its_cold	il fait froid	phrase
+its_sunny	il y a du soleil	phrase	it's sunny (il fait beau = the weather is nice)
+its_raining	il pleut	phrase	it's raining
+snow	la neige	n
+wind	le vent	n
+airport	l'aéroport	n	airport (m.)
+flight	le vol	n
+passport	le passeport	n
+suitcase	la valise	n
+luggage	les bagages	n	luggage (plural)
+hotel	l'hôtel	n	hotel (m.)
+booking	la réservation	n
+book_v	réserver	verb
+trip	le voyage	n
+arrival	l'arrivée	n	arrival (f.)
+departure	le départ	n	departure (exit: la sortie)
+entrance	l'entrée	n	entrance (f.; also: the starter in a meal)
+platform	le quai	n
+underground	le métro	n
+boat	le bateau	n
+timetable	l'horaire	n	timetable, schedule (m.)
+delay	le retard	n
+queue	la queue	n	queue, line (faire la queue = to queue)
+return_ticket	aller-retour	phrase	return ticket (un aller-retour)
+one_way	aller simple	phrase	one-way ticket (un aller simple)
+where_is	où est… ?	phrase
+how_much_cost	combien ça coûte ?	phrase
+id_like	je voudrais…	phrase
+card	la carte bancaire	n	bank card
+cash	les espèces	n	cash (plural; en espèces = in cash)
+rent	louer	verb	to rent, to hire
+beach	la plage	n
+mountain	la montagne	n
+sea	la mer	n
+museum	le musée	n
+centre	le centre	n	centre, town centre (le centre-ville)
+photo	la photo	n
+souvenir	le souvenir	n	souvenir; memory	-
+menu	le menu	n	menu (a set-price meal; the list of dishes: la carte)
+bill	l'addition	n	the bill, the check (f.)
+waiter	le serveur, la serveuse	n	waiter, waitress
+tip	le pourboire	n
+orange	l'orange	n	orange (f.; the fruit)
+juice	le jus	n
+potato	la pomme de terre	n
+salad	la salade	n
+soup	la soupe	n
+dessert	le dessert	n
+ice_cream	la glace	n	ice cream
+oil	l'huile	n	oil (f.)
+butter	le beurre	n
+ham	le jambon	n
+pork	le porc	n
+beef	le bœuf	n	beef (veal: le veau)
+cake	le gâteau	n
+sandwich	le sandwich	n
+tasty	délicieux	adj	tasty, delicious (f. délicieuse)
+enjoy_meal	bon appétit !	phrase
+takeaway	à emporter	phrase
+vegetarian	végétarien	adj	vegetarian (f. végétarienne)
+it_hurts	j'ai mal à…	phrase	it hurts (j'ai mal à la tête = I have a headache)
+pain	la douleur	n
+fever	la fièvre	n
+cold_illness	le rhume	n
+medicine	le médicament	n	medicine (a drug); the science: la médecine
+pill	le comprimé	n	pill, tablet
+hospital	l'hôpital	n	hospital (m.)
+appointment	le rendez-vous	n	appointment; date
+health	la santé	n		fr-santé-noun
+blood	le sang	n
+heart	le cœur	n
+nose	le nez	n
+ear	l'oreille	n	ear (f.)
+finger	le doigt	n	finger (toe: le doigt de pied)

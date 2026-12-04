@@ -17,7 +17,7 @@ way for every language, so French and Italian get the same coverage.
 
 1. **One concept list for all languages** (`concepts.tsv`): an English
    meaning, a topic and a tier for each entry. Each language then maps
-   concepts to words (`es.tsv`, later `fr.tsv`, `it.tsv`), so every language
+   concepts to words (`es.tsv`, `fr.tsv`, `it.tsv`), so every language
    covers the same ground and gaps are easy to spot (the build fails if a
    concept has no word).
 
@@ -28,16 +28,16 @@ way for every language, so French and Italian get the same coverage.
 
    | Topic | What's in it |
    |---|---|
-   | basics | yes, no, pronouns, my/your, this/that, question words |
+   | basics | yes, no, question words, thing, money, work, problem, word |
    | greetings | hello, goodbye, please, thank you, sorry, okay, set phrases |
-   | people | person, man, woman, child, friend, family |
+   | people | pronouns, my/your, this/that, someone/nothing, family, friend, doctor |
    | verbs | about 70 verbs for everyday actions (be ×2, have, go, want, eat…) |
-   | describing | big/small, good/bad, hot/cold, cheap/expensive, colours |
+   | describing | big/small, good/bad, hot/cold, cheap/expensive, tired, ill, colours |
    | linking | and, but, because, with, very, more, always, now |
    | home | rooms, wall, floor, door, table, bed, key, fridge, cup |
    | around | in, on, under, left, right, street, car, shop, traffic light |
    | food | water, bread, coffee, meat, egg, meals, at the restaurant |
-   | body | head, hand, foot, eye, ill, doctor, medicine |
+   | body | head, hand, foot, eye, it hurts, fever, medicine, hospital |
    | numbers | 0–20, tens, hundred, thousand, first, half |
    | time | days, months, seasons, today/tomorrow, hour, weather |
    | travel | airport, ticket, hotel, passport, luggage, map |

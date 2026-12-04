@@ -103,6 +103,7 @@ button, input, select, textarea { font-family: inherit; }
 
 .pill:hover:not(:disabled) { color: var(--accent); border-color: var(--accent); }
 .pill:disabled { opacity: 0.5; cursor: default; }
+.primary:disabled { opacity: 0.5; cursor: default; }
 select.pill { max-width: 46vw; text-overflow: ellipsis; }
 
 /* Icon buttons get a fixed box, so swapping ☀ / ☾ (different glyph widths)
@@ -555,6 +556,9 @@ dialog.sheet button.link { align-self: center; }
 
 .update-list { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.5rem; line-height: 1.45; }
 .update-list .chips { margin-top: 0.4rem; }
+.news { max-height: 55vh; overflow-y: auto; }
+.news h3 { margin: 0 0 0.4rem; font-size: 0.85rem; color: var(--muted, inherit); font-weight: 600; }
+.news ul { margin: 0 0 1rem; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.5rem; line-height: 1.45; }
 #libraryList .update-note { color: var(--accent); }
 #libraryList .pill.update { color: var(--accent); border-color: var(--accent); }
 

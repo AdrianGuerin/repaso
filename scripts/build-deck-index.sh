@@ -9,8 +9,10 @@ LIBRARY="
 spanish-essentials|Spanish|Essentials|Essentials: everyday words by topic
 spanish-top-500|Spanish|Beginner|Beginner: 500 most common words
 spanish-501-1500|Spanish|Intermediate|Intermediate: next 1,000 most common words
+french-essentials|French|Essentials|Essentials: everyday words by topic
 french-top-500|French|Beginner|Beginner: 500 most common words
 french-501-1500|French|Intermediate|Intermediate: next 1,000 most common words
+italian-essentials|Italian|Essentials|Essentials: everyday words by topic
 italian-top-500|Italian|Beginner|Beginner: 500 most common words
 italian-501-1500|Italian|Intermediate|Intermediate: next 1,000 most common words
 "

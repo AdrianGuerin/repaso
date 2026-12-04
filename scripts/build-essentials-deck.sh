@@ -28,8 +28,11 @@ function jesc(x) { gsub(/\\/, "\\\\", x); gsub(/"/, "\\\"", x); return x }
 # "el agua (f.)" -> agua, "¿por qué?" -> por_qué, "el niño, la niña" -> niño
 function keyword(f) {
   gsub(/[¿?¡!…]/, "", f)
-  sub(/^(el|la|los|las) /, "", f)
+  # Articles: Spanish, French, Italian (le/les, il/lo/i/gli, and l + apostrophe).
+  sub(/^(el|la|los|las|le|les|il|lo|i|gli) /, "", f)
+  sub(/^l\047/, "", f)
   sub(/(,| \(| \/).*$/, "", f)
+  sub(/ +$/, "", f)
   gsub(/ /, "_", f)
   return tolower(f)
 }

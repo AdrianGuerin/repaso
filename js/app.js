@@ -113,11 +113,13 @@ function topicSummary() {
 }
 
 let topicDraft = new Set();
+const allTopicIds = () => (deckTopics(settings.deckId) || []).map((t) => t.id);
 
 function openTopics() {
   const all = deckTopics(settings.deckId);
   if (!all) return;
-  topicDraft = new Set(activeTopics() || []);
+  // "All topics" opens with every chip lit.
+  topicDraft = new Set(activeTopics() || allTopicIds());
   const box = $('#topicChips');
   box.innerHTML = '';
   for (const t of all) {
@@ -143,14 +145,19 @@ function renderTopicDraft() {
     b.classList.toggle('on', on);
     b.setAttribute('aria-pressed', on);
   }
-  $('#topicAllBtn').classList.toggle('on', !topicDraft.size);
-  const cards = store.deckCards(settings.deckId);
-  const n = topicDraft.size ? cards.filter((c) => topicDraft.has(c.topic)).length : cards.length;
-  $('#topicGo').textContent = `Study ${topicDraft.size ? '' : 'all '}${n.toLocaleString()} words`;
+  const everything = topicDraft.size === allTopicIds().length;
+  $('#topicAllBtn').classList.toggle('on', everything);
+  $('#topicAllBtn').setAttribute('aria-pressed', everything);
+  const n = store.deckCards(settings.deckId).filter((c) => topicDraft.has(c.topic)).length;
+  $('#topicGo').disabled = !topicDraft.size;
+  $('#topicGo').textContent = !topicDraft.size ? 'Pick at least one topic'
+    : `Study ${everything ? 'all ' : ''}${n.toLocaleString()} words`;
 }
 
 function applyTopics() {
-  settings.topics = { ...settings.topics, [settings.deckId]: [...topicDraft] };
+  // Every topic picked is stored as "all", so topics added in a deck update are included.
+  const picked = topicDraft.size === allTopicIds().length ? [] : [...topicDraft];
+  settings.topics = { ...settings.topics, [settings.deckId]: picked };
   saveSettings();
   current = null;
   lastId = null;
@@ -1021,7 +1028,8 @@ function wire() {
   $('#emptyImportBtn').onclick = openImport;
   $('#doneTopicsBtn').onclick = openTopics;
   $('#topicAllBtn').onclick = () => {
-    topicDraft.clear();
+    // Lights every topic, or clears them all when they already are.
+    topicDraft = topicDraft.size === allTopicIds().length ? new Set() : new Set(allTopicIds());
     renderTopicDraft();
   };
   $('#topicForm').onsubmit = applyTopics;
@@ -1069,6 +1077,10 @@ function wire() {
     $('#settingsDialog').close();
     showView('study');
     startTour({ gradeMode: settings.gradeMode });
+  };
+  $('#newsBtn').onclick = () => {
+    $('#settingsDialog').close();
+    $('#newsDialog').showModal();
   };
 
   for (const btn of document.querySelectorAll('[data-close]')) btn.onclick = () => btn.closest('dialog').close();

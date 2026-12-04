@@ -507,7 +507,7 @@ mountain	la montaña	n
 sea	el mar	n	
 museum	el museo	n	
 centre	el centro	n	
-photo	la foto	n	photo (feminine: la foto)
+photo	la foto	n	photo (feminine despite -o)
 souvenir	el recuerdo	n	
 menu	la carta	n	menu (also el menú)
 bill	la cuenta	n	the bill, the check; account
@@ -525,10 +525,10 @@ butter	la mantequilla	n
 ham	el jamón	n	
 pork	el cerdo	n	
 beef	la ternera	n	beef, veal (Latin America also: la carne de res)
-cake	el pastel	n	
-sandwich	el bocadillo	n	sandwich (on a baguette; also el sándwich)
+cake	el pastel	n	cake (Spain: la tarta; also la torta in some countries)
+sandwich	el sándwich	n	sandwich (Spain, on a baguette: el bocadillo)
 tasty	rico	adj	
-enjoy_meal	¡que aproveche!	phrase	
+enjoy_meal	¡que aproveche!	phrase	enjoy your meal (Latin America: ¡buen provecho!)
 takeaway	para llevar	phrase	
 vegetarian	vegetariano	adj	
 it_hurts	me duele…	phrase	it hurts (me duele la cabeza = I have a headache)
