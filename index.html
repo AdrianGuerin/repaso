@@ -142,6 +142,11 @@
       <div class="grab" aria-hidden="true"></div>
       <h2 id="newsTitle">What's new</h2>
       <div class="news">
+        <h3>4 December 2026</h3>
+        <ul>
+          <li><strong>Settings</strong> has an ✕ in the corner, and tapping outside it closes it too.</li>
+          <li>New releases show up sooner. The version number is under Settings → Help.</li>
+        </ul>
         <h3>3 December 2026</h3>
         <ul>
           <li><strong>Essentials decks</strong> for Spanish, French and Italian: 545 everyday words in 13 topics. Tap the label on a card to study just the topics you pick.</li>
@@ -158,7 +163,10 @@
   <!-- Settings dialog -->
   <dialog id="settingsDialog">
     <form id="settingsForm" method="dialog">
-      <h2>Settings</h2>
+      <div class="dialog-head">
+        <h2>Settings</h2>
+        <button type="submit" class="close-x" aria-label="Close settings">✕</button>
+      </div>
 
       <fieldset>
         <legend>Grading</legend>
@@ -216,6 +224,7 @@
           <button type="button" id="tourBtn" class="pill">Show tutorial</button>
           <button type="button" id="newsBtn" class="pill">What's new</button>
         </div>
+        <p class="muted small" id="appVersion"></p>
       </fieldset>
 
       <fieldset>

@@ -2,7 +2,7 @@
 // on the next load; the cache is only used when offline. GitHub API calls
 // (sync) are never cached.
 
-const CACHE = 'repaso-v10';
+const CACHE = 'repaso-v11'; // keep in step with APP_VERSION in js/app.js
 const SHELL = [
   './',
   'index.html',
@@ -41,7 +41,9 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
   e.respondWith(
-    fetch(e.request)
+    // no-cache: always ask the server whether a file changed, so a new release
+    // is not hidden behind the browser's HTTP cache (GitHub Pages sets 10 minutes).
+    fetch(e.request, { cache: 'no-cache' })
       .then((res) => {
         if (res.ok) {
           const copy = res.clone();

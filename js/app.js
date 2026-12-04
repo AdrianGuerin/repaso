@@ -5,6 +5,9 @@ import { parseRows, rowsToCards, looksLikeHeader, columnCount, columnLabels } fr
 import * as sync from './sync.js';
 import { startTour, autoStartTour, tourOpen } from './tour-steps.js';
 
+// Shown in Settings so you can tell which release is running. Bump with the
+// cache name in sw.js and add an entry to What's new in index.html.
+const APP_VERSION = '11 · 4 Dec 2026';
 const $ = (sel) => document.querySelector(sel);
 
 const LEARN_AHEAD_MS = 20 * 60 * 1000; // show learning cards up to 20 min early if nothing else is due
@@ -1064,6 +1067,13 @@ function wire() {
   $('#importForm').onsubmit = doImport;
 
   $('#settingsDialog').addEventListener('close', applySettings);
+  // Tapping the dimmed page outside Settings closes it (and saves, like Done).
+  $('#settingsDialog').addEventListener('click', (e) => {
+    const r = e.currentTarget.getBoundingClientRect();
+    const outside = e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    if (e.target === e.currentTarget && outside) e.currentTarget.close();
+  });
+  $('#appVersion').textContent = `Version ${APP_VERSION}`;
   for (const r of document.querySelectorAll('input[name=gradeMode]')) r.onchange = applySettings;
   $('#shareProgress').onchange = applySettings;
   $('#syncSaveBtn').onclick = connectSync;
