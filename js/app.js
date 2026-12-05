@@ -9,7 +9,7 @@ import { openStats } from './stats.js';
 // The release this code belongs to. With each release bump it together with
 // version.json and the cache name in sw.js (the app compares itself with
 // version.json to offer "New version ready"), and add an entry to What's new.
-const APP_VERSION = 21; // shown as "1.21"
+const APP_VERSION = 22; // shown as "1.22"
 const $ = (sel) => document.querySelector(sel);
 
 const LEARN_AHEAD_MS = 20 * 60 * 1000; // show learning cards up to 20 min early if nothing else is due
@@ -373,8 +373,9 @@ async function grade(dir, alreadyFlown = false) {
 }
 
 async function undo() {
+  if (busy || !current) return; // nothing on screen to undo into (e.g. all caught up)
   const last = undoStack.pop();
-  if (!last || busy) return;
+  if (!last) return;
   await store.voidReview(last.reviewId);
   recompute(last.cardId);
   sync.schedule();
@@ -390,6 +391,7 @@ function renderControls() {
   $('#grades').classList.toggle('hidden', !studying);
   $('.grade.struggled').classList.toggle('hidden', settings.gradeMode !== 3);
   $('#undoBtn').disabled = !undoStack.length;
+  $('#undoBtn').hidden = !studying; // not on the "All caught up" screen
   const touch = matchMedia('(pointer: coarse)').matches;
   // Same text on every card, so the controls never shift between cards.
   $('#swipeHint').textContent = !studying ? ''
