@@ -10,6 +10,8 @@ Spaced repetition is handled by [FSRS](https://github.com/open-spaced-repetition
 
 A short tutorial runs on the first visit and can be replayed from **Settings → About**. The engine (`js/tour.js`, `tour.css`) is shared with Conjuga; the steps are in `js/tour-steps.js`.
 
+**Settings → Progress → 📊 Stats** shows your streak, reviews per day over the last 2 weeks, how much you remember (share of *Got it* on cards seen before, last 30 days, against FSRS's 90% aim), each deck's cards by stage (not started, learning, young, mature at 21+ days), cards due over the next 7 days, and the words you forget most. It is all worked out from the review log when the sheet opens (`js/stats.js`); nothing extra is stored.
+
 **Settings → About → What's new** lists recent changes. It is plain HTML in `index.html` (`#newsDialog`). **Each release:** bump `APP_VERSION` in `js/app.js`, `version.json` and the cache name in `sw.js` to the same number (shown as 1.<number>), and add a dated What's new entry. Open copies of the app check `version.json` (at start, on returning to the app, and every 5 minutes) and show a *New version ready · Reload* banner.
 
 ## Running it
@@ -61,6 +63,7 @@ The repo gets `decks/<id>.json` (one per deck) and `reviews/<device>.json` (one 
 |---|---|
 | `index.html`, `style.css` | Page and styles (palette shared with Conjuga) |
 | `js/app.js` | UI: study session, decks, import, settings |
+| `js/stats.js` | The Stats sheet |
 | `js/swipe.js` | Drag/swipe gestures |
 | `js/scheduler.js` | FSRS wrapper; grade mapping |
 | `js/store.js`, `js/db.js` | Data model, IndexedDB, merge rules |

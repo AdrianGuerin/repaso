@@ -81,7 +81,7 @@ function buildSteps({ gradeMode }) {
       target: '#settingsBtn',
       title: 'Settings',
       text:
-        'Turn on a third grade (Struggled), set how many new cards you get a day, sync between ' +
+        'See your stats (streak, how much you remember, how far along each deck is), turn on a third grade (Struggled), set how many new cards you get a day, sync between ' +
         'devices, or download a backup. You can replay this tutorial and see where the words come from here too.',
     },
     {

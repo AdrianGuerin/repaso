@@ -4,12 +4,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Repaso — Flashcards</title>
-<meta name="theme-color" content="#faf7f2">
+<meta name="theme-color" content="#faf7f2"><!-- renderTheme in js/app.js keeps it in step with light/dark -->
+<meta name="color-scheme" content="light dark">
 <script>
   // Apply the saved theme before the page paints, so dark mode never flashes light.
+  // syncBrowserTheme tells the browser which scheme is in use, so what it paints
+  // itself (the window behind the page while the keyboard opens, form controls)
+  // matches; with no saved theme "light dark" follows the device.
+  window.syncBrowserTheme = function (t) {
+    var o = t === 'light' || t === 'dark' ? t : null;
+    document.documentElement.style.colorScheme = o || '';
+    var cs = document.querySelector('meta[name="color-scheme"]');
+    if (cs) cs.setAttribute('content', o || 'light dark');
+  };
   (function () {
     var t = localStorage.getItem('theme');
     if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+    window.syncBrowserTheme(t);
   })();
 </script>
 <link rel="manifest" href="manifest.webmanifest">
@@ -161,7 +172,9 @@
       <div class="news">
         <h3>4 December 2026</h3>
         <ul>
-          <li>Opened from your home screen, the Repaso logo now stays a moment before the app appears, instead of a quick flash.</li>
+          <li>In dark mode, the installed app no longer shows a white strip while the keyboard opens.</li>
+          <li><strong>Stats</strong> (Settings → Progress): your streak, the last 2 weeks of study, how much you remember, how far along each deck is, what's coming up and your hardest words.</li>
+          <li>Opening from your home screen shows just Android's own launch screen again, without the extra logo step after it.</li>
           <li><strong>Install app</strong> in Settings → About puts Repaso on your home screen, and a one-time tip offers it too, instead of the browser's own popup.</li>
           <li>The ☕ tip link is back, now that every data source allows it.</li>
           <li><strong>Data &amp; credits</strong>: where the words and meanings come from, with their licences. Open it from Settings → About or the link at the bottom of the page.</li>
@@ -212,6 +225,19 @@
     </form>
   </dialog>
 
+  <!-- Stats (Settings → Progress). Filled in by js/stats.js each time it opens. -->
+  <dialog id="statsDialog" class="sheet" aria-labelledby="statsTitle">
+    <form method="dialog">
+      <div class="grab" aria-hidden="true"></div>
+      <div class="stats-head">
+        <h2 id="statsTitle">Stats</h2>
+        <select id="statsDeck" class="pill" aria-label="Deck"></select>
+      </div>
+      <div class="stats" id="statsBody"></div>
+      <button type="submit" class="primary">Done</button>
+    </form>
+  </dialog>
+
   <!-- Settings dialog -->
   <dialog id="settingsDialog">
     <form id="settingsForm" method="dialog">
@@ -219,6 +245,13 @@
         <h2>Settings</h2>
         <button type="submit" class="close-x" aria-label="Close settings">✕</button>
       </div>
+
+      <fieldset>
+        <legend>Progress</legend>
+        <div class="row">
+          <button type="button" id="statsBtn" class="pill">📊 Stats</button>
+        </div>
+      </fieldset>
 
       <fieldset>
         <legend>Grading</legend>

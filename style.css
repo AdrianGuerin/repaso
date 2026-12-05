@@ -53,6 +53,10 @@
 /* Never scroll sideways: a card flying off-screen must not widen the page.
    (Set on html too; mobile browsers ignore body-only overflow.) */
 html, body { overflow-x: hidden; overflow-x: clip; }
+/* The page background on <html> too (not only body), so any strip of window
+   the page doesn't cover (as the keyboard slides up in the installed app) is
+   the theme's colour rather than the browser's white. */
+html { background: var(--bg); }
 
 body {
   margin: 0;
@@ -612,3 +616,62 @@ footer p { margin: 0; }
   white-space: nowrap;
 }
 .release-banner .primary { padding: 0.4rem 1rem; }
+
+/* ---- Stats sheet (Settings → Progress) ---------------------------------- */
+.stats-head { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; }
+.stats-head select { max-width: 60%; }
+.stats { max-height: 70vh; overflow-y: auto; display: flex; flex-direction: column; gap: 1.1rem; padding-right: 2px; }
+.stats section { margin: 0; }
+.stats h3 { margin: 0 0 0.5rem; font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+.stats .sub { margin: -0.3rem 0 0.6rem; }
+.stats .empty { margin: 0; }
+.stats .tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; }
+.stats .tile { border: 1px solid var(--border); border-radius: 12px; padding: 0.6rem 0.75rem; background: var(--card); }
+.stats .tile b { display: block; font-size: 1.5rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.stats .tile span { font-size: 0.78rem; color: var(--muted); }
+/* Activity: one square per day, growing to fill the width (capped for short histories). */
+.stats .days { display: flex; gap: 3px; }
+.stats .days div { flex: 1 1 0; max-width: 40px; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.stats .days i { width: 100%; aspect-ratio: 1; border-radius: 3px; background: var(--border); }
+.stats .days span { font-size: 0.65rem; color: var(--muted); }
+.stats .days i.today { outline: 1.5px solid var(--ink); outline-offset: 1px; }
+.stats .l1 { background: color-mix(in srgb, var(--accent) 30%, var(--card)) !important; }
+.stats .l2 { background: color-mix(in srgb, var(--accent) 55%, var(--card)) !important; }
+.stats .l3 { background: color-mix(in srgb, var(--accent) 80%, var(--card)) !important; }
+.stats .l4 { background: var(--accent) !important; }
+:root[data-theme="dark"] .stats .l1 { background: color-mix(in srgb, var(--accent) 42%, var(--card)) !important; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .stats .l1 { background: color-mix(in srgb, var(--accent) 42%, var(--card)) !important; } }
+.stats .scale { display: flex; align-items: center; gap: 3px; justify-content: flex-end; margin-top: 0.4rem; font-size: 0.7rem; color: var(--muted); }
+.stats .scale i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; background: var(--border); }
+.stats .hero { display: flex; align-items: baseline; gap: 0.6rem; }
+.stats .hero b { font-size: 2.2rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.stats .meter { position: relative; height: 8px; border-radius: 4px; background: var(--border); margin: 0.6rem 0 0.3rem; }
+.stats .meter span { position: absolute; inset: 0 auto 0 0; border-radius: 4px; background: var(--accent); }
+.stats .meter em { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--ink); }
+.stats .meter + p { margin: 0; }
+.stats .deck { margin-bottom: 0.75rem; }
+.stats .deck .top { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.85rem; margin-bottom: 0.3rem; }
+.stats .deck .top span:last-child { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.stats .bar { display: flex; gap: 2px; height: 12px; }
+.stats .bar i { border-radius: 2px; min-width: 2px; }
+.stats .bar i:first-child { border-radius: 4px 2px 2px 4px; }
+.stats .bar i:last-child { border-radius: 2px 4px 4px 2px; }
+.stats .bar i:only-child { border-radius: 4px; }
+.stats .s0 { background: var(--border); }
+.stats .s1 { background: color-mix(in srgb, var(--accent) 30%, var(--card)); }
+.stats .s2 { background: color-mix(in srgb, var(--accent) 62%, var(--card)); }
+.stats .s3 { background: var(--accent); }
+.stats .legend { display: flex; flex-wrap: wrap; gap: 0.35rem 0.8rem; font-size: 0.72rem; color: var(--muted); margin-bottom: 0.6rem; }
+.stats .legend i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; vertical-align: -1px; margin-right: 4px; }
+.stats .week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; align-items: end; height: 110px; }
+.stats .week div { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 3px; }
+.stats .week small { font-size: 0.7rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.stats .week i { width: 70%; border-radius: 4px 4px 0 0; background: var(--accent); min-height: 2px; }
+.stats .week i.soft { background: color-mix(in srgb, var(--accent) 45%, var(--card)); }
+.stats .week span { font-size: 0.7rem; color: var(--muted); }
+.stats .hard { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.stats .hard li { display: flex; justify-content: space-between; gap: 0.6rem; padding: 0.45rem 0; border-top: 1px solid var(--border); font-size: 0.88rem; }
+.stats .hard li:first-child { border-top: 0; }
+.stats .hard .w b { font-weight: 600; }
+.stats .hard .w span { color: var(--muted); }
+.stats .hard .n { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
