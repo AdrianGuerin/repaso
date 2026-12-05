@@ -5,6 +5,7 @@ Tap a card to flip it, then swipe:
 - **← Again**: comes back in a minute
 - **→ Got it**: normal spacing
 - **↑ Struggled**: optional, turn on "3 options" in Settings
+- **→ Known**: optional, turn on "Got it before flipping means I know it" in Settings. Got it on a card you haven't flipped is then graded Easy, so a new word comes back in about 2 months rather than 10 minutes
 
 Spaced repetition is handled by [FSRS](https://github.com/open-spaced-repetition/ts-fsrs). Buttons and keyboard work too: Space flips, arrow keys grade, `U` or Ctrl+Z undoes.
 

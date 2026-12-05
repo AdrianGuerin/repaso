@@ -107,7 +107,7 @@ function render(ctx, deckId) {
   for (const { r } of reviews) {
     if (r.ts < since || firstOf.has(r.id)) continue;
     tries++;
-    if (r.rating === S.Rating.Good) got++;
+    if (r.rating >= S.Rating.Good) got++;
   }
   const pct = tries ? Math.round((got / tries) * 100) : null;
   const memory = pct == null

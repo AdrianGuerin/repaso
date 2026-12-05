@@ -13,6 +13,22 @@ UPDATED="${UPDATED:-1764763200000}"
 LC_ALL=C.UTF-8 awk -F'\t' -v CODE="$CODE" -v FROM="$FROM" -v TO="$TO" \
   -v ID="$ID" -v NAME="$NAME" -v DESC="$DESC" -v UPDATED="$UPDATED" '
 function jesc(x) { gsub(/\\/, "\\\\", x); gsub(/"/, "\\\"", x); return x }
+# Drop meanings a back repeats ("day; day, daytime" -> "day; daytime"): split on
+# ";" and "," outside brackets, compare case-insensitively, keep the first.
+function nodup(s,    i, ch, depth, piece, res, grp, seen, k) {
+  res = ""; grp = ""; piece = ""; depth = 0; s = s ";"
+  for (i = 1; i <= length(s); i++) {
+    ch = substr(s, i, 1)
+    if (ch == "(") depth++
+    else if (ch == ")" && depth) depth--
+    if (depth || (ch != "," && ch != ";")) { piece = piece ch; continue }
+    sub(/^ +/, "", piece); sub(/ +$/, "", piece); k = tolower(piece)
+    if (piece != "" && !(k in seen)) { seen[k] = 1; grp = (grp == "" ? "" : grp ", ") piece }
+    piece = ""
+    if (ch == ";") { if (grp != "") res = (res == "" ? "" : res "; ") grp; grp = "" }
+  }
+  return res
+}
 function vowel(w) { return w ~ /^[aeiouyàâäéèêëîïôöùûüœæAEIOUÉÈÊ]/ }
 # French: elide before a vowel or a mute h; "h aspiré" words keep le/la.
 function fr_article(w, g,    h) {
@@ -48,7 +64,7 @@ $1 < FROM || $1 > TO { next }
   if (pos == "n") front = CODE == "fr" ? fr_article(w, g) : CODE == "it" ? it_article(w, g) : w
   id = w "-" pos
   gsub(/[^[:alnum:]-]/, "_", id)
-  printf "%s    {\"id\": \"%s-%s\", \"front\": \"%s\", \"back\": \"%s\", \"pos\": \"%s\"}", (made++ ? ",\n" : ""), CODE, jesc(id), jesc(front), jesc(back), pos
+  printf "%s    {\"id\": \"%s-%s\", \"front\": \"%s\", \"back\": \"%s\", \"pos\": \"%s\"}", (made++ ? ",\n" : ""), CODE, jesc(id), jesc(front), jesc(nodup(back)), pos
 }
 END { printf "\n  ]\n}\n" }
 ' "$LIST"

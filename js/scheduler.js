@@ -5,8 +5,10 @@
 //   Forgot    -> Rating.Again (1)
 //   Struggled -> Rating.Hard  (2)   (3-option mode only)
 //   Got it    -> Rating.Good  (3)
-// Rating.Easy is deliberately unused: it stretches intervals a lot, and
-// "Got it" should mean the same thing whether 2 or 3 options are shown.
+//   Known     -> Rating.Easy (4)   ("Got it" before flipping, when that
+//                                  option is on in Settings)
+// Otherwise Easy is unused: it stretches intervals a lot, and "Got it"
+// should mean the same thing whether 2 or 3 options are shown.
 
 const { DefaultScheduler, Rating, State } = window.FSRS;
 export { Rating, State };
@@ -15,6 +17,7 @@ export const GRADES = {
   forgot: Rating.Again,
   struggled: Rating.Hard,
   gotIt: Rating.Good,
+  known: Rating.Easy,
 };
 
 let scheduler = null;

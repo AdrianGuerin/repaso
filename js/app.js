@@ -9,7 +9,7 @@ import { openStats } from './stats.js';
 // The release this code belongs to. With each release bump it together with
 // version.json and the cache name in sw.js (the app compares itself with
 // version.json to offer "New version ready"), and add an entry to What's new.
-const APP_VERSION = 22; // shown as "1.22"
+const APP_VERSION = 24; // shown as "1.24"
 const $ = (sel) => document.querySelector(sel);
 
 const LEARN_AHEAD_MS = 20 * 60 * 1000; // show learning cards up to 20 min early if nothing else is due
@@ -20,7 +20,7 @@ const SEED_DECKS = ['decks/spanish-top-500.json'];
 
 const settings = Object.assign(
   // topics: { [deckId]: [topic ids] } chosen in the topic sheet; none = all topics
-  { gradeMode: 2, newPerDay: 20, deckId: null, shareProgress: false, topics: {} },
+  { gradeMode: 2, knownSwipe: false, newPerDay: 20, deckId: null, shareProgress: false, topics: {} },
   JSON.parse(localStorage.getItem('settings') || '{}'),
 );
 function saveSettings() {
@@ -354,6 +354,11 @@ function flip() {
 
 const DIR_RATING = { left: S.GRADES.forgot, up: S.GRADES.struggled, right: S.GRADES.gotIt };
 
+// Settings → Grading → "Got it before flipping means I know it": grading Got it
+// on a card you haven't flipped counts as Easy, so it comes back much later.
+const knownNow = () => settings.knownSwipe && !flipped;
+const rating = (dir) => (dir === 'right' && knownNow() ? S.GRADES.known : DIR_RATING[dir]);
+
 async function grade(dir, alreadyFlown = false) {
   if (!current || busy) return;
   if (dir === 'up' && settings.gradeMode !== 3) return;
@@ -363,7 +368,7 @@ async function grade(dir, alreadyFlown = false) {
     await flyOut(cardEl, dir);
   }
   const card = current;
-  const review = await store.addReview(card.id, DIR_RATING[dir]);
+  const review = await store.addReview(card.id, rating(dir));
   recompute(card.id);
   undoStack.push({ reviewId: review.id, cardId: card.id });
   if (undoStack.length > 50) undoStack.shift();
@@ -392,6 +397,8 @@ function renderControls() {
   $('.grade.struggled').classList.toggle('hidden', settings.gradeMode !== 3);
   $('#undoBtn').disabled = !undoStack.length;
   $('#undoBtn').hidden = !studying; // not on the "All caught up" screen
+  $('.grade.gotit span').textContent = knownNow() ? 'Known →' : 'Got it →';
+  cardEl?.querySelector('.stamp.right')?.replaceChildren(knownNow() ? 'Known' : 'Got it');
   const touch = matchMedia('(pointer: coarse)').matches;
   // Same text on every card, so the controls never shift between cards.
   $('#swipeHint').textContent = !studying ? ''
@@ -403,7 +410,7 @@ function renderControls() {
     const now = Date.now();
     $('.grade.forgot small').textContent = fmtGap(preview[S.GRADES.forgot] - now);
     $('.grade.struggled small').textContent = fmtGap(preview[S.GRADES.struggled] - now);
-    $('.grade.gotit small').textContent = fmtGap(preview[S.GRADES.gotIt] - now);
+    $('.grade.gotit small').textContent = fmtGap(preview[rating('right')] - now);
   }
 }
 
@@ -922,6 +929,7 @@ function renderTheme() {
 function openSettings() {
   renderTheme();
   for (const r of document.querySelectorAll('input[name=gradeMode]')) r.checked = Number(r.value) === settings.gradeMode;
+  $('#knownSwipe').checked = settings.knownSwipe;
   $('#newPerDay').value = settings.newPerDay;
   $('#shareProgress').checked = settings.shareProgress;
   const c = sync.getConfig();
@@ -935,6 +943,7 @@ function openSettings() {
 function applySettings() {
   const mode = document.querySelector('input[name=gradeMode]:checked');
   if (mode) settings.gradeMode = Number(mode.value);
+  settings.knownSwipe = $('#knownSwipe').checked;
   const n = parseInt($('#newPerDay').value, 10);
   if (Number.isFinite(n) && n >= 0) settings.newPerDay = n;
   const share = $('#shareProgress').checked;
@@ -1120,6 +1129,7 @@ function wire() {
   });
   $('#appVersion').textContent = `Version 1.${APP_VERSION}`;
   for (const r of document.querySelectorAll('input[name=gradeMode]')) r.onchange = applySettings;
+  $('#knownSwipe').onchange = applySettings;
   $('#shareProgress').onchange = applySettings;
   $('#syncSaveBtn').onclick = connectSync;
   $('#syncNowBtn').onclick = () => sync.syncNow();

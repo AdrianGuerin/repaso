@@ -173,6 +173,8 @@
         <h3>5 December 2026</h3>
         <ul>
           <li>The Undo link no longer shows on the "All caught up" screen, where it did nothing.</li>
+          <li>The 500-word and 1,000-word decks no longer repeat a meaning on the same card ("day; day, daytime" is now "day; daytime"). Tap <strong>Update</strong> on each deck in the library to get the fix; your progress is kept.</li>
+          <li>New option in Settings → Grading: <strong>Got it before flipping means I know it</strong>. Swipe right (or tap Got it) without flipping and the card counts as known, so it comes back in about 2 months rather than 10 minutes (new words; known words jump further). The button and stamp say <strong>Known</strong> while it applies.</li>
         </ul>
         <h3>4 December 2026</h3>
         <ul>
@@ -261,6 +263,7 @@
         <legend>Grading</legend>
         <label class="check"><input type="radio" name="gradeMode" value="2"> 2 options — ← Again · Got it →</label>
         <label class="check"><input type="radio" name="gradeMode" value="3"> 3 options — adds ↑ Struggled</label>
+        <label class="check"><input type="checkbox" id="knownSwipe"> Got it before flipping means I know it: the card comes back much later</label>
       </fieldset>
 
       <fieldset>

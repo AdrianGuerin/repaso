@@ -27,6 +27,22 @@ awk -v FROM="$FROM" -v COUNT="$COUNT" '
 # ---- pass 0: overrides ---------------------------------------------------
 FILENAME == ARGV[1] { if (FNR > 1) { split($0, o, "\t"); ov[o[1] SUBSEP o[2]] = o[3] } next }
 function jesc(x) { gsub(/\\/, "\\\\", x); gsub(/"/, "\\\"", x); gsub(/\t/, " ", x); return x }
+# Drop meanings a back repeats ("day; day, daytime" -> "day; daytime"): split on
+# ";" and "," outside brackets, compare case-insensitively, keep the first.
+function nodup(s,    i, ch, depth, piece, res, grp, seen, k) {
+  res = ""; grp = ""; piece = ""; depth = 0; s = s ";"
+  for (i = 1; i <= length(s); i++) {
+    ch = substr(s, i, 1)
+    if (ch == "(") depth++
+    else if (ch == ")" && depth) depth--
+    if (depth || (ch != "," && ch != ";")) { piece = piece ch; continue }
+    sub(/^ +/, "", piece); sub(/ +$/, "", piece); k = tolower(piece)
+    if (piece != "" && !(k in seen)) { seen[k] = 1; grp = (grp == "" ? "" : grp ", ") piece }
+    piece = ""
+    if (ch == ";") { if (grp != "") res = (res == "" ? "" : res "; ") grp; grp = "" }
+  }
+  return res
+}
 function trim(x) { sub(/^[ ,.]+/, "", x); sub(/[ ,.:]+$/, "", x); return x }
 function useless(g) {
   return g ~ /(plural|feminine|masculine|alternative|obsolete|archaic|dated|misspelling|abbreviation|initialism|apocopic|clipping|diminutive|augmentative|superlative|comparative|eye dialect|pronunciation spelling|nonstandard|contraction|form) (of|form)/ || g ~ /(equivalent of|ellipsis of|senses|\\)/ || g ~ /^(used|forms|denotes|indicates|expresses|points|substitutes|dependent|a pronoun|see )/
@@ -83,7 +99,7 @@ FNR == 1 { flush(); next }
   if (++made < FROM) next
   if (made > FROM) printf ",\n"
   id = word "-" pos; gsub(/[^a-zA-Z0-9áéíóúüñÁÉÍÓÚÜÑ-]/, "_", id)
-  printf "  {\"id\": \"es-%s\", \"front\": \"%s\", \"back\": \"%s\", \"pos\": \"%s\"}", jesc(id), jesc(front), jesc(out[k]), pos
+  printf "  {\"id\": \"es-%s\", \"front\": \"%s\", \"back\": \"%s\", \"pos\": \"%s\"}", jesc(id), jesc(front), jesc(nodup(out[k])), pos
 }
 END { printf "\n" }
 ' "$OVERRIDES" "$DICT" "$FREQ" > "$OUT.cards"
